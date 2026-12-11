@@ -1,0 +1,61 @@
+{
+  "id": "tieng-anh-1",
+  "title": "Đề thi Tiếng Anh - Reading & Listening",
+  "duration": 30,
+  "questions": [
+    {
+      "id": "ta-q1",
+      "type": "fill-blank",
+      "audio": "./src/subjects/tieng-anh/assets/audio/listening.mp3",
+      "content": "BACTERIA AND VIRUSES. {{b1}} bacteria {{b2}} viruses can cause diseases, {{b3}} they are different {{b4}} many ways. Bacteria are living {{b5}}. They can live in many places, {{b6}} as soil, water, and {{b7}} human body. {{b8}} smallest bacteria are about 0.4 micron in diameter. Some bacteria in our bodies are {{b9}}, {{b10}} some can cause infectious diseases such as tuberculosis or food poisoning. Antibiotics are often used to treat infections caused by bacteria. Viruses are tiny germs {{b11}} cause diseases in people, animals, and plants. They can cause {{b12}}, from the common cold or the flu to more serious diseases such as AIDS and Covid-19. As they are very small (0.02 to 0.25 micron), viruses can {{b13}} our bodies easily. They are not living things, so they need to enter our bodies to become active. Then, they start to grow and cause the infected cell to make millions of copies of the virus. Vaccines are often used to {{b14}} the spread of diseases caused by viruses.",
+      "blanks": [
+        { "id": "b1", "correctAnswerId": "a1" },
+        { "id": "b2", "correctAnswerId": "a2" },
+        { "id": "b3", "correctAnswerId": "a3" },
+        { "id": "b4", "correctAnswerId": "a4" },
+        { "id": "b5", "correctAnswerId": "a5" },
+        { "id": "b6", "correctAnswerId": "a6" },
+        { "id": "b7", "correctAnswerId": "a7" },
+        { "id": "b8", "correctAnswerId": "a8" },
+        { "id": "b9", "correctAnswerId": "a9" },
+        { "id": "b10", "correctAnswerId": "a10" },
+        { "id": "b11", "correctAnswerId": "a11" },
+        { "id": "b12", "correctAnswerId": "a12" },
+        { "id": "b13", "correctAnswerId": "a13" },
+        { "id": "b14", "correctAnswerId": "a14" }
+      ],
+      "options": [
+        { "id": "a1", "text": "Both" },
+        { "id": "a2", "text": "and" },
+        { "id": "a3", "text": "but" },
+        { "id": "a4", "text": "in" },
+        { "id": "a5", "text": "organisms" },
+        { "id": "a6", "text": "such" },
+        { "id": "a7", "text": "the" },
+        { "id": "a8", "text": "The" },
+        { "id": "a9", "text": "helpful" },
+        { "id": "a10", "text": "but" },
+        { "id": "a11", "text": "that" },
+        { "id": "a12", "text": "a range of illnesses" },
+        { "id": "a13", "text": "get into" },
+        { "id": "a14", "text": "prevent" },
+        { "id": "d1", "text": "Neither" },
+        { "id": "d2", "text": "or" },
+        { "id": "d3", "text": "so" },
+        { "id": "d4", "text": "on" },
+        { "id": "d5", "text": "cells" },
+        { "id": "d6", "text": "like" },
+        { "id": "d7", "text": "a" },
+        { "id": "d8", "text": "A" },
+        { "id": "d9", "text": "harmful" },
+        { "id": "d10", "text": "and" },
+        { "id": "d11", "text": "who" },
+        { "id": "d12", "text": "many diseases" },
+        { "id": "d13", "text": "get out" },
+        { "id": "d14", "text": "spread" }
+      ],
+      "score": 2,
+      "explanation": "Dựa vào đoạn văn bản gốc để xác định chính xác từ cần điền vào chỗ trống."
+    }
+  ]
+}

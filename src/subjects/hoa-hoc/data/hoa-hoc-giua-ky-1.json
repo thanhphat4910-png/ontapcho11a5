@@ -1,0 +1,948 @@
+{
+  "id": "hoa-hoc-giua-ky-1",
+  "title": "Đề cương ôn tập giữa kỳ I môn Hóa học",
+  "duration": 45,
+  "questions": [
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q1",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phản ứng thuận nghịch là phản ứng",
+      "options": [
+        {
+          "id": "a",
+          "text": "trong cùng điều kiện, xảy ra đồng thời chiều thuận và chiều nghịch."
+        },
+        {
+          "id": "b",
+          "text": "xảy ra theo một chiều nhất định cho đến khi các chất phản ứng hết."
+        },
+        {
+          "id": "c",
+          "text": "chỉ xảy ra chiều thuận từ chất phản ứng thành sản phẩm."
+        },
+        { "id": "d", "text": "xảy ra giữa các chất khí ở nhiệt độ cao." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q2",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phát biểu nào sau đây đúng khi một hệ hóa học đạt đến trạng thái cân bằng?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Phản ứng hóa học đã hoàn toàn dừng lại ở mức độ phân tử."
+        },
+        {
+          "id": "b",
+          "text": "Tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch (vₜ = vₙ)."
+        },
+        {
+          "id": "c",
+          "text": "Nồng độ của chất phản ứng luôn bằng nồng độ của sản phẩm."
+        },
+        {
+          "id": "d",
+          "text": "Khối lượng của các chất tham gia bằng khối lượng sản phẩm tạo thành."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q3",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho cân bằng hóa học sau trong bình kín:\n 2SO₂ (g) + O₂ (g) ⇌ 2SO₃ (g) (ΔᵣH₂₉₈⁰ < 0).\nĐể làm chuyển dịch cân bằng của hệ phản ứng theo chiều thuận (chiều tạo thành SO₃), tác động nào sau đây là phù hợp?",
+      "options": [
+        { "id": "a", "text": "Tăng nhiệt độ của hệ phản ứng." },
+        { "id": "b", "text": "Giảm áp suất chung của hệ phản ứng." },
+        { "id": "c", "text": "Tăng áp suất chung của hệ phản ứng." },
+        { "id": "d", "text": "Thêm chất xúc tác thích hợp vào hệ." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q4",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho phản ứng tổng hợp ammonia trong một bình kín dung tích 1 lít ở nhiệt độ không đổi:\nN₂ (g) + 3H₂ (g) ⇌ 2NH₃ (g).\nBan đầu, cho vào bình 1,5 mol khí N₂ và 2,5 mol khí H₂. Khi hệ đạt trạng thái cân bằng, nồng độ của khí NH₃ là 1,0 M. Hằng số cân bằng Kc của phản ứng ở điều kiện này là:",
+      "options": [
+        { "id": "a", "text": "0,30" },
+        { "id": "b", "text": "1,0" },
+        { "id": "c", "text": "0,59" },
+        { "id": "d", "text": "2,25" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q5",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Theo thuyết Bronsted-Lowry, chất hay ion nào sau đây đóng vai trò là base?",
+      "options": [
+        { "id": "a", "text": "CO₃²⁻" },
+        { "id": "b", "text": "HCl" },
+        { "id": "c", "text": "Al³⁺" },
+        { "id": "d", "text": "NH₄⁺" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q6",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đại lượng dùng để biểu thị mức độ acid hoặc mức độ base của dung dịch loãng là",
+      "options": [
+        { "id": "a", "text": "lực acid - base" },
+        { "id": "b", "text": "pH" },
+        { "id": "c", "text": "độ phân li" },
+        { "id": "d", "text": "tính lượng tính" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q7",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dung dịch Na₂CO₃ tác dụng được với dung dịch",
+      "options": [
+        { "id": "a", "text": "NaCl" },
+        { "id": "b", "text": "KCl" },
+        { "id": "c", "text": "CaCl₂" },
+        { "id": "d", "text": "NaNO₃" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q8",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Các chất trong dãy nào sau đây là chất điện li mạnh?",
+      "options": [
+        { "id": "a", "text": "HCl, NaOH, CH₃COOH" },
+        { "id": "b", "text": "KOH, NaCl, H₃PO₄" },
+        { "id": "c", "text": "HCl, NaOH, NaCl" },
+        { "id": "d", "text": "NaNO₃, NaNO₂, NH₃" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q9",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dung dịch nào sau đây có pH > 7?",
+      "options": [
+        { "id": "a", "text": "CH₃COOH" },
+        { "id": "b", "text": "NaOH" },
+        { "id": "c", "text": "H₂SO₄" },
+        { "id": "d", "text": "NaCl" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q10",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong những điều khẳng định dưới đây, điều nào phù hợp với một hệ hoá học đang ở trạng thái cân bằng?",
+      "options": [
+        { "id": "a", "text": "Phản ứng thuận đã dừng." },
+        { "id": "b", "text": "Phản ứng nghịch đã dừng." },
+        {
+          "id": "c",
+          "text": "Tốc độ phản ứng thuận và phản ứng nghịch bằng nhau."
+        },
+        {
+          "id": "d",
+          "text": "Nồng độ của các sản phẩm và chất phản ứng bằng nhau."
+        }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q11",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Chất nào dưới đây không phân li ra ion khi hòa tan trong nước?",
+      "options": [
+        { "id": "a", "text": "MgCl₂" },
+        { "id": "b", "text": "HClO₃" },
+        { "id": "c", "text": "Ba(OH)₂" },
+        { "id": "d", "text": "C₆H₁₂O₆ (glucose)" }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q12",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dãy chất nào dưới đây chỉ gồm những chất điện li mạnh?",
+      "options": [
+        { "id": "a", "text": "HNO₃, Cu(NO₃)₂, H₃PO₄, Ca(NO₃)₂" },
+        { "id": "b", "text": "CaCl₂, CuSO₄, H₂S, HNO₃" },
+        { "id": "c", "text": "H₂SO₄, NaCl, KNO₃, Ba(NO₃)₂" },
+        { "id": "d", "text": "KCl, H₂SO₄, HNO₂, MgCl₂" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q13",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong tự nhiên, hợp chất nào sau đây là thành phần chính của khoáng vật diêm tiêu Chile chứa nguyên tố nitrogen?",
+      "options": [
+        { "id": "a", "text": "NaNO₃" },
+        { "id": "b", "text": "KNO₃" },
+        { "id": "c", "text": "NH₄NO₃" },
+        { "id": "d", "text": "(NH₄)₂SO₄" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q14",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cấu hình electron của nguyên tử nitrogen (Z = 7) là?",
+      "options": [
+        { "id": "a", "text": "1s²2s²2p³" },
+        { "id": "b", "text": "1s²2s²2p⁴" },
+        { "id": "c", "text": "1s²2s²2p²" },
+        { "id": "d", "text": "1s²2s²2p⁵" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q15",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khí nitrogen có tính chất vật lí nào sau đây?",
+      "options": [
+        { "id": "a", "text": "Màu vàng lục, mùi hắc, độc." },
+        {
+          "id": "b",
+          "text": "Không màu, không mùi, không vị, hóa lỏng ở nhiệt độ rất thấp (-196°C)."
+        },
+        { "id": "c", "text": "Màu nâu đỏ, tan tốt trong nước." },
+        { "id": "d", "text": "Màu trắng, dễ cháy trong không khí." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q16",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ứng dụng nào sau đây không đúng với nitrogen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nitrogen lỏng dùng để bảo quản mẫu vật sinh học ở nhiệt độ rất thấp."
+        },
+        {
+          "id": "b",
+          "text": "Khí nitrogen dùng tạo môi trường trơ, chống oxi hóa trong bảo quản thực phẩm, linh kiện điện tử."
+        },
+        {
+          "id": "c",
+          "text": "Nitrogen là nguyên liệu chính để tổng hợp ammonia trong công nghiệp."
+        },
+        {
+          "id": "d",
+          "text": "Nitrogen được dùng làm nhiên liệu đốt cháy tỏa nhiệt trong động cơ."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q17",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong phân tử khí nitrogen N₂, hai nguyên tử nitrogen liên kết với nhau bằng loại liên kết nào dưới đây?",
+      "options": [
+        { "id": "a", "text": "Liên kết đơn bền vững" },
+        {
+          "id": "b",
+          "text": "Liên kết ba gồm một liên kết σ và hai liên kết π"
+        },
+        { "id": "c", "text": "Liên kết ion giữa hai ion nitrogen" },
+        { "id": "d", "text": "Hai liên kết đôi yếu" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q18",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ở nhiệt độ thường, khí nitrogen N₂ khá trơ về mặt hóa học (không duy trì sự cháy, sự hô hấp và ít tham gia phản ứng). Nguyên nhân chính là do:",
+      "options": [
+        { "id": "a", "text": "Phân tử N₂ có kích thước nguyên tử quá lớn" },
+        { "id": "b", "text": "Phân tử N₂ nặng hơn không khí nhiều" },
+        {
+          "id": "c",
+          "text": "Độ âm điện của nitrogen rất nhỏ trong bảng tuần hoàn"
+        },
+        {
+          "id": "d",
+          "text": "Phân tử N₂ có liên kết ba với năng lượng liên kết rất lớn"
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q19",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ở điều kiện thường, đơn chất sulfur (lưu huỳnh) là",
+      "options": [
+        { "id": "a", "text": "chất khí không màu." },
+        {
+          "id": "b",
+          "text": "chất rắn màu vàng, không tan trong nước, tan trong một số dung môi hữu cơ."
+        },
+        { "id": "c", "text": "chất lỏng màu nâu đỏ." },
+        { "id": "d", "text": "chất rắn màu trắng, tan tốt trong nước." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q20",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ứng dụng nào sau đây là của sulfur (lưu huỳnh)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lưu hóa cao su, sản xuất diêm, thuốc trừ sâu, nguyên liệu sản xuất H₂SO₄."
+        },
+        {
+          "id": "b",
+          "text": "Dùng làm chất bán dẫn chính trong vi mạch điện tử."
+        },
+        {
+          "id": "c",
+          "text": "Dùng làm chất tẩy trắng chính trong xử lí nước sinh hoạt."
+        },
+        { "id": "d", "text": "Dùng làm nhiên liệu tên lửa duy nhất." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q21",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi tham gia các phản ứng hóa học, đơn chất sulfur (S) có thể thể hiện những tính chất nào sau đây?",
+      "options": [
+        { "id": "a", "text": "Vừa có tính oxi hóa, vừa có tính khử." },
+        { "id": "b", "text": "Chỉ có tính oxi hóa." },
+        { "id": "c", "text": "Chỉ có tính khử." },
+        { "id": "d", "text": "Không có tính oxi hóa và không có tính khử" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q22",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khoảng bao nhiêu phần trăm tổng lượng lưu huỳnh sản xuất ra hàng năm được dùng để sản xuất axit sulfuric (H₂SO₄)?",
+      "options": [
+        { "id": "a", "text": "Khoảng 50%" },
+        { "id": "b", "text": "Khoảng 70%" },
+        { "id": "c", "text": "Khoảng 90%" },
+        { "id": "d", "text": "Khoảng 99%" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q23",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phát biểu nào sau đây đúng khi nói về nguồn gốc phát thải chính của khí SO₂ gây ô nhiễm môi trường không khí?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Đốt cháy các nhiên liệu hóa thạch chứa tạp chất sulfur."
+        },
+        { "id": "b", "text": "Quá trình hô hấp của động vật và con người." },
+        { "id": "c", "text": "Quá trình quang hợp của cây xanh." },
+        { "id": "d", "text": "Sự bay hơi của nước mưa trong tự nhiên." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q24",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tính chất vật lý của sulfur dioxide (SO₂) là gì?",
+      "options": [
+        { "id": "a", "text": "Khí không màu, không mùi, nặng hơn không khí" },
+        { "id": "b", "text": "Khí không màu, có mùi hắc, nặng hơn không khí" },
+        {
+          "id": "c",
+          "text": "Khí có màu vàng nâu, có mùi hắc, nhẹ hơn không khí"
+        },
+        { "id": "d", "text": "Khí không màu, có mùi ngọt, nhẹ hơn không khí" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q25",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tính chất hóa học nào sau đây MÔ TẢ ĐÚNG về SO₂?",
+      "options": [
+        { "id": "a", "text": "Là oxit bazơ, tác dụng với axit" },
+        {
+          "id": "b",
+          "text": "Là oxit axit, tác dụng với dung dịch bazơ tạo thành muối và nước"
+        },
+        {
+          "id": "c",
+          "text": "Là oxit trung tính, không tác dụng với axit hay bazơ"
+        },
+        {
+          "id": "d",
+          "text": "Là oxit lưỡng tính, tác dụng với cả axit và bazơ"
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q26",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sulfuric acid loãng tác dụng được với chất nào sau đây?",
+      "options": [
+        { "id": "a", "text": "Cu" },
+        { "id": "b", "text": "Ag" },
+        { "id": "c", "text": "Fe" },
+        { "id": "d", "text": "Au" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q27",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ngoài tính acid, H₂SO₄ đặc (đặc biệt khi đun nóng) còn có",
+      "options": [
+        { "id": "a", "text": "tính khử mạnh" },
+        { "id": "b", "text": "tính oxi hoá mạnh" },
+        { "id": "c", "text": "tính base mạnh" },
+        { "id": "d", "text": "hoàn toàn không phản ứng với kim loại" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q28",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đâu không phải là ứng dụng của sulfuric acid?",
+      "options": [
+        { "id": "a", "text": "Sản xuất thuốc nhuộm" },
+        { "id": "b", "text": "Dùng làm nguyên liệu để chế biến thực phẩm" },
+        { "id": "c", "text": "Sản xuất một số loại phân bón hoá học" },
+        { "id": "d", "text": "Chế biến dầu mỏ" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q29",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ứng dụng nào sau đây là ứng dụng của muối sulfate?",
+      "options": [
+        { "id": "a", "text": "Sản xuất nhiên liệu cho động cơ" },
+        {
+          "id": "b",
+          "text": "Sản xuất khoáng chất bổ sung cho phân bón, thức ăn gia súc (MgSO₄)"
+        },
+        { "id": "c", "text": "Sản xuất chất tạo màu cho pháo hoa" },
+        {
+          "id": "d",
+          "text": "Được sử dụng để làm nguyên liệu chính cho sản xuất các loại thuốc kháng sinh và vaccine trong y học"
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q30",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Độ dài của các liên kết S=O; S–O; O–H lần lượt là 142 pm, 157 pm, 97 pm. Các góc của các liên kết O=S=O; O=S–OH; OH–S–OH; S–O–H lần lượt là 123°, 106°, 101°, 108°. Khoảng cách của nguyên tử O liên kết với H đến nguyên tử O không liên kết với H là?",
+      "options": [
+        { "id": "a", "text": "238,96" },
+        { "id": "b", "text": "317,45" },
+        { "id": "c", "text": "152,43" },
+        { "id": "d", "text": "203,76" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q31",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nếu để lọ H₂SO₄ đặc ngoài không khí ẩm, hiện tượng nào sau đây không xảy ra?",
+      "options": [
+        { "id": "a", "text": "Thể tích dung dịch trong lọ tăng" },
+        { "id": "b", "text": "Nồng độ acid giảm" },
+        { "id": "c", "text": "Dung dịch tỏa nhiệt" },
+        { "id": "d", "text": "Khói H₂SO₄ xuất hiện" }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q32",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phát biểu nào sau đây đúng về nitrogen?",
+      "options": [
+        { "id": "a", "text": "Nitrogen chiếm khoảng 78% thể tích không khí." },
+        { "id": "b", "text": "Nitrogen là chất khí có màu nâu đỏ." },
+        {
+          "id": "c",
+          "text": "Nitrogen dễ phản ứng với các chất ở điều kiện thường."
+        },
+        {
+          "id": "d",
+          "text": "Phân tử nitrogen có một liên kết đơn giữa hai nguyên tử nitrogen."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q33",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho khí NH₃ tác dụng với dung dịch HCl. Hiện tượng nào sau đây xảy ra?",
+      "options": [
+        { "id": "a", "text": "Xuất hiện kết tủa màu xanh." },
+        { "id": "b", "text": "Xuất hiện khói trắng." },
+        { "id": "c", "text": "Có khí màu nâu đỏ thoát ra." },
+        { "id": "d", "text": "Dung dịch chuyển sang màu tím." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q34",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Kim loại nào sau đây phản ứng với dung dịch H₂SO₄ loãng, giải phóng khí H₂?",
+      "options": [
+        { "id": "a", "text": "Cu" },
+        { "id": "b", "text": "Ag" },
+        { "id": "c", "text": "Zn" },
+        { "id": "d", "text": "Au" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q35",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho 6,5 gam Zn tác dụng hoàn toàn với dung dịch HCl dư theo phương trình: \nZn + 2HCl → ZnCl₂ + H₂.\nThể tích khí H₂ thu được ở điều kiện chuẩn (25°C, 1 bar) là bao nhiêu? Biết M(Zn) = 65 g/mol và thể tích mol khí ở điều kiện này là 24,79 L/mol.",
+      "options": [
+        { "id": "a", "text": "1,2395 lít" },
+        { "id": "b", "text": "2,479 lít" },
+        { "id": "c", "text": "4,958 lít" },
+        { "id": "d", "text": "0,2479 lít" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q36",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phân tử nitrogen có cấu tạo là:",
+      "options": [
+        { "id": "a", "text": "N=N" },
+        { "id": "b", "text": "N≡N" },
+        { "id": "c", "text": "N-N" },
+        { "id": "d", "text": "N→N" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q37",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phân tử ammonia có dạng hình học nào sau đây?",
+      "options": [
+        { "id": "a", "text": "Chóp tam giác" },
+        { "id": "b", "text": "Chữ T" },
+        { "id": "c", "text": "Chóp tứ giác" },
+        { "id": "d", "text": "Tam giác đều" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q38",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ammonia đóng vai trò chất khử khi tác dụng với chất nào sau đây?",
+      "options": [
+        { "id": "a", "text": "H₂O" },
+        { "id": "b", "text": "HCl" },
+        { "id": "c", "text": "H₃PO₄" },
+        { "id": "d", "text": "O₂ (Pt, t°)" }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q39",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi so sánh phân tử ammonia với ion ammonium, nhận định nào sau đây là đúng?",
+      "options": [
+        { "id": "a", "text": "Đều chứa liên kết ion." },
+        { "id": "b", "text": "Đều có tính acid yếu trong nước." },
+        { "id": "c", "text": "Đều có tính base yếu trong nước." },
+        { "id": "d", "text": "Đều chứa nguyên tử N có số oxi hóa là -3." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q40",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Các gói snack được làm phồng lên bằng khí X không màu, không mùi, nhẹ hơn không khí, giúp tăng thời gian bảo quản bánh. X là khí nào sau đây?",
+      "options": [
+        { "id": "a", "text": "O₂" },
+        { "id": "b", "text": "N₂" },
+        { "id": "c", "text": "NH₃" },
+        { "id": "d", "text": "CO₂" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q41",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nitrogen nhẹ hơn không khí bao nhiêu lần, biết M(N₂) = 28 g/mol và khối lượng mol trung bình của không khí xấp xỉ 29 g/mol?",
+      "options": [
+        { "id": "a", "text": "Nặng hơn 1,036 lần" },
+        { "id": "b", "text": "Nhẹ hơn 1,036 lần" },
+        { "id": "c", "text": "Nặng hơn 0,966 lần" },
+        { "id": "d", "text": "Nhẹ hơn 0,966 lần" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q42",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Số liên kết pi và số liên kết sigma trong phân tử nitrogen lần lượt là:",
+      "options": [
+        { "id": "a", "text": "2 và 1" },
+        { "id": "b", "text": "0 và 3" },
+        { "id": "c", "text": "3 và 0" },
+        { "id": "d", "text": "1 và 2" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q43",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong phản ứng hóa học với oxygen, nitrogen đóng vai trò là:",
+      "options": [
+        { "id": "a", "text": "Chất oxi hóa" },
+        { "id": "b", "text": "Base" },
+        { "id": "c", "text": "Chất khử" },
+        { "id": "d", "text": "Acid" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q44",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong các hợp chất hóa học sau, hợp chất nào nitrogen có số oxi hóa cực tiểu?",
+      "options": [
+        { "id": "a", "text": "(NH₄)₂SO₄" },
+        { "id": "b", "text": "N₂" },
+        { "id": "c", "text": "NO₂" },
+        { "id": "d", "text": "HNO₂" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q45",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong tự nhiên, nguyên tố nitrogen có hai đồng vị bền là ¹⁴N (99,63%) và ¹⁵N (0,37%). Nguyên tử khối trung bình của nitrogen là:",
+      "options": [
+        { "id": "a", "text": "14,000" },
+        { "id": "b", "text": "14,004" },
+        { "id": "c", "text": "14,037" },
+        { "id": "d", "text": "14,036" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q46",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tìm phát biểu sai:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nitrogen là chất rắn không màu, không mùi, không vị."
+        },
+        { "id": "b", "text": "Nitrogen nhẹ hơn không khí." },
+        { "id": "c", "text": "Nitrogen tan rất ít trong nước." },
+        { "id": "d", "text": "Nitrogen không duy trì sự cháy và hô hấp." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q47",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Aluminium nitride là vật liệu có độ dẫn nhiệt cao và đặc tính cách điện tuyệt vời. Công thức hóa học của aluminium nitride là:",
+      "options": [
+        { "id": "a", "text": "Al₃N" },
+        { "id": "b", "text": "AlN" },
+        { "id": "c", "text": "AlN₃" },
+        { "id": "d", "text": "Al₂N₃" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q48",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong những cơn mưa dông kèm sấm sét, nitrogen kết hợp trực tiếp với oxygen tạo sản phẩm là:",
+      "options": [
+        { "id": "a", "text": "NO" },
+        { "id": "b", "text": "N₂O" },
+        { "id": "c", "text": "NH₃" },
+        { "id": "d", "text": "NO₂" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q49",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho các hợp chất sau: NH₄Cl, N₂O₅, NO, HNO₂. Số oxi hóa của N trong các hợp chất trên lần lượt là:",
+      "options": [
+        { "id": "a", "text": "-3, +4, +5, +2" },
+        { "id": "b", "text": "-3, +5, +2, +3" },
+        { "id": "c", "text": "+3, +4, +5, +2" },
+        { "id": "d", "text": "-3, +2, +4, +5" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q50",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong tự nhiên, nguyên tố nitrogen tồn tại chủ yếu ở dạng đồng vị nào?",
+      "options": [
+        { "id": "a", "text": "¹⁴N" },
+        { "id": "b", "text": "¹³N" },
+        { "id": "c", "text": "¹⁵N" },
+        { "id": "d", "text": "¹²N" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-mc-q51",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phản ứng nào sau đây nitrogen thể hiện tính khử?",
+      "options": [
+        { "id": "a", "text": "N₂ + O₂ → 2NO" },
+        { "id": "b", "text": "N₂ + 3H₂ → 2NH₃" },
+        { "id": "c", "text": "N₂ + 6Li → 2Li₃N" },
+        { "id": "d", "text": "N₂ + 3Ca → Ca₃N₂" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-sa-q1",
+      "section": "Phần II: Trả lời ngắn",
+      "type": "short-answer",
+      "content": "Iodine bị phân hủy bởi nhiệt theo phản ứng sau: I₂(g) ⇌ 2I(g). Ở 727°C hằng số cân bằng của phản ứng Kc = 3,80.10⁻⁵. Cho 0,0456 mol I₂ vào một bình kín dung tích 2,30 lít ở 727°C. Tính nồng độ của I₂ ở trạng thái cân bằng?\n(làm tròn đến 2 chữ số thập phân)",
+      "answer": "0,02",
+      "acceptedAnswers": ["0,02", "0.02"],
+      "score": 0.5
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-sa-q2",
+      "section": "Phần II: Trả lời ngắn",
+      "type": "short-answer",
+      "content": "Nabica là loại thuốc có thành phần chính là NaHCO₃, dùng để trung hoà lượng HCl dư trong dạ dày. Giả thiết nồng độ HCl trong dịch vị là 0,035 M. Cho biết phương trình của phản ứng trung hòa xảy ra trong dạ dày: NaHCO₃ + HCl → NaCl + H₂O + CO₂. Tính thể tích dịch vị được trung hoà khi bệnh nhân uống 0,588 gam NaHCO₃ (làm tròn đến hàng đơn vị của mL).",
+      "answer": "200",
+      "acceptedAnswers": ["200", "200ml", "200 mL"],
+      "score": 0.5
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-tf-q1",
+      "section": "Phần III: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Cho các phát biểu sau đây. Chọn đúng hoặc sai cho từng ý.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Khi tăng áp suất của hệ phản ứng tổng hợp ammonia (N₂ + 3H₂ ⇌ 2NH₃), độ chuyển hóa của N₂ tăng lên và hằng số cân bằng Kc của phản ứng cũng tăng theo tương ứng.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Dẫn khí ammonia (NH₃) ẩm đi qua mẩu giấy quỳ tím khô thì giấy quỳ tím ngay lập tức chuyển sang màu xanh.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Nhiệt phân hoàn toàn muối NH₄NO₃ ở nhiệt độ thích hợp, sản phẩm khí thu được gồm hơi nước và khí nitrogen (N₂).",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Sục từ từ đến dư khí NH₃ vào dung dịch Cl₂ bão hòa, hiện tượng quan sát được là xuất hiện kết tủa trắng của NH₄Cl.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-tf-q2",
+      "section": "Phần III: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Cho các phát biểu sau đây. Chọn đúng hoặc sai cho từng ý.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Một dung dịch chứa đồng thời các ion: Fe²⁺, H⁺ và NO₃⁻ có thể tồn tại ổn định lâu dài với nhau nếu không có tác động từ bên ngoài.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Trong dung dịch HNO₃ đặc, các kim loại Al và Fe bị thụ động hóa ở nhiệt độ thường.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Cho một lượng bột Fe dư vào dung dịch HNO₃ loãng (đã hết acid), dung dịch thu được sau phản ứng chỉ chứa duy nhất muối Fe(NO₃)₂.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Dung dịch HNO₃ đậm đặc có khả năng hòa tan hoàn toàn kim loại vàng (Au) khi đun nóng.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-tf-q3",
+      "section": "Phần III: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Cho các phát biểu sau đây. Chọn đúng hoặc sai cho từng ý.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Khí SO₂ tan trong nước tạo thành dung dịch chứa acid mạnh H₂SO₃, làm quỳ tím hóa đỏ rõ rệt.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Ở điều kiện thường, sulfur tồn tại dưới hai dạng thù hình là tà phương (Sα) và đơn tà (Sβ), chúng có thể chuyển hóa lẫn nhau phụ thuộc vào nhiệt độ của hệ.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Bột sulfur phản ứng mãnh liệt với khí oxygen ngay ở nhiệt độ phòng khi tiếp xúc để tạo ra khí SO₂ có mùi hắc đặc trưng.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Khí SO₂ là một trong những nguyên nhân chính gây ra hiện tượng mưa acid",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-giua-ky-1-tf-q4",
+      "section": "Phần III: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Cho các phát biểu sau đây. Chọn đúng hoặc sai cho từng ý.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Dung dịch H₂SO₄ đặc có tính háo nước mạnh nên có thể dùng để làm khô tất cả các loại khí ẩm thông thường, bao gồm cả khí NH₃ và H₂S.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Cho lá đồng nguyên chất vào dung dịch H₂SO₄ đặc, nguội thì không quan sát thấy hiện tượng gì; chỉ khi đun nóng dung dịch mới bắt đầu có khí SO₂ thoát ra và dung dịch chuyển sang màu xanh lam.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Trong phản ứng giữa H2SO4 đặc với kim loại Cu, H2SO4 đóng vai trò là chất khử.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Hiện tượng đường sucrose (C₁₂H₂₂O₁₁) bị hóa đen khi gặp H₂SO₄ đặc xảy ra chủ yếu do quá trình acid oxi hóa trực tiếp đường thành carbon đơn chất.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    }
+  ]
+}

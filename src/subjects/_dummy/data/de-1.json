@@ -1,0 +1,54 @@
+{
+  "id": "dummy-de-1",
+  "title": "Đề thi thử nghiệm tính năng",
+  "duration": 15,
+  "questions": [
+    {
+      "id": "dummy-q1",
+      "type": "multiple-choice",
+      "content": "Đây là câu hỏi trắc nghiệm mẫu. 1 + 1 bằng mấy?",
+      "options": [
+        { "id": "a", "text": "1" },
+        { "id": "b", "text": "2" },
+        { "id": "c", "text": "3" },
+        { "id": "d", "text": "4" }
+      ],
+      "correctOptionId": "b",
+      "explanation": "1 + 1 = 2. Quá dễ phải không nào!"
+    },
+    {
+      "id": "dummy-q2",
+      "type": "true-false",
+      "content": "Cho các phát biểu sau về Trái Đất:",
+      "statements": [
+        { "id": "s1", "text": "Trái Đất hình cầu.", "correct": true },
+        {
+          "id": "s2",
+          "text": "Mặt Trời quay quanh Trái Đất.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "dummy-q3",
+      "type": "short-answer",
+      "content": "Số nguyên tố nhỏ nhất là số mấy? (Nhập số)",
+      "answer": "2",
+      "maxLength": 2
+    },
+    {
+      "id": "dummy-q4",
+      "type": "fill-blank",
+      "content": "Nước sôi ở nhiệt độ {{b1}} độ C và đóng băng ở {{b2}} độ C.",
+      "blanks": [
+        { "id": "b1", "correctAnswerId": "o1" },
+        { "id": "b2", "correctAnswerId": "o2" }
+      ],
+      "options": [
+        { "id": "o1", "text": "100" },
+        { "id": "o2", "text": "0" },
+        { "id": "o3", "text": "50" }
+      ]
+    }
+  ]
+}

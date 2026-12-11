@@ -1,0 +1,1687 @@
+{
+  "id": "hoa-hoc-on-tap-chuong-1",
+  "title": "Đề cương ôn tập Hoá học 11 - Chương 1: Cân bằng hoá học",
+  "duration": 45,
+  "questions": [
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q1",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phản ứng thuận nghịch là phản ứng",
+      "options": [
+        {
+          "id": "a",
+          "text": "chỉ xảy ra theo một chiều xác định, cho đến khi chất phản ứng hết."
+        },
+        {
+          "id": "b",
+          "text": "xảy ra đồng thời theo hai chiều trái ngược nhau trong cùng điều kiện."
+        },
+        { "id": "c", "text": "chỉ xảy ra khi có mặt chất xúc tác thích hợp." },
+        {
+          "id": "d",
+          "text": "luôn xảy ra hoàn toàn, chỉ tạo ra sản phẩm duy nhất."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Ví dụ: $Cl_2 + H_2O \\rightleftharpoons HCl + HClO$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q2",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ở trạng thái cân bằng hóa học,",
+      "options": [
+        {
+          "id": "a",
+          "text": "phản ứng thuận và phản ứng nghịch đều dừng lại hoàn toàn."
+        },
+        {
+          "id": "b",
+          "text": "tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch."
+        },
+        {
+          "id": "c",
+          "text": "nồng độ các chất phản ứng luôn bằng nồng độ các chất sản phẩm."
+        },
+        {
+          "id": "d",
+          "text": "trong hệ chỉ còn chất sản phẩm, không còn chất phản ứng."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Cân bằng hóa học là cân bằng động."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q3",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cân bằng hóa học được gọi là cân bằng động vì",
+      "options": [
+        {
+          "id": "a",
+          "text": "các phân tử trong hệ ngừng chuyển động khi đạt cân bằng."
+        },
+        {
+          "id": "b",
+          "text": "phản ứng thuận và phản ứng nghịch vẫn tiếp tục xảy ra với tốc độ bằng nhau."
+        },
+        {
+          "id": "c",
+          "text": "nồng độ các chất trong hệ liên tục thay đổi theo thời gian."
+        },
+        {
+          "id": "d",
+          "text": "hệ luôn ở trạng thái tĩnh, không có phản ứng hóa học nào xảy ra."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q4",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hằng số cân bằng $K_c$ của một phản ứng thuận nghịch",
+      "options": [
+        {
+          "id": "a",
+          "text": "thay đổi khi thay đổi nồng độ ban đầu của các chất."
+        },
+        {
+          "id": "b",
+          "text": "thay đổi khi thay đổi áp suất chung của hệ (ở nhiệt độ không đổi)."
+        },
+        {
+          "id": "c",
+          "text": "có giá trị không đổi ở một nhiệt độ xác định, không phụ thuộc nồng độ đầu."
+        },
+        { "id": "d", "text": "thay đổi khi thêm chất xúc tác vào hệ." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "Với phản ứng $aA + bB \\rightleftharpoons cC + dD$ thì $K_c = \\frac{[C]^c \\cdot [D]^d}{[A]^a \\cdot [B]^b}$ (chất rắn không có mặt trong biểu thức). $K_c$ là hằng số và chỉ phụ thuộc nhiệt độ."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q5",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Vai trò của chất xúc tác đối với một phản ứng thuận nghịch đang ở trạng thái cân bằng là",
+      "options": [
+        { "id": "a", "text": "làm cân bằng chuyển dịch theo chiều thuận." },
+        { "id": "b", "text": "làm cân bằng chuyển dịch theo chiều nghịch." },
+        { "id": "c", "text": "làm tăng giá trị hằng số cân bằng $K_c$." },
+        {
+          "id": "d",
+          "text": "không làm chuyển dịch cân bằng, chỉ giúp hệ đạt trạng thái cân bằng nhanh hơn."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25,
+      "explanation": "Chất xúc tác chỉ làm tăng tốc độ phản ứng, không ảnh hưởng đến cân bằng và được bảo toàn sau phản ứng."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q6",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong biểu thức hằng số cân bằng $K_c$ của một phản ứng có chất rắn tham gia,",
+      "options": [
+        { "id": "a", "text": "nồng độ chất rắn được lấy bằng 1." },
+        {
+          "id": "b",
+          "text": "nồng độ chất rắn không xuất hiện trong biểu thức."
+        },
+        {
+          "id": "c",
+          "text": "nồng độ chất rắn được tính theo đơn vị mol/L như chất khí."
+        },
+        {
+          "id": "d",
+          "text": "nồng độ chất rắn luôn bằng nồng độ ban đầu của nó."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q7",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Theo nguyên lí chuyển dịch cân bằng Le Chatelier, một hệ đang ở trạng thái cân bằng khi chịu tác động từ bên ngoài (biến đổi nồng độ, nhiệt độ, áp suất) thì cân bằng sẽ chuyển dịch theo chiều",
+      "options": [
+        { "id": "a", "text": "làm tăng thêm tác động đó." },
+        { "id": "b", "text": "chống lại tác động đó." },
+        { "id": "c", "text": "không đổi so với trạng thái ban đầu." },
+        { "id": "d", "text": "ngẫu nhiên, không tuân theo một quy luật nào." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Xét cân bằng $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$, $\\Delta_rH^\\circ_{298} < 0$. a) Tăng nồng độ $H_2$ → chiều thuận. b) Lấy bớt $NH_3$ → chiều thuận. c) Giảm nhiệt độ → chiều tỏa nhiệt (thuận). d) Tăng áp suất → chiều giảm số mol khí (thuận). e) Chất xúc tác không làm chuyển dịch cân bằng. Quy tắc: tăng nhiệt ưu tiên chiều thu nhiệt, giảm nhiệt ưu tiên chiều tỏa nhiệt."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q8",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho phản ứng $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$, phản ứng thuận tỏa nhiệt ($\\Delta_rH^\\circ_{298} < 0$). Khi tăng nhiệt độ của hệ đang ở trạng thái cân bằng, cân bằng sẽ chuyển dịch theo chiều nào?",
+      "options": [
+        { "id": "a", "text": "Chiều thuận, vì đây là phản ứng tỏa nhiệt." },
+        {
+          "id": "b",
+          "text": "Chiều nghịch, vì tăng nhiệt độ ưu tiên chiều thu nhiệt."
+        },
+        {
+          "id": "c",
+          "text": "Không chuyển dịch vì nhiệt độ không ảnh hưởng đến cân bằng."
+        },
+        {
+          "id": "d",
+          "text": "Chiều thuận, vì tăng nhiệt độ luôn làm tăng hiệu suất chiều thuận."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q9",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho cân bằng $2SO_2(g) + O_2(g) \\rightleftharpoons 2SO_3(g)$. Khi tăng áp suất chung của hệ bằng cách nén thể tích (ở nhiệt độ không đổi), cân bằng sẽ chuyển dịch theo chiều nào?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chiều thuận, vì chiều thuận làm giảm tổng số mol khí trong hệ."
+        },
+        {
+          "id": "b",
+          "text": "Chiều nghịch, vì chiều nghịch làm giảm tổng số mol khí trong hệ."
+        },
+        {
+          "id": "c",
+          "text": "Không chuyển dịch vì số mol khí hai chiều bằng nhau."
+        },
+        {
+          "id": "d",
+          "text": "Chiều thuận, vì áp suất luôn làm tăng hiệu suất chiều thuận trong mọi phản ứng."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Với cân bằng $N_2(g) + O_2(g) \\rightleftharpoons 2NO(g)$ (tổng số mol khí hai vế đều bằng 2) thì thay đổi áp suất không ảnh hưởng đến cân bằng."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q10",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Biểu thức hằng số cân bằng $K_c$ của phản ứng $H_2(g) + I_2(g) \\rightleftharpoons 2HI(g)$ là",
+      "options": [
+        { "id": "a", "text": "$K_c = \\frac{[HI]}{[H_2][I_2]}$" },
+        { "id": "b", "text": "$K_c = \\frac{[HI]^2}{[H_2][I_2]}$" },
+        { "id": "c", "text": "$K_c = \\frac{[H_2][I_2]}{[HI]^2}$" },
+        { "id": "d", "text": "$K_c = [H_2][I_2][HI]$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q11",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho cân bằng $CaCO_3(s) \\rightleftharpoons CaO(s) + CO_2(g)$. Biểu thức hằng số cân bằng $K_c$ của phản ứng này là",
+      "options": [
+        { "id": "a", "text": "$K_c = \\frac{[CaO][CO_2]}{[CaCO_3]}$" },
+        { "id": "b", "text": "$K_c = [CO_2]$" },
+        { "id": "c", "text": "$K_c = \\frac{[CaCO_3]}{[CaO][CO_2]}$" },
+        { "id": "d", "text": "$K_c = \\frac{[CaO]}{[CaCO_3]}$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q12",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong lò nung vôi công nghiệp, phản ứng $CaCO_3(s) \\rightleftharpoons CaO(s) + CO_2(g)$ là phản ứng thu nhiệt. Để tăng hiệu suất chuyển hóa đá vôi thành vôi sống, người ta thường",
+      "options": [
+        { "id": "a", "text": "tăng áp suất trong lò nung." },
+        {
+          "id": "b",
+          "text": "nung ở nhiệt độ cao và để khí $CO_2$ thoát dần ra khỏi lò."
+        },
+        { "id": "c", "text": "giảm nhiệt độ nung xuống mức thấp nhất có thể." },
+        {
+          "id": "d",
+          "text": "bơm thêm khí $CO_2$ vào lò trong quá trình nung."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Để cân bằng dịch theo chiều thuận: giảm nồng độ $CO_2$ (tách bớt ra khỏi hệ); tăng nhiệt độ; giảm áp suất chung."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q13",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong công nghiệp, ammonia được tổng hợp theo phản ứng: $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$, $\\Delta_rH^\\circ_{298} = -92 \\text{ kJ}$. Để cân bằng chuyển dịch theo chiều thuận, tăng hiệu suất tổng hợp $NH_3$, người ta tiến hành phản ứng ở điều kiện nào sau đây?",
+      "options": [
+        { "id": "a", "text": "Nhiệt độ cao, áp suất thấp." },
+        {
+          "id": "b",
+          "text": "Nhiệt độ vừa phải (không quá cao), áp suất cao, có xúc tác Fe để rút ngắn thời gian đạt cân bằng."
+        },
+        {
+          "id": "c",
+          "text": "Nhiệt độ cao, áp suất cao và không cần xúc tác."
+        },
+        {
+          "id": "d",
+          "text": "Nhiệt độ thấp nhất có thể, áp suất thấp nhất có thể."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Để cân bằng dịch theo chiều thuận: giảm nồng độ $NH_3$ (tách bớt $NH_3$), tăng nồng độ $N_2$ và $H_2$; giảm nhiệt độ; tăng áp suất chung. Tuy nhiên nếu giảm nhiệt độ quá thấp thì tốc độ phản ứng giảm, lượng $NH_3$ tạo thành trong cùng thời gian ít đi, hiệu suất thực tế giảm. Vì vậy chọn nhiệt độ vừa phải kèm chất xúc tác."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q14",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong sản xuất sulfuric acid theo phương pháp tiếp xúc, giai đoạn oxi hóa $SO_2$ tuân theo cân bằng $2SO_2(g) + O_2(g) \\rightleftharpoons 2SO_3(g)$. Trong thực tế, người ta dùng lượng không khí (oxygen) dư so với lượng cần theo phản ứng. Biện pháp này nhằm mục đích gì theo nguyên lí Le Chatelier?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Làm giảm nồng độ $SO_2$ để cân bằng chuyển dịch theo chiều nghịch."
+        },
+        {
+          "id": "b",
+          "text": "Tăng nồng độ $O_2$, làm cân bằng chuyển dịch theo chiều thuận, tăng hiệu suất chuyển hóa $SO_2$ thành $SO_3$."
+        },
+        { "id": "c", "text": "Làm giảm áp suất chung của hệ phản ứng." },
+        {
+          "id": "d",
+          "text": "Không ảnh hưởng đến chuyển dịch cân bằng vì $O_2$ không phải chất xúc tác."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q15",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong một thí nghiệm mô phỏng quá trình tổng hợp ammonia, ở một nhiệt độ xác định, hỗn hợp khí $N_2$, $H_2$, $NH_3$ đạt trạng thái cân bằng trong bình kín thể tích 1 lít với $[N_2] = 1$ mol/L, $[H_2] = 1$ mol/L, $[NH_3] = 2$ mol/L. Giá trị hằng số cân bằng $K_c$ của phản ứng $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$ ở nhiệt độ này là",
+      "options": [
+        { "id": "a", "text": "4" },
+        { "id": "b", "text": "2" },
+        { "id": "c", "text": "0,25" },
+        { "id": "d", "text": "16" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$K_c = \\frac{[NH_3]^2}{[N_2][H_2]^3} = \\frac{2^2}{1 \\cdot 1^3} = 4$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q16",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Người ta khảo sát cân bằng $H_2(g) + I_2(g) \\rightleftharpoons 2HI(g)$ trong bình kín ở nhiệt độ không đổi. Tại trạng thái cân bằng, $[H_2] = 0,1$ mol/L, $[I_2] = 0,1$ mol/L, $[HI] = 0,8$ mol/L. Giá trị $K_c$ của phản ứng là",
+      "options": [
+        { "id": "a", "text": "64" },
+        { "id": "b", "text": "8" },
+        { "id": "c", "text": "0,64" },
+        { "id": "d", "text": "6,4" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$K_c = \\frac{[HI]^2}{[H_2][I_2]} = \\frac{0,8^2}{0,1 \\times 0,1} = 64$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q17",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khảo sát cân bằng $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$ trong bình kín thể tích 1 lít ở nhiệt độ $T$. Ban đầu cho vào bình 3 mol $N_2$ và 8 mol $H_2$ (chưa có $NH_3$). Khi hệ đạt trạng thái cân bằng, số mol $NH_3$ thu được là 4 mol. Giá trị hằng số cân bằng $K_c$ ở nhiệt độ $T$ là",
+      "options": [
+        { "id": "a", "text": "2" },
+        { "id": "b", "text": "8" },
+        { "id": "c", "text": "0,5" },
+        { "id": "d", "text": "16" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Thể tích 1 lít nên số mol bằng nồng độ mol/L. Ban đầu: $N_2$ = 3, $H_2$ = 8, $NH_3$ = 0. Phản ứng: $N_2$ = 2, $H_2$ = 6, tạo $NH_3$ = 4. Cân bằng: $N_2$ = 1, $H_2$ = 2, $NH_3$ = 4. $K_c = \\frac{4^2}{1 \\cdot 2^3} = 2$. Hiệu suất tính theo $H_2$ là $\\frac{6}{8} \\times 100\\% = 75\\%$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q18",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong công nghiệp tổng hợp ammonia theo quy trình Haber–Bosch, hỗn hợp khí sau phản ứng được làm lạnh nhanh để hóa lỏng và tách $NH_3$ ra khỏi hệ; phần khí $N_2$, $H_2$ chưa phản ứng được đưa trở lại bình để tiếp tục phản ứng. Việc liên tục tách $NH_3$ ra khỏi hệ có tác dụng gì đối với cân bằng $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Làm giảm nồng độ $NH_3$, cân bằng chuyển dịch theo chiều nghịch để bù lại, làm giảm hiệu suất chung."
+        },
+        {
+          "id": "b",
+          "text": "Làm giảm nồng độ $NH_3$, cân bằng chuyển dịch theo chiều thuận, giúp tiếp tục chuyển hóa thêm $N_2$, $H_2$ thành $NH_3$, tăng hiệu suất chung của quy trình."
+        },
+        {
+          "id": "c",
+          "text": "Không ảnh hưởng đến chuyển dịch cân bằng vì $NH_3$ đã tách ra khỏi hệ phản ứng."
+        },
+        {
+          "id": "d",
+          "text": "Làm hằng số cân bằng $K_c$ của phản ứng tăng lên."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q19",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Chất điện li là chất khi tan trong nước (hoặc nóng chảy)",
+      "options": [
+        { "id": "a", "text": "phân li hoàn toàn thành ion." },
+        { "id": "b", "text": "phân li ra ion." },
+        { "id": "c", "text": "không phân li ra ion." },
+        { "id": "d", "text": "chỉ tồn tại ở dạng phân tử, không tạo ion." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Tổng quát: $AB \\xrightarrow{\\text{tan trong nước / nóng chảy}} A^+ + B^-$. Ví dụ: $CH_3COOH \\rightleftharpoons CH_3COO^- + H^+$; $(NH_4)_3PO_4 \\rightarrow 3NH_4^+ + PO_4^{3-}$; $CuSO_4 \\rightarrow Cu^{2+} + SO_4^{2-}$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q20",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Chất điện li mạnh là chất khi tan trong nước, các phân tử hòa tan",
+      "options": [
+        { "id": "a", "text": "đều phân li hoàn toàn ra ion." },
+        { "id": "b", "text": "chỉ một phần phân li ra ion." },
+        { "id": "c", "text": "hoàn toàn không phân li ra ion." },
+        {
+          "id": "d",
+          "text": "phân li ra ion rồi các ion lại kết hợp trở lại thành phân tử."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Chất điện li mạnh phân li hoàn toàn (→). Gồm: tất cả các muối tan; acid mạnh (HCl, HBr, HI, HNO₃, H₂SO₄); base mạnh (NaOH, KOH, Ba(OH)₂). Ví dụ: $H_2SO_4 \\rightarrow 2H^+ + SO_4^{2-}$. Chất điện li yếu phân li một phần (↔), ví dụ $CH_3COOH \\rightleftharpoons CH_3COO^- + H^+$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q21",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Chất điện li yếu là chất khi tan trong nước,",
+      "options": [
+        { "id": "a", "text": "phân li hoàn toàn ra ion." },
+        {
+          "id": "b",
+          "text": "chỉ một phần số phân tử hòa tan phân li ra ion, phần còn lại tồn tại ở dạng phân tử; trong dung dịch tồn tại cân bằng điện li."
+        },
+        { "id": "c", "text": "hoàn toàn không phân li ra ion." },
+        { "id": "d", "text": "phân li ra ion nhưng không tồn tại cân bằng." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q22",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Theo thuyết Brønsted – Lowry, acid là chất",
+      "options": [
+        {
+          "id": "a",
+          "text": "có khả năng nhường proton ($H^+$) cho chất khác."
+        },
+        { "id": "b", "text": "có khả năng nhận proton ($H^+$) từ chất khác." },
+        { "id": "c", "text": "làm quỳ tím chuyển sang màu xanh." },
+        { "id": "d", "text": "không tan được trong nước." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Acid là chất cho proton $H^+$. Ví dụ: $HCl + H_2O \\rightarrow H_3O^+ + Cl^-$ (HCl cho nước proton). Base là chất nhận proton $H^+$. Ví dụ: $NH_3 + H_2O \\rightleftharpoons NH_4^+ + OH^-$; $CO_3^{2-} + H_2O \\rightleftharpoons HCO_3^- + OH^-$. Chất lưỡng tính vừa thể hiện tính acid, vừa thể hiện tính base."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q23",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Theo thuyết Brønsted – Lowry, base là chất",
+      "options": [
+        {
+          "id": "a",
+          "text": "có khả năng nhường proton ($H^+$) cho chất khác."
+        },
+        { "id": "b", "text": "có khả năng nhận proton ($H^+$) từ chất khác." },
+        { "id": "c", "text": "luôn làm quỳ tím chuyển sang màu đỏ." },
+        { "id": "d", "text": "luôn phải chứa nhóm $-OH$ trong phân tử." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q24",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ở $25^\\circ C$, tích số ion của nước có giá trị",
+      "options": [
+        { "id": "a", "text": "$K_w = [H^+][OH^-] = 10^{-7}$" },
+        { "id": "b", "text": "$K_w = [H^+][OH^-] = 10^{-14}$" },
+        { "id": "c", "text": "$K_w = [H^+] + [OH^-] = 10^{-14}$" },
+        { "id": "d", "text": "$K_w = [H^+]/[OH^-] = 10^{-14}$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "$H_2O \\rightleftharpoons H^+ + OH^-$ có $K_c = \\frac{[H^+][OH^-]}{[H_2O]}$, suy ra $K_c \\cdot [H_2O] = [H^+][OH^-] = K_w = 10^{-14}$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q25",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "pH của một dung dịch được xác định theo biểu thức",
+      "options": [
+        { "id": "a", "text": "$pH = [H^+]$" },
+        { "id": "b", "text": "$pH = \\log[H^+]$" },
+        { "id": "c", "text": "$pH = -\\log[H^+]$" },
+        { "id": "d", "text": "$pH = -\\log[OH^-]$" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "Nếu $[H^+] = 10^{-a}$ M thì $pH = a$. Tương tự $pOH = -\\log[OH^-]$ và $pH + pOH = 14$. Môi trường acid: $pH < 7$; base: $pH > 7$; trung tính: $pH = 7$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q26",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ở $25^\\circ C$, dung dịch có $pH = 7$ là dung dịch có môi trường",
+      "options": [
+        { "id": "a", "text": "acid." },
+        { "id": "b", "text": "base (kiềm)." },
+        { "id": "c", "text": "trung tính." },
+        { "id": "d", "text": "không xác định được nếu thiếu dữ kiện." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q27",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ở $25^\\circ C$, hệ thức liên hệ giữa pH và pOH của một dung dịch là",
+      "options": [
+        { "id": "a", "text": "$pH + pOH = 14$" },
+        { "id": "b", "text": "$pH - pOH = 14$" },
+        { "id": "c", "text": "$pH \\times pOH = 14$" },
+        { "id": "d", "text": "$pH = pOH$" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q28",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ở $25^\\circ C$, dung dịch có $pH = 3$ là dung dịch có môi trường",
+      "options": [
+        { "id": "a", "text": "acid, vì $pH < 7$." },
+        { "id": "b", "text": "base, vì $pH < 7$." },
+        { "id": "c", "text": "trung tính." },
+        { "id": "d", "text": "không xác định được vì thiếu dữ kiện." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q29",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi nhỏ vài giọt phenolphthalein vào một dung dịch base, hiện tượng quan sát được là",
+      "options": [
+        {
+          "id": "a",
+          "text": "dung dịch từ không màu chuyển sang màu hồng (đỏ tím)."
+        },
+        { "id": "b", "text": "dung dịch từ màu hồng chuyển sang không màu." },
+        { "id": "c", "text": "dung dịch chuyển từ xanh sang đỏ." },
+        { "id": "d", "text": "dung dịch không đổi màu." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Phenolphthalein không màu trong môi trường acid và trung tính, màu hồng trong môi trường base."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q30",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong dung dịch nước, muối ammonium chloride ($NH_4Cl$) bị thủy phân tạo môi trường",
+      "options": [
+        {
+          "id": "a",
+          "text": "acid, vì ion $NH_4^+$ (gốc từ base yếu $NH_3$) nhường proton cho nước."
+        },
+        { "id": "b", "text": "base, vì ion $Cl^-$ nhận proton của nước." },
+        { "id": "c", "text": "trung tính vì $NH_4Cl$ là muối trung hòa." },
+        { "id": "d", "text": "base vì $NH_4Cl$ có nguồn gốc từ acid mạnh." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$NH_4Cl \\rightarrow NH_4^+ + Cl^-$, sau đó $NH_4^+ \\rightleftharpoons NH_3 + H^+$. Muối tạo bởi base mạnh + acid mạnh (như NaCl) → trung tính; base mạnh + acid yếu (như Na₂CO₃) → base; base yếu + acid mạnh (như AlCl₃) → acid."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q31",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nước mưa tự nhiên (không ô nhiễm) thường có pH khoảng 5,6 do hòa tan khí $CO_2$ trong không khí tạo acid carbonic yếu. Một mẫu nước mưa đo được gần khu vực nhà máy nhiệt điện có $pH = 4,2$. So với nước mưa tự nhiên, mẫu nước mưa này",
+      "options": [
+        {
+          "id": "a",
+          "text": "có nồng độ $H^+$ thấp hơn, do ít bị ô nhiễm hơn."
+        },
+        {
+          "id": "b",
+          "text": "có nồng độ $H^+$ cao hơn, được gọi là mưa acid, thường do khí $SO_2$, $NO_x$ hòa tan vào nước mưa."
+        },
+        { "id": "c", "text": "có tính base mạnh hơn nước mưa tự nhiên." },
+        { "id": "d", "text": "có pH không đổi so với nước mưa tự nhiên." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Nước mưa tự nhiên có $[H^+] = 10^{-5,6}$ M; mẫu đo được có $[H^+] = 10^{-4,2}$ M, lớn hơn."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q32",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "pH máu người bình thường được duy trì ổn định trong khoảng 7,35 – 7,45 nhờ các hệ đệm trong cơ thể (như hệ đệm carbonic acid – bicarbonate). Nếu pH máu giảm xuống dưới 7,35, tình trạng này được gọi là",
+      "options": [
+        {
+          "id": "a",
+          "text": "nhiễm kiềm (alkalosis), máu có tính base hơn bình thường."
+        },
+        {
+          "id": "b",
+          "text": "nhiễm acid (acidosis), nồng độ $H^+$ trong máu tăng so với bình thường."
+        },
+        { "id": "c", "text": "không ảnh hưởng gì đến cơ thể." },
+        { "id": "d", "text": "máu trở thành dung dịch trung tính hoàn toàn." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q33",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dịch vị dạ dày người có pH khoảng 1,5 – 3,5 do chứa hydrochloric acid ($HCl$), giúp tiêu hóa thức ăn và diệt khuẩn. Nồng độ ion $H^+$ trong dịch vị dạ dày ở $pH = 2$ là",
+      "options": [
+        { "id": "a", "text": "0,01 mol/L" },
+        { "id": "b", "text": "0,02 mol/L" },
+        { "id": "c", "text": "0,1 mol/L" },
+        { "id": "d", "text": "2 mol/L" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$pH = 2 \\Rightarrow [H^+] = 10^{-2}$ M $= 0,01$ M."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q34",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Để kiểm tra độ chua của đất trồng trọt, người ta đo pH của mẫu đất hòa với nước cất. Một mẫu đất có $pH = 5$ được xem là đất chua, cần bón vôi để cải tạo. Nồng độ ion $OH^-$ trong dung dịch đất này ở $25^\\circ C$ là",
+      "options": [
+        { "id": "a", "text": "$10^{-5}$ mol/L" },
+        { "id": "b", "text": "$10^{-9}$ mol/L" },
+        { "id": "c", "text": "$10^{-14}$ mol/L" },
+        { "id": "d", "text": "$5 \\times 10^{-9}$ mol/L" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "$[H^+] = 10^{-5}$ M. Từ $K_w = [H^+][OH^-] = 10^{-14}$ suy ra $[OH^-] = \\frac{10^{-14}}{10^{-5}} = 10^{-9}$ M."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q35",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một mẫu nước thải công nghiệp trước khi xử lí có $pH = 2$ do lẫn acid vô cơ. Để đạt tiêu chuẩn xả thải, người ta trung hòa bằng dung dịch $NaOH$ đến $pH = 7$. So với ban đầu, nồng độ ion $H^+$ trong mẫu nước đã giảm đi số lần là",
+      "options": [
+        { "id": "a", "text": "5 lần" },
+        { "id": "b", "text": "100 000 lần" },
+        { "id": "c", "text": "10 lần" },
+        { "id": "d", "text": "50 000 lần" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Ban đầu $[H^+] = 10^{-2}$ M; sau trung hòa $[H^+] = 10^{-7}$ M. Tỉ lệ: $\\frac{10^{-2}}{10^{-7}} = 10^5 = 100\\,000$ lần."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q36",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong một thí nghiệm kiểm tra độ chính xác của máy đo pH, người ta trộn 100 mL dung dịch $HCl$ có $pH = 1$ với 100 mL dung dịch $NaOH$ có $pH = 13$ (đều ở $25^\\circ C$), coi thể tích dung dịch sau khi trộn bằng tổng thể tích hai dung dịch ban đầu. Giá trị pH của dung dịch sau khi trộn là",
+      "options": [
+        { "id": "a", "text": "7" },
+        { "id": "b", "text": "1" },
+        { "id": "c", "text": "13" },
+        { "id": "d", "text": "6" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$HCl$ có $pH = 1 \\Rightarrow [H^+] = 0,1$ M $\\Rightarrow n_{H^+} = 0,1 \\times 0,1 = 0,01$ mol. $NaOH$ có $pH = 13 \\Rightarrow [OH^-] = \\frac{10^{-14}}{10^{-13}} = 0,1$ M $\\Rightarrow n_{OH^-} = 0,1 \\times 0,1 = 0,01$ mol. Hai chất phản ứng vừa đủ, tạo muối $NaCl$ trung tính, nên $pH = 7$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q37",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phản ứng một chiều là phản ứng",
+      "options": [
+        {
+          "id": "a",
+          "text": "xảy ra theo cả hai chiều thuận và nghịch trong cùng điều kiện."
+        },
+        {
+          "id": "b",
+          "text": "chỉ xảy ra theo một chiều, phản ứng xảy ra cho đến khi hết ít nhất một chất phản ứng."
+        },
+        { "id": "c", "text": "luôn cần chất xúc tác mới xảy ra được." },
+        { "id": "d", "text": "không giải phóng hoặc hấp thụ nhiệt lượng." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q38",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tại trạng thái cân bằng hóa học,",
+      "options": [
+        {
+          "id": "a",
+          "text": "nồng độ mol của tất cả các chất trong hệ bằng nhau."
+        },
+        {
+          "id": "b",
+          "text": "tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch nên nồng độ các chất không đổi theo thời gian."
+        },
+        {
+          "id": "c",
+          "text": "phản ứng thuận và phản ứng nghịch đều đã dừng lại."
+        },
+        {
+          "id": "d",
+          "text": "trong hệ chỉ còn sản phẩm, đã hết chất phản ứng."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q39",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nếu ở một nhiệt độ xác định, hằng số cân bằng $K_c$ của một phản ứng có giá trị rất lớn ($K_c \\gg 1$) thì",
+      "options": [
+        {
+          "id": "a",
+          "text": "ở trạng thái cân bằng, nồng độ sản phẩm chiếm ưu thế so với chất phản ứng, phản ứng xảy ra khá hoàn toàn theo chiều thuận."
+        },
+        {
+          "id": "b",
+          "text": "ở trạng thái cân bằng, nồng độ chất phản ứng chiếm ưu thế."
+        },
+        { "id": "c", "text": "phản ứng không thể xảy ra được." },
+        {
+          "id": "d",
+          "text": "phản ứng luôn xảy ra tức thời, không cần thời gian để đạt cân bằng."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q40",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Chất chỉ thị acid – base là chất",
+      "options": [
+        { "id": "a", "text": "chỉ đổi màu trong môi trường acid mạnh." },
+        {
+          "id": "b",
+          "text": "có màu sắc thay đổi theo pH (môi trường acid/base) của dung dịch, dùng để nhận biết gần đúng pH."
+        },
+        {
+          "id": "c",
+          "text": "làm thay đổi hoàn toàn bản chất hóa học của dung dịch khi thêm vào."
+        },
+        {
+          "id": "d",
+          "text": "chỉ dùng được trong công nghiệp, không dùng trong phòng thí nghiệm."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Một số chất chỉ thị: quỳ tím, phenolphthalein (không màu, chỉ hóa hồng trong môi trường base), hoa sử quân tử/hoa so đũa..."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q41",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ở $25^\\circ C$, dựa vào giá trị pH có thể xác định môi trường dung dịch: $pH < 7$ là acid, $pH = 7$ là trung tính, $pH > 7$ là môi trường",
+      "options": [
+        { "id": "a", "text": "acid mạnh." },
+        { "id": "b", "text": "base (kiềm)." },
+        { "id": "c", "text": "trung tính." },
+        { "id": "d", "text": "không xác định được." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q42",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nhóm chất nào sau đây đều là chất điện li mạnh?",
+      "options": [
+        { "id": "a", "text": "$HCl$, $NaOH$, $NaCl$." },
+        { "id": "b", "text": "$CH_3COOH$, $NH_3$, $H_2O$." },
+        { "id": "c", "text": "$HCl$, $CH_3COOH$, $NaOH$." },
+        { "id": "d", "text": "$NaCl$, $CH_3COOH$, $NH_3$." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q43",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Theo nguyên lí chuyển dịch cân bằng Le Chatelier, khi một hệ đang ở trạng thái cân bằng chịu tác động từ bên ngoài (thay đổi nồng độ, nhiệt độ, áp suất), cân bằng sẽ chuyển dịch theo chiều",
+      "options": [
+        { "id": "a", "text": "làm tăng tác động đó." },
+        { "id": "b", "text": "chống lại (làm giảm bớt) tác động đó." },
+        { "id": "c", "text": "giữ nguyên trạng thái ban đầu." },
+        { "id": "d", "text": "không thể dự đoán được." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q44",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho cân bằng $2NO_2(g) \\rightleftharpoons N_2O_4(g)$, phản ứng thuận tỏa nhiệt. Khi tăng nồng độ $NO_2$ trong hệ đang ở trạng thái cân bằng (nhiệt độ, thể tích không đổi), cân bằng sẽ chuyển dịch theo chiều nào?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chiều thuận, làm giảm bớt lượng $NO_2$ vừa thêm vào."
+        },
+        { "id": "b", "text": "Chiều nghịch, làm tăng thêm lượng $NO_2$." },
+        { "id": "c", "text": "Không chuyển dịch." },
+        { "id": "d", "text": "Không xác định được nếu thiếu giá trị $K_c$." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q45",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Biểu thức hằng số cân bằng $K_c$ của phản ứng tổng quát $aA(g) + bB(g) \\rightleftharpoons cC(g) + dD(g)$ là",
+      "options": [
+        { "id": "a", "text": "$K_c = \\frac{[A]^a[B]^b}{[C]^c[D]^d}$" },
+        { "id": "b", "text": "$K_c = \\frac{[C]^c[D]^d}{[A]^a[B]^b}$" },
+        { "id": "c", "text": "$K_c = \\frac{[A][B]}{[C][D]}$" },
+        { "id": "d", "text": "$K_c = a[A] + b[B] - c[C] - d[D]$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q46",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một dung dịch có $pH = 9$ ở $25^\\circ C$ thì giá trị pOH của dung dịch đó là",
+      "options": [
+        { "id": "a", "text": "5." },
+        { "id": "b", "text": "9." },
+        { "id": "c", "text": "14." },
+        { "id": "d", "text": "23." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$pOH = 14 - 9 = 5$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q47",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong dung dịch nước, muối sodium carbonate ($Na_2CO_3$) bị thủy phân tạo môi trường",
+      "options": [
+        {
+          "id": "a",
+          "text": "acid, vì ion $CO_3^{2-}$ nhường proton cho nước."
+        },
+        {
+          "id": "b",
+          "text": "base, vì ion $CO_3^{2-}$ (gốc từ acid yếu $H_2CO_3$) nhận proton của nước."
+        },
+        { "id": "c", "text": "trung tính vì $Na_2CO_3$ là muối tan tốt." },
+        { "id": "d", "text": "base vì $Na_2CO_3$ có nguồn gốc từ acid mạnh." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "$Na_2CO_3$ tạo bởi base mạnh $NaOH$ và acid yếu $H_2CO_3$ nên có tính base. $Na_2CO_3 \\rightarrow 2Na^+ + CO_3^{2-}$; $CO_3^{2-} + H_2O \\rightleftharpoons HCO_3^- + OH^-$; $HCO_3^- + H_2O \\rightleftharpoons H_2CO_3 + OH^-$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q48",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho cân bằng thu nhiệt $N_2O_4(g) \\rightleftharpoons 2NO_2(g)$ ($N_2O_4$ không màu, $NO_2$ màu nâu đỏ). Khi tăng nhiệt độ của hệ đang ở trạng thái cân bằng, hiện tượng quan sát được là",
+      "options": [
+        {
+          "id": "a",
+          "text": "cân bằng chuyển dịch theo chiều thuận, lượng $NO_2$ tăng, hỗn hợp khí có màu nâu đỏ đậm hơn."
+        },
+        {
+          "id": "b",
+          "text": "cân bằng chuyển dịch theo chiều nghịch, lượng $NO_2$ giảm, hỗn hợp khí nhạt màu hơn."
+        },
+        {
+          "id": "c",
+          "text": "không chuyển dịch vì nhiệt độ không ảnh hưởng đến cân bằng khí."
+        },
+        {
+          "id": "d",
+          "text": "cân bằng chuyển dịch theo chiều thuận nhưng màu sắc không đổi."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q49",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong công nghiệp tổng hợp ammonia (Haber–Bosch): $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$ (tỏa nhiệt), người ta duy trì áp suất rất cao (150 – 300 atm). Việc tăng áp suất trong quy trình này nhằm mục đích chính là",
+      "options": [
+        {
+          "id": "a",
+          "text": "làm tăng va chạm giữa các phân tử và chuyển dịch cân bằng theo chiều làm giảm số mol khí (chiều thuận), tăng hiệu suất tạo $NH_3$."
+        },
+        { "id": "b", "text": "làm giảm tốc độ phản ứng để kiểm soát an toàn." },
+        {
+          "id": "c",
+          "text": "chuyển dịch cân bằng theo chiều nghịch để hạn chế tạo $NH_3$ quá nhanh."
+        },
+        {
+          "id": "d",
+          "text": "không có tác dụng gì đến hiệu suất phản ứng, chỉ giúp bảo quản khí."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q50",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong quy trình sản xuất vôi sống, đá vôi ($CaCO_3$) được nung ở nhiệt độ cao trong lò đứng, khí $CO_2$ sinh ra được hút ra khỏi lò liên tục. Việc hút khí $CO_2$ ra khỏi lò có tác dụng gì đối với cân bằng $CaCO_3(s) \\rightleftharpoons CaO(s) + CO_2(g)$?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Làm cân bằng chuyển dịch theo chiều nghịch, giảm hiệu suất tạo vôi."
+        },
+        {
+          "id": "b",
+          "text": "Làm giảm nồng độ $CO_2$, cân bằng liên tục chuyển dịch theo chiều thuận, giúp $CaCO_3$ chuyển hóa gần như hoàn toàn thành $CaO$."
+        },
+        {
+          "id": "c",
+          "text": "Không ảnh hưởng gì đến cân bằng vì $CO_2$ là chất khí."
+        },
+        {
+          "id": "d",
+          "text": "Làm tăng hằng số cân bằng $K_c$ của phản ứng ở cùng nhiệt độ."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q51",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong một đợt kiểm tra chất lượng nước hồ nuôi cá, kĩ thuật viên đo được $pH = 6$ vào buổi sáng. Nồng độ ion $H^+$ trong mẫu nước hồ tại thời điểm đo là",
+      "options": [
+        { "id": "a", "text": "$10^{-6}$ mol/L." },
+        { "id": "b", "text": "6 mol/L." },
+        { "id": "c", "text": "$10^{-8}$ mol/L." },
+        { "id": "d", "text": "$6 \\times 10^{-7}$ mol/L." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q52",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong sản xuất sulfuric acid theo phương pháp tiếp xúc, ở giai đoạn cân bằng $2SO_2(g) + O_2(g) \\rightleftharpoons 2SO_3(g)$, tại trạng thái cân bằng trong một bình phản ứng thể tích 1 lít, người ta xác định có 0,1 mol $SO_2$, 0,2 mol $O_2$ và 0,4 mol $SO_3$. Giá trị hằng số cân bằng $K_c$ của phản ứng ở nhiệt độ khảo sát là",
+      "options": [
+        { "id": "a", "text": "80" },
+        { "id": "b", "text": "8" },
+        { "id": "c", "text": "0,0125" },
+        { "id": "d", "text": "800" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$[SO_3] = 0,4$ M; $[SO_2] = 0,1$ M; $[O_2] = 0,2$ M. $K_c = \\frac{[SO_3]^2}{[SO_2]^2[O_2]} = \\frac{0,4^2}{0,1^2 \\times 0,2} = 80$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q53",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ở nhiệt độ $T$, cân bằng $H_2(g) + I_2(g) \\rightleftharpoons 2HI(g)$ có $K_c = 64$. Trong một bình kín thể tích 1 lít ở nhiệt độ $T$, ban đầu cho vào 1 mol $H_2$ và 1 mol $I_2$ (chưa có $HI$). Khi hệ đạt trạng thái cân bằng, số mol $HI$ thu được là",
+      "options": [
+        { "id": "a", "text": "1,6 mol" },
+        { "id": "b", "text": "0,8 mol" },
+        { "id": "c", "text": "1,0 mol" },
+        { "id": "d", "text": "0,2 mol" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Gọi $x$ (mol/L) là nồng độ $H_2$ đã phản ứng. Ban đầu: $H_2$ = 1, $I_2$ = 1, $HI$ = 0. Phản ứng: $H_2$ = $x$, $I_2$ = $x$, $HI$ = $2x$. Cân bằng: $H_2$ = $1-x$, $I_2$ = $1-x$, $HI$ = $2x$. $K_c = \\frac{(2x)^2}{(1-x)^2} = 64 \\Rightarrow \\frac{2x}{1-x} = 8$ (lấy căn bậc hai, nhận nghiệm dương). Giải ra $x = 0,8$ (nghiệm $x = 1,333 > 1$ bị loại). Số mol $HI = 2x \\times 1 = 1,6$ mol."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q54",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Để kiểm tra hiệu quả của một loại thuốc kháng acid dạ dày, người ta hòa tan một viên thuốc vào 100 mL dung dịch $HCl$ 0,1 mol/L (mô phỏng môi trường dạ dày). Sau phản ứng, thể tích dung dịch không đổi và acid dư trong dung dịch ứng với $pH = 2$. Số mol $HCl$ đã được viên thuốc trung hòa là",
+      "options": [
+        { "id": "a", "text": "0,009 mol" },
+        { "id": "b", "text": "0,001 mol" },
+        { "id": "c", "text": "0,01 mol" },
+        { "id": "d", "text": "0,0009 mol" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Ban đầu: $n_{HCl} = 0,1 \\times 0,1 = 0,01$ mol. Sau phản ứng, $pH = 2 \\Rightarrow [H^+] = 0,01$ M $\\Rightarrow n_{H^+ \\text{ dư}} = 0,01 \\times 0,1 = 0,001$ mol. Số mol $HCl$ đã bị trung hòa: $0,01 - 0,001 = 0,009$ mol."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q55",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phản ứng thuận nghịch là phản ứng",
+      "options": [
+        {
+          "id": "a",
+          "text": "chỉ xảy ra theo một chiều từ chất đầu tạo thành sản phẩm."
+        },
+        {
+          "id": "b",
+          "text": "xảy ra đồng thời theo hai chiều ngược nhau trong cùng điều kiện."
+        },
+        {
+          "id": "c",
+          "text": "luôn xảy ra hoàn toàn cho đến khi hết chất phản ứng."
+        },
+        { "id": "d", "text": "chỉ xảy ra khi có mặt chất xúc tác." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Ở trạng thái cân bằng, phản ứng thuận và phản ứng nghịch vẫn xảy ra nhưng với tốc độ bằng nhau nên nồng độ các chất không đổi."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q56",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho phản ứng thuận nghịch $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$. Biểu thức hằng số cân bằng $K_c$ của phản ứng là",
+      "options": [
+        { "id": "a", "text": "$K_c = \\frac{[NH_3]^2}{[N_2] \\cdot [H_2]^3}$" },
+        { "id": "b", "text": "$K_c = \\frac{[N_2] \\cdot [H_2]^3}{[NH_3]^2}$" },
+        { "id": "c", "text": "$K_c = \\frac{[NH_3]}{[N_2] \\cdot [H_2]}$" },
+        { "id": "d", "text": "$K_c = \\frac{[NH_3]^2}{[N_2] \\cdot [H_2]}$" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$K_c$ bằng tích nồng độ các sản phẩm chia cho tích nồng độ các chất đầu, mỗi nồng độ có số mũ bằng hệ số tỉ lượng."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q57",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Chất nào sau đây là chất điện li mạnh?",
+      "options": [
+        { "id": "a", "text": "$CH_3COOH$." },
+        { "id": "b", "text": "$C_2H_5OH$." },
+        { "id": "c", "text": "$NaCl$." },
+        { "id": "d", "text": "$C_6H_{12}O_6$." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "$NaCl$ phân li hoàn toàn thành ion trong nước nên là chất điện li mạnh; ethanol và glucose là chất không điện li; acetic acid là chất điện li yếu."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q58",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Theo thuyết Brønsted – Lowry, acid là chất",
+      "options": [
+        { "id": "a", "text": "cho proton $H^+$." },
+        { "id": "b", "text": "nhận proton $H^+$." },
+        { "id": "c", "text": "cho cặp electron." },
+        { "id": "d", "text": "tạo ra ion $OH^-$ khi tan trong nước." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Theo Brønsted – Lowry, acid là chất cho proton, base là chất nhận proton."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q59",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dung dịch có $pH = 4$ thì môi trường của dung dịch đó là",
+      "options": [
+        { "id": "a", "text": "acid." },
+        { "id": "b", "text": "base." },
+        { "id": "c", "text": "trung tính." },
+        { "id": "d", "text": "lưỡng tính." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$pH < 7$ ứng với môi trường acid; $pH = 7$ là trung tính; $pH > 7$ là base."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-mc-q60",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nguyên tắc của phương pháp chuẩn độ acid – base để xác định nồng độ dung dịch là",
+      "options": [
+        { "id": "a", "text": "đo khối lượng kết tủa tạo thành." },
+        {
+          "id": "b",
+          "text": "dựa vào thể tích dung dịch chuẩn cần dùng để trung hoà vừa đủ dung dịch cần xác định nồng độ."
+        },
+        { "id": "c", "text": "đo thể tích khí thoát ra ở điều kiện chuẩn." },
+        { "id": "d", "text": "so sánh màu sắc của hai dung dịch." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Tại điểm tương đương, $n_{H^+} = n_{OH^-}$; từ thể tích và nồng độ dung dịch chuẩn tính được nồng độ dung dịch cần chuẩn độ."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-tf-q1",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Cho phản ứng thuận nghịch $H_2(g) + I_2(g) \\rightleftharpoons 2HI(g)$ thực hiện trong bình kín ở nhiệt độ không đổi.",
+      "image": "./src/subjects/hoa-hoc/assets/images/hoa-hoc-chuong1.png",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Ở trạng thái cân bằng, phản ứng thuận và phản ứng nghịch đều đã dừng lại hoàn toàn.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Tại thời điểm cân bằng, tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Khi thêm khí $H_2$ vào bình đang ở trạng thái cân bằng (giữ nguyên nhiệt độ, thể tích), cân bằng sẽ chuyển dịch theo chiều thuận.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Hằng số cân bằng $K_c$ của phản ứng này thay đổi khi tăng áp suất chung của hệ bằng cách nén thể tích ở nhiệt độ không đổi.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-tf-q2",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Trong công nghiệp sản xuất sulfuric acid, giai đoạn oxi hóa $SO_2$ tuân theo cân bằng $2SO_2(g) + O_2(g) \\rightleftharpoons 2SO_3(g)$, $\\Delta_rH^\\circ_{298} = -198 \\text{ kJ}$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Phản ứng trên là phản ứng tỏa nhiệt; khi tăng nhiệt độ, cân bằng sẽ chuyển dịch theo chiều nghịch.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Khi tăng áp suất chung của hệ (nén thể tích), cân bằng chuyển dịch theo chiều nghịch vì chiều nghịch làm tăng số mol khí.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Sử dụng xúc tác $V_2O_5$ giúp phản ứng đạt trạng thái cân bằng nhanh hơn nhưng không làm thay đổi vị trí cân bằng.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Biểu thức hằng số cân bằng của phản ứng là $K_c = \\frac{[SO_3]^2}{[SO_2]^2[O_2]}$.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-tf-q3",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Khảo sát cân bằng $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$ trong bình kín thể tích 1 lít ở nhiệt độ $T$, tại trạng thái cân bằng có $[N_2] = 1$ mol/L, $[H_2] = 2$ mol/L, $[NH_3] = 4$ mol/L.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Giá trị hằng số cân bằng $K_c$ của phản ứng ở nhiệt độ $T$ là 4.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Nếu giữ nguyên nhiệt độ nhưng tăng thể tích bình phản ứng, giá trị $K_c$ ở nhiệt độ $T$ sẽ thay đổi.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Ở nhiệt độ $T$, một hệ khác có $[N_2] = 2$ mol/L, $[H_2] = 2$ mol/L, $[NH_3] = 2$ mol/L cũng đang ở trạng thái cân bằng.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Thêm khí $N_2$ vào bình đang ở trạng thái cân bằng (nhiệt độ, thể tích không đổi) sẽ làm cân bằng chuyển dịch theo chiều thuận, làm tăng lượng $NH_3$.",
+          "correct": true
+        }
+      ],
+      "score": 1,
+      "explanation": "a) $K_c = \\frac{4^2}{1 \\cdot 2^3} = 2$, không phải 4. b) $K_c$ chỉ phụ thuộc nhiệt độ. c) Hệ mới có $\\frac{2^2}{2 \\cdot 2^3} = 0,25 \\neq 2$ nên chưa cân bằng."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-tf-q4",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Trong lò nung vôi công nghiệp (lò nung liên tục), phản ứng $CaCO_3(s) \\rightleftharpoons CaO(s) + CO_2(g)$ là phản ứng thu nhiệt.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Tăng nhiệt độ nung sẽ làm cân bằng chuyển dịch theo chiều thuận, tăng hiệu suất tạo $CaO$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Trong lò nung hở, khí $CO_2$ sinh ra thoát dần ra ngoài không khí; điều này giúp cân bằng tiếp tục chuyển dịch theo chiều thuận, làm phản ứng gần như xảy ra hoàn toàn.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Biểu thức hằng số cân bằng của phản ứng trên là $K_c = \\frac{[CaO][CO_2]}{[CaCO_3]}$.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Nếu nung trong một bình kín (không cho $CO_2$ thoát ra), phản ứng sẽ đạt đến trạng thái cân bằng và không thể chuyển hóa hoàn toàn $CaCO_3$ thành $CaO$ dù tiếp tục nung ở nhiệt độ đó.",
+          "correct": true
+        }
+      ],
+      "score": 1,
+      "explanation": "c) sai vì chất rắn không có mặt trong biểu thức, đúng phải là $K_c = [CO_2]$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-tf-q5",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét dung dịch acetic acid ($CH_3COOH$) 0,1 mol/L, một acid yếu, trong nước tồn tại cân bằng điện li: $CH_3COOH \\rightleftharpoons CH_3COO^- + H^+$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Trong dung dịch tồn tại đồng thời các phần tử $CH_3COOH$ (chưa phân li), $CH_3COO^-$ và $H^+$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Vì là acid yếu nên nồng độ $H^+$ trong dung dịch này nhỏ hơn 0,1 mol/L.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Nếu thay $CH_3COOH$ bằng $HCl$ cùng nồng độ 0,1 mol/L, nồng độ $H^+$ trong hai dung dịch sẽ bằng nhau vì có cùng nồng độ ban đầu.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "pH của dung dịch $CH_3COOH$ 0,1 mol/L lớn hơn pH của dung dịch $HCl$ 0,1 mol/L.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-tf-q6",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Đo pH một số dung dịch trong phòng thí nghiệm ở $25^\\circ C$: dung dịch (1) có $pH = 4$; dung dịch (2) có $pH = 9$; dung dịch (3) có $pH = 7$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Dung dịch (1) có môi trường acid.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Dung dịch (2) có môi trường acid vì có giá trị pH lớn hơn dung dịch (3).",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Dung dịch (3) là dung dịch trung tính.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Nồng độ ion $H^+$ trong dung dịch (1) nhỏ hơn nồng độ ion $H^+$ trong dung dịch (2).",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-tf-q7",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Trong cơ thể người, pH máu bình thường nằm trong khoảng 7,35 – 7,45. Xét một mẫu máu có $pH = 7,4$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Mẫu máu này có môi trường hơi base (kiềm) yếu vì $pH > 7$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Nếu pH máu giảm xuống 7,1, cơ thể đang trong tình trạng nhiễm acid (acidosis).",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Nồng độ ion $H^+$ trong máu ở $pH = 7,4$ lớn hơn nồng độ ion $H^+$ trong máu ở $pH = 7,1$.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Hệ đệm carbonic acid – bicarbonate trong máu có vai trò giữ pH máu ổn định trong khoảng hẹp dù cơ thể liên tục sinh ra $CO_2$ và các acid chuyển hóa.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-tf-q8",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Trong phòng thí nghiệm, để xử lí một mẫu nước thải có tính acid mạnh ($pH = 2$) trước khi thải ra môi trường, người ta trung hòa bằng dung dịch $NaOH$ đến $pH = 7$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Trước khi xử lí, nồng độ ion $H^+$ trong nước thải là 0,01 mol/L.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Sau khi trung hòa đến $pH = 7$, nồng độ ion $OH^-$ trong dung dịch là $10^{-2}$ mol/L.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Quá trình trung hòa bằng $NaOH$ không làm thay đổi nồng độ ion $H^+$ trong dung dịch.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Sau khi trung hòa đến $pH = 7$, nồng độ ion $H^+$ trong dung dịch giảm 1000 lần so với ban đầu.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "b) Ở $pH = 7$ thì $[OH^-] = 10^{-7}$ M. d) $[H^+]$ giảm từ $10^{-2}$ xuống $10^{-7}$, tức giảm $10^5$ lần, không phải 1000 lần."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-tf-q9",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Cho cân bằng $N_2O_4(g) \\rightleftharpoons 2NO_2(g)$ trong bình kín, phản ứng thuận thu nhiệt; $N_2O_4$ không màu, $NO_2$ có màu nâu đỏ.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Khi tăng nhiệt độ, cân bằng chuyển dịch theo chiều thuận, hỗn hợp khí có màu nâu đỏ đậm hơn.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Khi tăng áp suất chung (nén thể tích), cân bằng chuyển dịch theo chiều thuận vì chiều thuận làm tăng số mol khí.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Biểu thức hằng số cân bằng của phản ứng là $K_c = \\frac{[NO_2]^2}{[N_2O_4]}$.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Khi thêm khí trơ (như Ar) vào bình ở thể tích và nhiệt độ không đổi, cân bằng sẽ chuyển dịch vì tổng áp suất của hệ tăng lên.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "b) Tăng áp suất thì cân bằng dịch theo chiều giảm số mol khí, tức chiều nghịch. d) Thêm khí trơ ở thể tích không đổi không làm thay đổi nồng độ các chất tham gia nên cân bằng không chuyển dịch."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-tf-q10",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Đo pH bốn mẫu dung dịch tẩy rửa gia dụng ở $25^\\circ C$: nước rửa chén ($pH \\approx 7$), nước tẩy bồn cầu chứa acid ($pH \\approx 1$), dung dịch xà phòng ($pH \\approx 10$), nước javel ($pH \\approx 12$).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Nước tẩy bồn cầu có nồng độ ion $H^+$ lớn nhất trong bốn mẫu trên.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Nước javel có tính base mạnh nhất trong bốn mẫu trên.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Nước rửa chén ($pH \\approx 7$) có nồng độ $H^+$ bằng nồng độ $OH^-$.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Dung dịch xà phòng ($pH \\approx 10$) có nồng độ $OH^-$ lớn hơn nồng độ $OH^-$ của nước javel ($pH \\approx 12$).",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-tf-q11",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét ba muối tan trong nước, cùng nồng độ mol: $NaCl$, $NH_4Cl$, $Na_2CO_3$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Dung dịch $NaCl$ có môi trường trung tính vì được tạo bởi acid mạnh ($HCl$) và base mạnh ($NaOH$), không có sự thủy phân đáng kể.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Dung dịch $NH_4Cl$ có môi trường acid vì ion $NH_4^+$ (gốc base yếu) thủy phân trong nước.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Dung dịch $Na_2CO_3$ có môi trường acid vì ion $CO_3^{2-}$ thủy phân tạo ra ion $H^+$.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Trong ba dung dịch trên, dung dịch $Na_2CO_3$ có giá trị pH lớn nhất.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-tf-q12",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Trong công nghiệp tổng hợp ammonia, ở nhiệt độ $T$, cân bằng $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$ có $K_c = 2$. Xét một hệ ở nhiệt độ $T$ có $[N_2] = 0,5$ mol/L, $[H_2] = 1$ mol/L, $[NH_3] = 1$ mol/L.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Hệ này đang ở trạng thái cân bằng vì thương số phản ứng tính được bằng đúng giá trị $K_c$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Nếu thêm một lượng khí trơ vào hệ này ở thể tích không đổi, cân bằng sẽ chuyển dịch theo chiều nghịch.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Nếu tăng nhiệt độ của hệ (biết phản ứng thuận là tỏa nhiệt), giá trị $K_c$ ở nhiệt độ mới sẽ giảm đi so với 2.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Nếu giữ nguyên nhiệt độ và giảm thể tích bình xuống một nửa, hệ sẽ ngay lập tức trở lại trạng thái cân bằng mà không cần thời gian thiết lập lại.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "a) Thương số phản ứng $Q = \\frac{1^2}{0,5 \\times 1^3} = 2 = K_c$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-tf-q13",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Cho các nhận định về cân bằng hoá học và cân bằng trong dung dịch nước.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Khi làm lạnh ống nghiệm chứa hỗn hợp khí $2NO_2(g) \\rightleftharpoons N_2O_4(g)$, màu nâu đỏ của hỗn hợp nhạt dần, chứng tỏ chiều thuận là chiều toả nhiệt.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Khi tăng áp suất chung của hệ $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$, cân bằng chuyển dịch theo chiều thuận vì chiều đó làm giảm số mol khí.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Chuẩn độ dung dịch $NaOH$ bằng dung dịch $HCl$ với chỉ thị phenolphthalein, điểm dừng chuẩn độ là khi dung dịch chuyển từ màu hồng sang không màu.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Phèn chua được dùng làm trong nước nhờ ion $Al^{3+}$ bị thuỷ phân tạo $Al(OH)_3$ dạng keo kéo theo các hạt lơ lửng lắng xuống.",
+          "correct": true
+        }
+      ],
+      "score": 1,
+      "explanation": "Ở ý a, hạ nhiệt độ làm cân bằng chuyển dịch theo chiều tỏa nhiệt, tức chiều tạo $N_2O_4$ không màu nên màu nâu đỏ nhạt dần."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q1",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trong công nghiệp tổng hợp ammonia, ở một nhiệt độ xác định, người ta cho 2 mol $N_2$ và 5 mol $H_2$ vào bình kín dung tích 1 lít (chưa có $NH_3$). Khi phản ứng đạt trạng thái cân bằng, nồng độ $H_2$ còn lại là 2 mol/L. Tính hằng số cân bằng $K_c$ của phản ứng $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$ ở nhiệt độ này.",
+      "answer": "0,5",
+      "acceptedAnswers": ["0,5", "0.5", "0,50", "0.50"],
+      "score": 0.5,
+      "explanation": "$\\Delta[H_2] = 5 - 2 = 3$, suy ra $[N_2]$ phản ứng $= 1$, nên $[N_2] = 2 - 1 = 1$ và $[NH_3] = 2$. Vậy $K_c = \\frac{2^2}{1 \\times 2^3} = 0,5$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q2",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trong sản xuất sulfuric acid, ở nhiệt độ xác định, cân bằng $2SO_2(g) + O_2(g) \\rightleftharpoons 2SO_3(g)$ trong bình kín 1 lít có $[SO_2] = 0,2$ mol/L, $[O_2] = 0,1$ mol/L, $[SO_3] = 0,8$ mol/L tại thời điểm cân bằng. Tính giá trị $K_c$.",
+      "answer": "160",
+      "acceptedAnswers": ["160", "160,0", "160.0"],
+      "score": 0.5,
+      "explanation": "$K_c = \\frac{0,8^2}{0,2^2 \\times 0,1} = \\frac{0,64}{0,004} = 160$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q3",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Ở một nhiệt độ xác định, phản ứng thuận $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$ có $K_c = 0,5$. Tính hằng số cân bằng $K_c'$ của phản ứng nghịch $2NH_3(g) \\rightleftharpoons N_2(g) + 3H_2(g)$ ở cùng nhiệt độ đó.",
+      "answer": "2",
+      "acceptedAnswers": ["2", "2,0", "2.0"],
+      "score": 0.5,
+      "explanation": "$K_c' = \\frac{1}{K_c} = \\frac{1}{0,5} = 2$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q4",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trong lò nung vôi, ở nhiệt độ $T$, hằng số cân bằng $K_c$ của phản ứng $CaCO_3(s) \\rightleftharpoons CaO(s) + CO_2(g)$ bằng nồng độ mol/L của khí $CO_2$ tại trạng thái cân bằng. Thực nghiệm đo được $K_c = 0,05$ tại nhiệt độ $T$ trong một bình kín thể tích 2 lít. Tính số mol khí $CO_2$ có trong bình khi hệ đạt trạng thái cân bằng.",
+      "answer": "0,1 mol",
+      "acceptedAnswers": ["0,1", "0.1", "0,10", "0.10"],
+      "score": 0.5,
+      "explanation": "$K_c = [CO_2] = 0,05$ M, suy ra $n = 0,05 \\times 2 = 0,1$ mol."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q5",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Cho cân bằng $H_2(g) + I_2(g) \\rightleftharpoons 2HI(g)$, $K_c = 64$ ở nhiệt độ $T$. Trong một thí nghiệm ở nhiệt độ $T$, tại trạng thái cân bằng, nồng độ $H_2$ và $I_2$ bằng nhau và bằng 0,1 mol/L. Tính nồng độ $HI$ tại trạng thái cân bằng.",
+      "answer": "0,8 mol/L",
+      "acceptedAnswers": ["0,8", "0.8", "0,80", "0.80"],
+      "score": 0.5,
+      "explanation": "$K_c = \\frac{[HI]^2}{0,1 \\times 0,1} = 64 \\Rightarrow [HI]^2 = 0,64 \\Rightarrow [HI] = 0,8$ mol/L."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q6",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Cho vào bình kín thể tích 1 lít 1 mol $N_2$ và 3 mol $H_2$ (đúng tỉ lệ hệ số phản ứng). Ở trạng thái cân bằng, hiệu suất chuyển hóa $N_2$ là 50%. Tính số mol $NH_3$ thu được tại trạng thái cân bằng của phản ứng $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$.",
+      "answer": "1 mol",
+      "acceptedAnswers": ["1", "1,0", "1.0"],
+      "score": 0.5,
+      "explanation": "$n_{N_2}$ phản ứng $= 1 \\times 50\\% = 0,5$ mol, suy ra $n_{NH_3} = 2 \\times 0,5 = 1$ mol."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q7",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một mẫu dịch vị dạ dày có $pH = 2$. Tính nồng độ ion $H^+$ trong mẫu dịch vị này.",
+      "answer": "0,01 mol/L",
+      "acceptedAnswers": ["0,01", "0.01", "10^-2", "1e-2"],
+      "score": 0.5,
+      "explanation": "$[H^+] = 10^{-pH} = 10^{-2} = 0,01$ mol/L."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q8",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một mẫu nước xà phòng có $pH = 10$ ở $25^\\circ C$. Tính nồng độ ion $OH^-$ trong mẫu nước xà phòng này.",
+      "answer": "10^-4 mol/L",
+      "acceptedAnswers": ["10^-4", "1e-4", "0,0001", "0.0001"],
+      "score": 0.5,
+      "explanation": "$pOH = 14 - 10 = 4 \\Rightarrow [OH^-] = 10^{-4}$ mol/L."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q9",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Hòa tan hoàn toàn một lượng $NaOH$ vào nước được 500 mL dung dịch có $pH = 13$ ở $25^\\circ C$. Tính khối lượng $NaOH$ đã dùng.",
+      "answer": "2 gam",
+      "acceptedAnswers": ["2", "2,0", "2.0", "2 gam"],
+      "score": 0.5,
+      "explanation": "$pOH = 1 \\Rightarrow [OH^-] = 0,1$ M $\\Rightarrow n_{NaOH} = 0,1 \\times 0,5 = 0,05$ mol $\\Rightarrow m = 0,05 \\times 40 = 2$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q10",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trong một thí nghiệm kiểm tra chất lượng nước sinh hoạt, mẫu nước có $pH = 5$ (hơi acid nhẹ). Tính nồng độ ion $H^+$ trong mẫu nước này.",
+      "answer": "10^-5 mol/L",
+      "acceptedAnswers": ["10^-5", "1e-5", "0,00001", "0.00001"],
+      "score": 0.5,
+      "explanation": "$[H^+] = 10^{-5}$ mol/L."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q11",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trộn 100 mL dung dịch $HCl$ 0,1 mol/L với 100 mL dung dịch $NaOH$ 0,1 mol/L. Coi thể tích dung dịch sau khi trộn bằng tổng thể tích hai dung dịch ban đầu. Tính pH của dung dịch thu được ở $25^\\circ C$.",
+      "answer": "7",
+      "acceptedAnswers": ["7", "7,0", "7.0"],
+      "score": 0.5,
+      "explanation": "$n_{H^+} = n_{OH^-} = 0,01$ mol, trung hoà vừa đủ, dung dịch $NaCl$ trung tính nên $pH = 7$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q12",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trộn 200 mL dung dịch $H_2SO_4$ 0,05 mol/L với 200 mL dung dịch $NaOH$ 0,08 mol/L. Coi thể tích dung dịch sau khi trộn bằng tổng thể tích hai dung dịch ban đầu. Tính pH của dung dịch thu được ở $25^\\circ C$.",
+      "answer": "2",
+      "acceptedAnswers": ["2", "2,0", "2.0"],
+      "score": 0.5,
+      "explanation": "$n_{H^+} = 2 \\times 0,05 \\times 0,2 = 0,02$ mol; $n_{OH^-} = 0,08 \\times 0,2 = 0,016$ mol. $H^+$ dư $0,004$ mol trong $0,4$ L, nên $[H^+] = 0,01$ M, suy ra $pH = 2$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q13",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Ở nhiệt độ $T$, phản ứng chuyển hóa khí than ướt (ứng dụng trong sản xuất khí hydrogen công nghiệp) $CO(g) + H_2O(g) \\rightleftharpoons CO_2(g) + H_2(g)$ có hằng số cân bằng $K_c = 4$. Trong một bình kín 1 lít ở nhiệt độ $T$, tại trạng thái cân bằng có $[CO] = 0,5$ mol/L, $[H_2O] = 0,5$ mol/L và nồng độ $CO_2$ bằng nồng độ $H_2$. Tính nồng độ $CO_2$ tại trạng thái cân bằng.",
+      "answer": "1 mol/L",
+      "acceptedAnswers": ["1", "1,0", "1.0"],
+      "score": 0.5,
+      "explanation": "Gọi $x = [CO_2] = [H_2]$. $K_c = \\frac{x^2}{0,5 \\times 0,5} = 4 \\Rightarrow x^2 = 1 \\Rightarrow x = 1$ mol/L."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q14",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trong sản xuất vôi công nghiệp, ở nhiệt độ $T$, hằng số cân bằng của phản ứng $CaCO_3(s) \\rightleftharpoons CaO(s) + CO_2(g)$ là $K_c = 0,2$ (bằng đúng nồng độ mol/L của $CO_2$ tại cân bằng). Tính số mol khí $CO_2$ có trong một lò kín thể tích 10 lít khi hệ đạt trạng thái cân bằng ở nhiệt độ $T$.",
+      "answer": "2 mol",
+      "acceptedAnswers": ["2", "2,0", "2.0"],
+      "score": 0.5,
+      "explanation": "$K_c = [CO_2] = 0,2$ M, suy ra $n = 0,2 \\times 10 = 2$ mol."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q15",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một mẫu nước ép trái cây có $pH = 4$. Tính nồng độ ion $H^+$ trong mẫu nước ép này.",
+      "answer": "10^-4 mol/L",
+      "acceptedAnswers": ["10^-4", "1e-4", "0,0001", "0.0001"],
+      "score": 0.5,
+      "explanation": "$[H^+] = 10^{-4}$ mol/L."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q16",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Hòa tan hoàn toàn một lượng khí $HCl$ vào nước được 1 lít dung dịch có $pH = 1$. Tính khối lượng $HCl$ đã dùng để pha chế dung dịch trên.",
+      "answer": "3,65 gam",
+      "acceptedAnswers": ["3,65", "3.65", "3,65 gam", "3.65 gam"],
+      "score": 0.5,
+      "explanation": "$n_{HCl} = [H^+] \\times V = 0,1 \\times 1 = 0,1$ mol, suy ra $m = 0,1 \\times 36,5 = 3,65$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q17",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trộn 100 mL dung dịch $NaOH$ 0,5 mol/L với 100 mL dung dịch $HCl$ 0,3 mol/L. Coi thể tích dung dịch sau khi trộn bằng tổng thể tích hai dung dịch ban đầu. Tính pH của dung dịch thu được ở $25^\\circ C$.",
+      "answer": "13",
+      "acceptedAnswers": ["13", "13,0", "13.0"],
+      "score": 0.5,
+      "explanation": "$n_{OH^-}$ dư $= 0,05 - 0,03 = 0,02$ mol trong $0,2$ L, nên $[OH^-] = 0,1$ M, $pOH = 1$, suy ra $pH = 13$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q18",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một mẫu nước chanh dùng trong thí nghiệm xác định độ acid có $pH = 2,5$. Nếu pha loãng dung dịch trên 100 lần bằng nước cất (coi gần đúng độ pha loãng làm giảm đúng 100 lần nồng độ $H^+$), tính giá trị pH của dung dịch sau khi pha loãng.",
+      "answer": "4,5",
+      "acceptedAnswers": ["4,5", "4.5"],
+      "score": 0.5,
+      "explanation": "Pha loãng 100 lần thì $[H^+]$ giảm $10^2$ lần, nên pH tăng 2 đơn vị: $pH = 2,5 + 2 = 4,5$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-1-sa-q19",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một dung dịch hydrochloric acid có nồng độ 0,001 M. Giá trị pH của dung dịch đó bằng bao nhiêu?",
+      "answer": "3",
+      "acceptedAnswers": ["3", "3,0", "3.0"],
+      "score": 0.5,
+      "explanation": "$HCl$ là acid mạnh, phân li hoàn toàn nên $[H^+] = 10^{-3}$ M. Do đó $pH = -\\log(10^{-3}) = 3$."
+    }
+  ]
+}

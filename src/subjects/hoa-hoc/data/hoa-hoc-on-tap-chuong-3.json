@@ -1,0 +1,2646 @@
+{
+  "id": "hoa-hoc-on-tap-chuong-3",
+  "title": "Đề cương ôn tập Hoá học 11 - Chương 3: Đại cương hoá học hữu cơ",
+  "duration": 45,
+  "questions": [
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q1",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hợp chất hữu cơ là",
+      "options": [
+        {
+          "id": "a",
+          "text": "hợp chất của carbon (trừ $\\mathrm{CO}$, $\\mathrm{CO_{2}}$, muối carbonate, cyanide, carbide...)."
+        },
+        {
+          "id": "b",
+          "text": "hợp chất chỉ chứa nguyên tố carbon và hydrogen."
+        },
+        { "id": "c", "text": "mọi hợp chất có chứa nguyên tố oxygen." },
+        { "id": "d", "text": "hợp chất chỉ tồn tại trong cơ thể sống." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q2",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hoá học hữu cơ là ngành hoá học chuyên nghiên cứu về",
+      "options": [
+        { "id": "a", "text": "các nguyên tố kim loại." },
+        { "id": "b", "text": "hợp chất hữu cơ và những biến đổi của chúng." },
+        { "id": "c", "text": "chỉ các phản ứng vô cơ." },
+        { "id": "d", "text": "cấu tạo nguyên tử." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q3",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hợp chất hữu cơ được phân loại thành hai loại chính là",
+      "options": [
+        { "id": "a", "text": "acid và base." },
+        { "id": "b", "text": "hydrocarbon và dẫn xuất hydrocarbon." },
+        { "id": "c", "text": "chất điện li và chất không điện li." },
+        { "id": "d", "text": "chất vô cơ và chất hữu cơ." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q4",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hydrocarbon là hợp chất hữu cơ mà phân tử",
+      "options": [
+        { "id": "a", "text": "chỉ chứa hai nguyên tố carbon và hydrogen." },
+        { "id": "b", "text": "chỉ chứa nguyên tố carbon." },
+        {
+          "id": "c",
+          "text": "chứa carbon, hydrogen và bắt buộc phải có oxygen."
+        },
+        { "id": "d", "text": "chỉ chứa nguyên tố hydrogen." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q5",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dẫn xuất hydrocarbon là hợp chất hữu cơ mà trong phân tử",
+      "options": [
+        { "id": "a", "text": "chỉ có carbon và hydrogen." },
+        {
+          "id": "b",
+          "text": "ngoài carbon, hydrogen còn có thêm các nguyên tố khác như oxygen, nitrogen, halogen..."
+        },
+        { "id": "c", "text": "không có nguyên tố carbon." },
+        { "id": "d", "text": "chỉ có nguyên tố oxygen." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q6",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đặc điểm chung về liên kết hoá học trong hợp chất hữu cơ là",
+      "options": [
+        { "id": "a", "text": "chủ yếu là liên kết ion." },
+        { "id": "b", "text": "chủ yếu là liên kết cộng hoá trị." },
+        { "id": "c", "text": "chủ yếu là liên kết kim loại." },
+        { "id": "d", "text": "không có liên kết hoá học." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q7",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "So với hợp chất vô cơ tương ứng, đa số hợp chất hữu cơ có",
+      "options": [
+        {
+          "id": "a",
+          "text": "nhiệt độ nóng chảy, nhiệt độ sôi cao hơn nhiều và khó cháy."
+        },
+        {
+          "id": "b",
+          "text": "nhiệt độ nóng chảy, nhiệt độ sôi thấp hơn và dễ cháy hơn."
+        },
+        { "id": "c", "text": "hoàn toàn không tan trong bất kì dung môi nào." },
+        { "id": "d", "text": "luôn ở thể rắn tại nhiệt độ thường." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q8",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong thí nghiệm xác định định tính nguyên tố carbon trong hợp chất hữu cơ, sản phẩm cháy được dẫn qua dung dịch nước vôi trong ($\\mathrm{Ca(OH)_{2}}$). Hiện tượng chứng tỏ có carbon là",
+      "options": [
+        { "id": "a", "text": "dung dịch chuyển sang màu xanh." },
+        {
+          "id": "b",
+          "text": "xuất hiện kết tủa trắng $\\mathrm{(CaCO_{3})}$ làm đục nước vôi trong."
+        },
+        { "id": "c", "text": "dung dịch sủi bọt khí không màu, không mùi." },
+        { "id": "d", "text": "không có hiện tượng gì xảy ra." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q9",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong thí nghiệm xác định định tính nguyên tố hydrogen trong hợp chất hữu cơ, người ta dùng bông tẩm",
+      "options": [
+        { "id": "a", "text": "dung dịch $\\mathrm{AgNO_{3}}$ để tạo kết tủa." },
+        {
+          "id": "b",
+          "text": "$\\mathrm{CuSO_{4}}$ khan, quan sát sự chuyển màu từ trắng sang xanh khi có hơi nước tạo thành."
+        },
+        { "id": "c", "text": "quỳ tím để nhận biết acid." },
+        { "id": "d", "text": "dung dịch $\\mathrm{Br_{2}}$ để làm mất màu." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "$\\underset{\\text{(màu trắng)}}{\\mathrm{CuSO_4}} + 5\\mathrm{H_2O} \\rightarrow \\underset{\\text{(màu xanh)}}{\\mathrm{CuSO_4\\cdot 5H_2O}}$"
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q10",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phân tích định lượng nguyên tố trong hợp chất hữu cơ nhằm mục đích",
+      "options": [
+        {
+          "id": "a",
+          "text": "chỉ xác định các nguyên tố có mặt trong hợp chất, không xác định tỉ lệ."
+        },
+        {
+          "id": "b",
+          "text": "xác định phần trăm khối lượng của từng nguyên tố trong hợp chất, làm cơ sở lập công thức phân tử."
+        },
+        { "id": "c", "text": "xác định màu sắc của hợp chất." },
+        {
+          "id": "d",
+          "text": "xác định trạng thái tồn tại (rắn, lỏng, khí) của hợp chất."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Đốt chất hữu cơ (C, H, O...) với $\\mathrm{CuO}$ thu được $\\mathrm{CO_{2}}$ và $\\mathrm{H_{2}O}$; dẫn qua nước vôi trong dư thì $\\mathrm{CO_{2}}$ bị hấp thụ hết, tạo $\\mathrm{CaCO_{3}}$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q11",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phản ứng của các hợp chất hữu cơ so với phản ứng vô cơ thường",
+      "options": [
+        {
+          "id": "a",
+          "text": "xảy ra rất nhanh, tức thời và chỉ theo một hướng duy nhất."
+        },
+        {
+          "id": "b",
+          "text": "xảy ra chậm hơn, thường theo nhiều hướng khác nhau, tạo ra hỗn hợp sản phẩm."
+        },
+        { "id": "c", "text": "không bao giờ xảy ra." },
+        { "id": "d", "text": "luôn cần nhiệt độ rất thấp mới xảy ra được." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Phản ứng vô cơ xảy ra ngay lập tức: $\\mathrm{Fe} + 2\\mathrm{HCl} \\rightarrow \\mathrm{FeCl_2} + \\mathrm{H_2}$. Phản ứng hữu cơ cần nhiệt độ hoặc chiếu sáng và không thu được riêng sản phẩm theo mong muốn: $\\mathrm{CH_4} + \\mathrm{Cl_2} \\xrightarrow{as} \\mathrm{CH_3Cl} + \\mathrm{HCl}$; $\\mathrm{CH_4} + 2\\mathrm{Cl_2} \\xrightarrow{as} \\mathrm{CH_2Cl_2} + 2\\mathrm{HCl}$..."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q12",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nhóm chức là nhóm nguyên tử (hoặc liên kết) gây ra",
+      "options": [
+        { "id": "a", "text": "màu sắc đặc trưng cho mọi hợp chất hữu cơ." },
+        {
+          "id": "b",
+          "text": "những tính chất hoá học đặc trưng của một loại hợp chất hữu cơ."
+        },
+        { "id": "c", "text": "khối lượng phân tử lớn cho hợp chất." },
+        {
+          "id": "d",
+          "text": "tính không tan trong nước của mọi hợp chất hữu cơ."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "–$\\mathrm{OH}$ (alcohol); –O– (ether); –$\\mathrm{CHO}$ (aldehyde); $\\mathrm{{>}C{=}O}$ (ketone); –$\\mathrm{COOH}$ (carboxylic acid); –$\\mathrm{COO}$– (ester) và –$\\mathrm{NH_{2}}$ (amine)."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q13",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong phòng thí nghiệm, để xác định sự có mặt của carbon và hydrogen trong một hợp chất hữu cơ (ví dụ đường glucose), người ta trộn mẫu chất với bột đồng(II) oxide $\\mathrm{(CuO)}$ rồi nung nóng, dẫn khí sinh ra lần lượt qua bông tẩm $\\mathrm{CuSO_{4}}$ khan, sau đó qua dung dịch nước vôi trong. Nếu cả bông $\\mathrm{CuSO_{4}}$ khan chuyển màu xanh và nước vôi trong bị vẩn đục thì có thể kết luận",
+      "options": [
+        {
+          "id": "a",
+          "text": "hợp chất chỉ chứa nguyên tố carbon, không chứa hydrogen."
+        },
+        {
+          "id": "b",
+          "text": "hợp chất chứa cả hai nguyên tố carbon và hydrogen."
+        },
+        { "id": "c", "text": "hợp chất không chứa carbon và hydrogen." },
+        { "id": "d", "text": "hợp chất chỉ chứa nguyên tố oxygen." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "$\\underset{\\text{(glucose)}}{\\mathrm{C_6H_{12}O_6}} + 12\\mathrm{CuO} \\xrightarrow{t^\\circ} 6\\mathrm{CO_2} + 6\\mathrm{H_2O} + 12\\mathrm{Cu}$"
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q14",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Việc phân tích thành phần định lượng các nguyên tố C, H, O trong một hợp chất hữu cơ nghi ngờ có trong mẫu thực phẩm chức năng giúp các nhà hoá học",
+      "options": [
+        {
+          "id": "a",
+          "text": "xác định công thức đơn giản nhất, từ đó góp phần xác định công thức phân tử của hợp chất cần kiểm nghiệm."
+        },
+        { "id": "b", "text": "xác định màu sắc của thực phẩm chức năng." },
+        { "id": "c", "text": "xác định giá thành sản xuất của sản phẩm." },
+        { "id": "d", "text": "không có ứng dụng thực tế nào." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q15",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dầu mỏ và khí thiên nhiên là hỗn hợp phức tạp của rất nhiều hợp chất hữu cơ, chủ yếu là các hydrocarbon, được xem là nguồn nguyên liệu quan trọng bậc nhất của ngành công nghiệp hoá chất hiện đại (sản xuất nhựa, sợi tổng hợp, cao su tổng hợp, nhiên liệu...). Điều này cho thấy vai trò của hoá học hữu cơ là",
+      "options": [
+        { "id": "a", "text": "không có ứng dụng thực tiễn đáng kể." },
+        {
+          "id": "b",
+          "text": "nền tảng quan trọng cho nhiều ngành công nghiệp thiết yếu trong đời sống hiện đại."
+        },
+        {
+          "id": "c",
+          "text": "chỉ có ý nghĩa trong nghiên cứu lý thuyết, không ứng dụng thực tế."
+        },
+        {
+          "id": "d",
+          "text": "chỉ liên quan đến các hợp chất trong cơ thể sống."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q16",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đốt cháy hoàn toàn 3 gam mẫu đường glucose (thành phần chính trong nhiều loại trái cây và mật ong) chỉ chứa C, H, O, thu được 4,4 gam $\\mathrm{CO_{2}}$ và 1,8 gam $\\mathrm{H_{2}O}$. Tính phần trăm khối lượng carbon trong mẫu đường này.",
+      "options": [
+        { "id": "a", "text": "40%" },
+        { "id": "b", "text": "20%" },
+        { "id": "c", "text": "60%" },
+        { "id": "d", "text": "80%" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Cách 1: $n_{\\mathrm{CO_2}} = \\frac{4,4}{44} = 0,1\\ \\text{mol}$; $n_{\\mathrm{H_2O}} = \\frac{1,8}{18} = 0,1\\ \\text{mol}$. Bảo toàn nguyên tố C: $n_{\\mathrm{C}} = n_{\\mathrm{CO_2}} = 0,1$ mol. $\\%\\mathrm{C} = \\frac{0,1 \\cdot 12}{3}\\cdot 100\\% = 40\\%$. Cách 2: cứ 44 gam $\\mathrm{CO_{2}}$ chứa 12 gam C, nên 4,4 gam $\\mathrm{CO_{2}}$ chứa 1,2 gam C. Vậy $\\%\\mathrm{C} = \\frac{1,2}{3}\\cdot 100\\% = 40\\%$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q17",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đốt cháy hoàn toàn 3 gam mẫu đường glucose (chỉ chứa C, H, O), thu được 4,4 gam $\\mathrm{CO_{2}}$ và 1,8 gam $\\mathrm{H_{2}O}$. Tính phần trăm khối lượng oxygen trong mẫu đường này (làm tròn đến hàng đơn vị).",
+      "options": [
+        { "id": "a", "text": "53%" },
+        { "id": "b", "text": "47%" },
+        { "id": "c", "text": "60%" },
+        { "id": "d", "text": "33%" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$n_{\\mathrm{C}} = n_{\\mathrm{CO_2}} = 0,1\\ \\text{mol}$; $n_{\\mathrm{H}} = 2n_{\\mathrm{H_2O}} = 0,2\\ \\text{mol}$. Bảo toàn khối lượng: $m_{\\mathrm{O}} = 3 - 0,1\\cdot 12 - 0,2\\cdot 1 = 1,6$ gam. $\\%\\mathrm{O} = \\frac{1,6}{3}\\cdot 100\\% = 53,3\\%$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q18",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một hợp chất hữu cơ Y chỉ chứa C, H, O có phần trăm khối lượng lần lượt là 40%, 6,67%, 53,33%. Xác định công thức đơn giản nhất của Y.",
+      "options": [
+        { "id": "a", "text": "$\\mathrm{CH_{2}O}$" },
+        { "id": "b", "text": "$\\mathrm{C_{2}H_{4}O_{2}}$" },
+        { "id": "c", "text": "$\\mathrm{CH_{4}O}$" },
+        { "id": "d", "text": "$\\mathrm{C_{2}H_{6}O}$" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q19",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phương pháp chưng cất dùng để tách các chất trong hỗn hợp dựa trên nguyên tắc",
+      "options": [
+        { "id": "a", "text": "sự khác nhau về độ tan trong nước." },
+        { "id": "b", "text": "sự khác nhau về nhiệt độ sôi của các chất." },
+        { "id": "c", "text": "sự khác nhau về màu sắc." },
+        { "id": "d", "text": "sự khác nhau về khối lượng riêng." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q20",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phương pháp chiết dùng để tách một chất ra khỏi hỗn hợp dựa trên nguyên tắc",
+      "options": [
+        {
+          "id": "a",
+          "text": "sự khác nhau về độ tan của chất trong hai dung môi không trộn lẫn vào nhau (hoặc dung môi và nước)."
+        },
+        { "id": "b", "text": "sự khác nhau về nhiệt độ sôi." },
+        { "id": "c", "text": "sự khác nhau về nhiệt độ nóng chảy." },
+        { "id": "d", "text": "sự khác nhau về khối lượng mol." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q21",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phương pháp kết tinh dùng để tinh chế chất rắn dựa trên nguyên tắc",
+      "options": [
+        {
+          "id": "a",
+          "text": "sự khác nhau về độ tan của chất rắn theo nhiệt độ (thường giảm độ tan khi hạ nhiệt để chất kết tinh trở lại)."
+        },
+        { "id": "b", "text": "sự khác nhau về nhiệt độ sôi." },
+        { "id": "c", "text": "sự khác nhau về khả năng bay hơi." },
+        { "id": "d", "text": "sự khác nhau về màu sắc của tinh thể." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q22",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phương pháp sắc kí dùng để tách các chất trong hỗn hợp dựa trên nguyên tắc",
+      "options": [
+        {
+          "id": "a",
+          "text": "sự khác nhau về khả năng hấp phụ (hoặc phân bố) của các chất trên một pha tĩnh khi di chuyển cùng pha động."
+        },
+        { "id": "b", "text": "sự khác nhau về nhiệt độ sôi." },
+        {
+          "id": "c",
+          "text": "sự khác nhau về khối lượng riêng của chất lỏng."
+        },
+        { "id": "d", "text": "sự khác nhau về độ pH." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q23",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phương pháp chưng cất thường được sử dụng phù hợp nhất để tách",
+      "options": [
+        { "id": "a", "text": "hỗn hợp các chất rắn không tan trong nhau." },
+        {
+          "id": "b",
+          "text": "các chất lỏng có nhiệt độ sôi khác nhau đáng kể, tan lẫn vào nhau."
+        },
+        { "id": "c", "text": "hỗn hợp chất khí có màu khác nhau." },
+        { "id": "d", "text": "các chất có cùng nhiệt độ sôi." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q24",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phễu chiết là dụng cụ thường dùng trong phương pháp",
+      "options": [
+        { "id": "a", "text": "chưng cất." },
+        {
+          "id": "b",
+          "text": "chiết (chiết lỏng – lỏng), dựa vào sự phân lớp của hai chất lỏng không tan lẫn."
+        },
+        { "id": "c", "text": "kết tinh." },
+        { "id": "d", "text": "sắc kí." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q25",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phương pháp kết tinh thường dùng để tinh chế",
+      "options": [
+        { "id": "a", "text": "chất khí." },
+        {
+          "id": "b",
+          "text": "chất rắn có độ tan thay đổi nhiều theo nhiệt độ."
+        },
+        { "id": "c", "text": "chất lỏng dễ bay hơi." },
+        { "id": "d", "text": "hỗn hợp khí và lỏng." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q26",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong phương pháp chưng cất một hỗn hợp hai chất lỏng tan lẫn vào nhau, chất nào sẽ bay hơi và được ngưng tụ, thu được trước?",
+      "options": [
+        { "id": "a", "text": "Chất có nhiệt độ sôi cao hơn." },
+        { "id": "b", "text": "Chất có nhiệt độ sôi thấp hơn." },
+        {
+          "id": "c",
+          "text": "Cả hai chất bay hơi đồng thời với tốc độ như nhau."
+        },
+        {
+          "id": "d",
+          "text": "Không xác định được nếu không biết khối lượng riêng."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q27",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong quá trình kết tinh, người ta thường hoà tan chất rắn cần tinh chế vào một dung môi nóng (đến gần bão hoà), sau đó để nguội từ từ hoặc làm lạnh. Nguyên nhân chính chất rắn kết tinh trở lại (thường tinh khiết hơn ban đầu) là do",
+      "options": [
+        {
+          "id": "a",
+          "text": "độ tan của chất rắn thường giảm khi nhiệt độ giảm, trong khi phần lớn tạp chất (nếu có lượng nhỏ) vẫn còn lại trong dung dịch."
+        },
+        { "id": "b", "text": "dung môi bay hơi hết khi để nguội." },
+        { "id": "c", "text": "nhiệt độ giảm làm chất rắn nóng chảy." },
+        {
+          "id": "d",
+          "text": "không có nguyên nhân khoa học nào, đây là hiện tượng ngẫu nhiên."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q28",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong sắc kí cột hoặc sắc kí bản mỏng, tốc độ di chuyển của một chất trên pha tĩnh phụ thuộc chủ yếu vào",
+      "options": [
+        { "id": "a", "text": "khối lượng mol của chất đó." },
+        {
+          "id": "b",
+          "text": "khả năng bị hấp phụ trên pha tĩnh và độ tan của chất đó trong pha động (dung môi rửa giải)."
+        },
+        { "id": "c", "text": "màu sắc riêng của chất đó." },
+        { "id": "d", "text": "nhiệt độ phòng thí nghiệm duy nhất." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q29",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi lựa chọn phương pháp tách và tinh chế phù hợp cho một hỗn hợp chất hữu cơ, yếu tố quan trọng nhất cần xem xét là",
+      "options": [
+        { "id": "a", "text": "giá thành của thiết bị thí nghiệm." },
+        {
+          "id": "b",
+          "text": "bản chất, trạng thái tồn tại (rắn, lỏng, khí) và tính chất vật lí đặc trưng (nhiệt độ sôi, độ tan...) của các chất cần tách."
+        },
+        { "id": "c", "text": "màu sắc của phòng thí nghiệm." },
+        { "id": "d", "text": "thời gian trong ngày khi tiến hành thí nghiệm." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q30",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong phương pháp chiết lỏng – lỏng bằng phễu chiết, sau khi lắc đều và để yên, hỗn hợp phân thành hai lớp chất lỏng không tan lẫn. Chất tan tốt trong dung môi nào sẽ tập trung chủ yếu ở lớp chứa dung môi đó, thể hiện nguyên tắc",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"chất giống nhau tan trong nhau\" (tương tự về độ phân cực)."
+        },
+        {
+          "id": "b",
+          "text": "mọi chất luôn tan đều trong mọi dung môi như nhau."
+        },
+        { "id": "c", "text": "chỉ có nước mới hoà tan được các chất hữu cơ." },
+        { "id": "d", "text": "nguyên tắc về nhiệt độ sôi." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q31",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong nấu rượu truyền thống, sau khi lên men gạo hoặc trái cây, người ta chưng cất hỗn hợp lên men (chứa chủ yếu ethanol và nước) để thu được rượu có nồng độ ethanol cao hơn. Cơ sở khoa học của phương pháp này là",
+      "options": [
+        {
+          "id": "a",
+          "text": "ethanol (nhiệt độ sôi khoảng $78^\\circ\\mathrm{C}$) có nhiệt độ sôi thấp hơn nước ($100^\\circ\\mathrm{C}$) nên bay hơi và ngưng tụ trước khi chưng cất, làm tăng nồng độ ethanol trong phần thu được."
+        },
+        {
+          "id": "b",
+          "text": "ethanol nặng hơn nước nên chìm xuống đáy, dễ tách ra."
+        },
+        {
+          "id": "c",
+          "text": "ethanol có màu sắc khác nước nên dễ phân biệt bằng mắt thường."
+        },
+        {
+          "id": "d",
+          "text": "quá trình chưng cất làm biến đổi hoá học ethanol thành chất khác."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q32",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Để chiết xuất tinh dầu từ các bộ phận thực vật (như sả, hoa hồng, quế...), một phương pháp phổ biến là chưng cất lôi cuốn hơi nước: hơi nước dẫn qua nguyên liệu, cuốn theo tinh dầu bay hơi cùng, sau đó ngưng tụ và tách lớp. Phương pháp này dựa trên",
+      "options": [
+        {
+          "id": "a",
+          "text": "tính chất tinh dầu dễ bay hơi cùng hơi nước dù có nhiệt độ sôi riêng cao hơn $100^\\circ\\mathrm{C}$, và tinh dầu không tan (hoặc ít tan) trong nước nên dễ tách lớp sau ngưng tụ."
+        },
+        {
+          "id": "b",
+          "text": "tinh dầu tan hoàn toàn trong nước nên dễ dàng thu được bằng cách cô cạn nước."
+        },
+        {
+          "id": "c",
+          "text": "tinh dầu có khối lượng phân tử nhỏ hơn nước rất nhiều."
+        },
+        {
+          "id": "d",
+          "text": "tinh dầu phản ứng hoá học với hơi nước tạo thành chất mới."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q33",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong công nghiệp sản xuất đường mía, sau khi ép và cô đặc nước mía đến nồng độ đường cao, người ta để nguội hoặc làm lạnh dung dịch, thu được các tinh thể đường (sucrose) kết tinh tách ra khỏi phần tạp chất còn hoà tan (mật rỉ). Đây là ứng dụng của phương pháp",
+      "options": [
+        { "id": "a", "text": "chưng cất." },
+        { "id": "b", "text": "chiết." },
+        { "id": "c", "text": "kết tinh." },
+        { "id": "d", "text": "sắc kí." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q34",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong phòng thí nghiệm phân tích, sắc kí bản mỏng thường dùng để kiểm tra độ tinh khiết của một mẫu thuốc, hoặc tách các sắc tố có trong dịch chiết lá cây (như diệp lục, carotenoid) thành các vệt màu khác nhau trên bản mỏng. Nguyên tắc của phương pháp này là",
+      "options": [
+        {
+          "id": "a",
+          "text": "các chất có khả năng hấp phụ trên pha tĩnh (bản mỏng silica gel) và độ tan trong pha động (dung môi triển khai) khác nhau nên di chuyển với tốc độ khác nhau, tách thành các vệt riêng biệt."
+        },
+        {
+          "id": "b",
+          "text": "các chất có màu sắc khác nhau nên tự động phân tách theo màu."
+        },
+        {
+          "id": "c",
+          "text": "các chất có khối lượng phân tử bằng nhau nên di chuyển cùng tốc độ."
+        },
+        { "id": "d", "text": "phương pháp này chỉ áp dụng được cho chất khí." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q35",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một hỗn hợp lỏng gồm ba chất A (nhiệt độ sôi $56^\\circ\\mathrm{C}$), B (nhiệt độ sôi $78^\\circ\\mathrm{C}$) và C (nhiệt độ sôi $118^\\circ\\mathrm{C}$), tan lẫn hoàn toàn vào nhau. Để tách riêng từng chất ra khỏi hỗn hợp này với độ tinh khiết tương đối cao, phương pháp phù hợp nhất là",
+      "options": [
+        {
+          "id": "a",
+          "text": "chưng cất phân đoạn (chưng cất nhiều lần liên tiếp, thu các phân đoạn hơi ngưng tụ tại các khoảng nhiệt độ khác nhau, dựa vào sự chênh lệch đáng kể về nhiệt độ sôi giữa ba chất)."
+        },
+        {
+          "id": "b",
+          "text": "chiết bằng phễu chiết, vì cả ba chất tan lẫn hoàn toàn nên không tạo lớp."
+        },
+        {
+          "id": "c",
+          "text": "kết tinh, vì cả ba đều là chất lỏng, không có hiện tượng kết tinh."
+        },
+        {
+          "id": "d",
+          "text": "lọc, vì đây là hỗn hợp đồng nhất, không có chất rắn để lọc."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q36",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một hỗn hợp gồm chất X (tan tốt trong nước, không tan trong dầu hoả) và chất Y (tan tốt trong dầu hoả, hầu như không tan trong nước) được hoà lẫn trong nước. Để tách riêng X và Y ra khỏi hỗn hợp này, phương pháp phù hợp nhất là",
+      "options": [
+        { "id": "a", "text": "chưng cất, vì cả hai chất đều là chất lỏng." },
+        {
+          "id": "b",
+          "text": "chiết lỏng – lỏng bằng phễu chiết, dùng dầu hoả làm dung môi chiết để lấy Y ra khỏi lớp nước, còn X vẫn ở lại lớp nước."
+        },
+        {
+          "id": "c",
+          "text": "kết tinh, vì cả hai đều là chất rắn dễ kết tinh."
+        },
+        {
+          "id": "d",
+          "text": "lọc, vì đây là hỗn hợp không đồng nhất chứa chất rắn không tan."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q37",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Công thức đơn giản nhất (CTĐGN) của hợp chất hữu cơ cho biết",
+      "options": [
+        {
+          "id": "a",
+          "text": "đúng số lượng nguyên tử của mỗi nguyên tố trong phân tử."
+        },
+        {
+          "id": "b",
+          "text": "tỉ lệ tối giản số nguyên tử của các nguyên tố trong phân tử."
+        },
+        { "id": "c", "text": "khối lượng mol phân tử của hợp chất." },
+        { "id": "d", "text": "cấu trúc không gian của phân tử." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q38",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Công thức phân tử (CTPT) của hợp chất hữu cơ cho biết",
+      "options": [
+        { "id": "a", "text": "tỉ lệ gần đúng số nguyên tử của các nguyên tố." },
+        {
+          "id": "b",
+          "text": "đúng số lượng nguyên tử của mỗi nguyên tố trong phân tử."
+        },
+        {
+          "id": "c",
+          "text": "chỉ cho biết nguyên tố nào có mặt, không cho biết số lượng."
+        },
+        { "id": "d", "text": "màu sắc của hợp chất." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q39",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Mối quan hệ giữa công thức phân tử và công thức đơn giản nhất được biểu diễn là",
+      "options": [
+        { "id": "a", "text": "CTPT = CTĐGN + 1" },
+        {
+          "id": "b",
+          "text": "$\\text{CTPT} = (\\text{CTĐGN})_n$, với $n$ là số nguyên dương"
+        },
+        { "id": "c", "text": "CTPT = CTĐGN/2" },
+        { "id": "d", "text": "CTPT luôn khác hoàn toàn CTĐGN" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q40",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Để xác định công thức phân tử của một hợp chất hữu cơ, cần biết",
+      "options": [
+        { "id": "a", "text": "chỉ cần biết công thức đơn giản nhất." },
+        {
+          "id": "b",
+          "text": "công thức đơn giản nhất và khối lượng mol phân tử ($M$) của hợp chất."
+        },
+        { "id": "c", "text": "chỉ cần biết màu sắc của hợp chất." },
+        { "id": "d", "text": "chỉ cần biết trạng thái tồn tại của hợp chất." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q41",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phương pháp hiện đại thường dùng để xác định khối lượng mol phân tử của hợp chất hữu cơ là",
+      "options": [
+        { "id": "a", "text": "đo nhiệt độ nóng chảy." },
+        { "id": "b", "text": "phổ khối lượng (MS – Mass Spectrometry)." },
+        { "id": "c", "text": "đo màu sắc bằng mắt thường." },
+        { "id": "d", "text": "đo độ pH." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q42",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong phổ khối lượng (MS), giá trị $m/z$ của peak ion phân tử (thường có giá trị $m/z$ lớn nhất trong phổ)",
+      "options": [
+        {
+          "id": "a",
+          "text": "không có ý nghĩa gì trong việc xác định cấu tạo hợp chất."
+        },
+        {
+          "id": "b",
+          "text": "cho biết khối lượng mol phân tử gần đúng của chất cần phân tích."
+        },
+        { "id": "c", "text": "cho biết nhiệt độ sôi của chất." },
+        { "id": "d", "text": "cho biết độ tan của chất trong nước." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q43",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Với hydrocarbon có công thức $\\mathrm{C}_x\\mathrm{H}_y$, điều kiện hợp lí về số nguyên tử H là",
+      "options": [
+        { "id": "a", "text": "$y$ luôn là số lẻ và không giới hạn giá trị." },
+        { "id": "b", "text": "$y$ là số chẵn và $y \\le 2x + 2$." },
+        { "id": "c", "text": "$y$ luôn bằng $x$." },
+        { "id": "d", "text": "$y$ không liên quan gì đến $x$." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q44",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một hợp chất hữu cơ có phần trăm khối lượng C, H, O lần lượt là 40%, 6,67%, 53,33%. Công thức đơn giản nhất của hợp chất này là",
+      "options": [
+        { "id": "a", "text": "$\\mathrm{CH_{2}O}$" },
+        { "id": "b", "text": "$\\mathrm{C_{2}H_{4}O_{2}}$" },
+        { "id": "c", "text": "$\\mathrm{CH_{4}O}$" },
+        { "id": "d", "text": "$\\mathrm{C_{2}H_{6}O}$" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q45",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một hợp chất hữu cơ có công thức đơn giản nhất là $\\mathrm{CH_{2}O}$ và khối lượng mol phân tử $M = 60$ g/mol. Công thức phân tử của hợp chất này là",
+      "options": [
+        { "id": "a", "text": "$\\mathrm{CH_{2}O}$" },
+        { "id": "b", "text": "$\\mathrm{C_{2}H_{4}O_{2}}$" },
+        { "id": "c", "text": "$\\mathrm{C_{3}H_{6}O_{3}}$" },
+        { "id": "d", "text": "$\\mathrm{C_{4}H_{8}O_{4}}$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q46",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Để thiết lập công thức phân tử hợp chất hữu cơ trực tiếp từ phần trăm khối lượng các nguyên tố và khối lượng mol $M$, số nguyên tử của nguyên tố X trong phân tử được tính bằng công thức",
+      "options": [
+        {
+          "id": "a",
+          "text": "$\\text{số nguyên tử X} = \\dfrac{\\%\\mathrm{X}\\cdot M}{100\\cdot M_{\\mathrm{X}}}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\text{số nguyên tử X} = \\%\\mathrm{X}\\cdot M_{\\mathrm{X}}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\text{số nguyên tử X} = \\dfrac{M}{\\%\\mathrm{X}}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\text{số nguyên tử X} = \\dfrac{100}{\\%\\mathrm{X}}$"
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q47",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Với hợp chất hydrocarbon chỉ chứa C và H, nếu biết %C = 80% và $M = 30$ g/mol, số nguyên tử C trong phân tử là",
+      "options": [
+        { "id": "a", "text": "1" },
+        { "id": "b", "text": "2" },
+        { "id": "c", "text": "3" },
+        { "id": "d", "text": "4" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q48",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong việc xác định công thức phân tử hợp chất hữu cơ, bước xác định công thức đơn giản nhất trước rồi mới tìm công thức phân tử (qua khối lượng mol $M$) là",
+      "options": [
+        {
+          "id": "a",
+          "text": "cách làm bắt buộc duy nhất, không có cách nào khác."
+        },
+        {
+          "id": "b",
+          "text": "một trong hai cách phổ biến; cách còn lại là thiết lập trực tiếp công thức phân tử từ phần trăm khối lượng nguyên tố và $M$ mà không cần qua bước trung gian CTĐGN."
+        },
+        { "id": "c", "text": "không chính xác, không nên áp dụng." },
+        { "id": "d", "text": "chỉ áp dụng được cho hợp chất vô cơ." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q49",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một hợp chất hữu cơ X được dùng làm cồn sát khuẩn y tế, có kết quả phân tích nguyên tố: %C = 52,17%, %H = 13,04%, %O = 34,78% (về khối lượng), khối lượng mol phân tử xác định qua phổ khối lượng là $M = 46$ g/mol. Công thức phân tử của X là",
+      "options": [
+        { "id": "a", "text": "$\\mathrm{CH_{4}O}$" },
+        { "id": "b", "text": "$\\mathrm{C_{2}H_{6}O}$" },
+        { "id": "c", "text": "$\\mathrm{C_{3}H_{8}O_{3}}$" },
+        { "id": "d", "text": "$\\mathrm{C_{2}H_{4}O_{2}}$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q50",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Caffeine (chất kích thích có trong cà phê, trà) có kết quả phân tích nguyên tố: %C = 49,48%, %H = 5,15%, %N = 28,87%, %O = 16,50%, khối lượng mol phân tử xác định bằng phổ khối lượng là $M = 194$ g/mol. Công thức đơn giản nhất tính được là $\\mathrm{C_{4}H_{5}N_{2}O}$ ($M = 97$). Công thức phân tử của caffeine là",
+      "options": [
+        { "id": "a", "text": "$\\mathrm{C_{4}H_{5}N_{2}O}$" },
+        { "id": "b", "text": "$\\mathrm{C_{8}H_{10}N_{4}O_{2}}$" },
+        { "id": "c", "text": "$\\mathrm{C_{12}H_{15}N_{6}O_{3}}$" },
+        { "id": "d", "text": "$\\mathrm{C_{16}H_{20}N_{8}O_{4}}$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q51",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khí gas hoá lỏng (LPG) dùng trong đun nấu gia đình chứa chủ yếu các hydrocarbon nhẹ. Phân tích một mẫu khí thành phần chính cho biết %C = 81,82%, %H = 18,18% (về khối lượng), khối lượng mol phân tử xác định là $M = 44$ g/mol. Công thức phân tử của thành phần chính này là",
+      "options": [
+        { "id": "a", "text": "$\\mathrm{CH_{4}}$" },
+        { "id": "b", "text": "$\\mathrm{C_{2}H_{6}}$" },
+        { "id": "c", "text": "$\\mathrm{C_{3}H_{8}}$" },
+        { "id": "d", "text": "$\\mathrm{C_{4}H_{10}}$" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q52",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một hợp chất hữu cơ Y có công thức đơn giản nhất là $\\mathrm{C_{2}H_{5}}$ và khối lượng mol phân tử $M = 58$ g/mol. Công thức phân tử của Y là",
+      "options": [
+        { "id": "a", "text": "$\\mathrm{C_{2}H_{5}}$" },
+        { "id": "b", "text": "$\\mathrm{C_{4}H_{10}}$" },
+        { "id": "c", "text": "$\\mathrm{C_{6}H_{15}}$" },
+        { "id": "d", "text": "$\\mathrm{C_{8}H_{20}}$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q53",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đốt cháy hoàn toàn 7,4 gam hợp chất hữu cơ Z (chỉ chứa C, H, O) thu được 17,6 gam $\\mathrm{CO_{2}}$ và 9 gam $\\mathrm{H_{2}O}$. Biết tỉ khối hơi của Z so với khí $\\mathrm{H_{2}}$ là 37. Xác định công thức phân tử của Z.",
+      "options": [
+        { "id": "a", "text": "$\\mathrm{C_{4}H_{10}O}$" },
+        { "id": "b", "text": "$\\mathrm{C_{3}H_{8}O}$" },
+        { "id": "c", "text": "$\\mathrm{C_{2}H_{6}O}$" },
+        { "id": "d", "text": "$\\mathrm{C_{5}H_{12}O}$" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q54",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một hợp chất hữu cơ T chỉ chứa C, H có phân tử khối $M = 78$ g/mol (xác định qua phổ khối lượng), phần trăm khối lượng carbon là 92,31%. Xác định công thức phân tử của T (biết T là thành phần chính trong xăng, có mùi thơm đặc trưng).",
+      "options": [
+        { "id": "a", "text": "$\\mathrm{C_{6}H_{6}}$" },
+        { "id": "b", "text": "$\\mathrm{C_{5}H_{6}}$" },
+        { "id": "c", "text": "$\\mathrm{C_{6}H_{10}}$" },
+        { "id": "d", "text": "$\\mathrm{C_{7}H_{8}}$" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q55",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Thuyết cấu tạo hoá học được đề xuất bởi nhà bác học",
+      "options": [
+        { "id": "a", "text": "Mendeleev" },
+        { "id": "b", "text": "Butlerov" },
+        { "id": "c", "text": "Avogadro" },
+        { "id": "d", "text": "Lavoisier" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q56",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Theo thuyết cấu tạo hoá học, trong phân tử hợp chất hữu cơ, các nguyên tử liên kết với nhau",
+      "options": [
+        { "id": "a", "text": "một cách ngẫu nhiên, không theo quy luật nào." },
+        {
+          "id": "b",
+          "text": "theo đúng hoá trị và theo một trật tự nhất định."
+        },
+        { "id": "c", "text": "chỉ theo hoá trị, không có trật tự xác định." },
+        { "id": "d", "text": "không tuân theo quy tắc hoá trị." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q57",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cấu tạo hoá học là",
+      "options": [
+        { "id": "a", "text": "khối lượng phân tử của hợp chất." },
+        {
+          "id": "b",
+          "text": "thứ tự liên kết và cách thức liên kết giữa các nguyên tử trong phân tử."
+        },
+        { "id": "c", "text": "màu sắc của hợp chất." },
+        { "id": "d", "text": "trạng thái tồn tại của hợp chất." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q58",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Theo thuyết cấu tạo hoá học, tính chất của các hợp chất hữu cơ phụ thuộc vào",
+      "options": [
+        {
+          "id": "a",
+          "text": "chỉ thành phần phân tử (bản chất và số lượng nguyên tử), không phụ thuộc cấu tạo."
+        },
+        {
+          "id": "b",
+          "text": "thành phần phân tử (bản chất, số lượng nguyên tử) và cấu tạo hoá học (trật tự liên kết)."
+        },
+        { "id": "c", "text": "chỉ màu sắc bên ngoài của hợp chất." },
+        { "id": "d", "text": "chỉ khối lượng phân tử." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q59",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hiện tượng đồng phân là hiện tượng",
+      "options": [
+        {
+          "id": "a",
+          "text": "các chất có công thức phân tử khác nhau nhưng tính chất giống nhau."
+        },
+        {
+          "id": "b",
+          "text": "các chất có cùng công thức phân tử nhưng khác nhau về cấu tạo hoá học nên có tính chất khác nhau."
+        },
+        {
+          "id": "c",
+          "text": "các chất có cùng cấu tạo hoá học nhưng khác công thức phân tử."
+        },
+        { "id": "d", "text": "hiện tượng không tồn tại trong hoá học hữu cơ." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q60",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Công thức cấu tạo của hợp chất hữu cơ dùng để biểu diễn",
+      "options": [
+        { "id": "a", "text": "chỉ thành phần các nguyên tố có trong phân tử." },
+        {
+          "id": "b",
+          "text": "thứ tự và cách thức liên kết của các nguyên tử trong phân tử."
+        },
+        { "id": "c", "text": "chỉ khối lượng phân tử." },
+        { "id": "d", "text": "chỉ trạng thái vật lí của chất." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q61",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong hợp chất hữu cơ, liên kết đôi giữa hai nguyên tử carbon ($\\mathrm{C{=}C}$) gồm",
+      "options": [
+        { "id": "a", "text": "2 liên kết $\\sigma$." },
+        { "id": "b", "text": "1 liên kết $\\sigma$ và 1 liên kết $\\pi$." },
+        { "id": "c", "text": "2 liên kết $\\pi$." },
+        { "id": "d", "text": "không có liên kết nào." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q62",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Có bao nhiêu loại công thức cấu tạo thường dùng để biểu diễn hợp chất hữu cơ?",
+      "options": [
+        { "id": "a", "text": "1 loại (chỉ có công thức thu gọn nhất)." },
+        {
+          "id": "b",
+          "text": "3 loại: công thức cấu tạo khai triển (đầy đủ), công thức cấu tạo thu gọn, và công thức cấu tạo thu gọn nhất."
+        },
+        {
+          "id": "c",
+          "text": "2 loại: công thức phân tử và công thức cấu tạo."
+        },
+        { "id": "d", "text": "4 loại, không có tên gọi cụ thể." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q63",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đồng phân mạch carbon là loại đồng phân",
+      "options": [
+        {
+          "id": "a",
+          "text": "khác nhau về sự phân nhánh (hoặc không phân nhánh) của mạch carbon, cùng loại nhóm chức."
+        },
+        {
+          "id": "b",
+          "text": "khác nhau về vị trí của liên kết bội trong phân tử."
+        },
+        { "id": "c", "text": "khác nhau về loại nhóm chức." },
+        { "id": "d", "text": "khác nhau về công thức phân tử." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q64",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hai chất butane $\\mathrm{(CH_{3}CH_{2}CH_{2}CH_{3})}$ và isobutane (2-methylpropane) đều có công thức phân tử $\\mathrm{C_{4}H_{10}}$ nhưng khác nhau về cấu tạo mạch carbon (mạch thẳng và mạch nhánh). Đây là ví dụ về",
+      "options": [
+        { "id": "a", "text": "đồng phân vị trí nhóm chức." },
+        { "id": "b", "text": "đồng phân mạch carbon." },
+        { "id": "c", "text": "đồng phân loại nhóm chức." },
+        {
+          "id": "d",
+          "text": "không phải đồng phân vì chúng thực chất là cùng một chất."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q65",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ethanol $\\mathrm{(CH_{3}CH_{2}OH)}$ và dimethyl ether $\\mathrm{(CH_{3}OCH_{3})}$ đều có công thức phân tử $\\mathrm{C_{2}H_{6}O}$ nhưng khác nhau hẳn về tính chất: ethanol tan vô hạn trong nước, phản ứng với Na giải phóng khí $\\mathrm{H_{2}}$; dimethyl ether hầu như không tan trong nước, không phản ứng với Na. Đây là ví dụ minh hoạ cho loại đồng phân",
+      "options": [
+        { "id": "a", "text": "đồng phân mạch carbon." },
+        { "id": "b", "text": "đồng phân vị trí liên kết bội." },
+        {
+          "id": "c",
+          "text": "đồng phân loại nhóm chức (nhóm –$\\mathrm{OH}$ và nhóm –O– ether)."
+        },
+        { "id": "d", "text": "không phải là đồng phân." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q66",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong hợp chất hữu cơ, nguyên tử carbon luôn có hoá trị",
+      "options": [
+        { "id": "a", "text": "II" },
+        { "id": "b", "text": "III" },
+        { "id": "c", "text": "IV" },
+        { "id": "d", "text": "thay đổi tuỳ hợp chất, không cố định" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q67",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ethanol ($\\mathrm{C_{2}H_{6}O}$, có nhóm –$\\mathrm{OH}$) và dimethyl ether ($\\mathrm{C_{2}H_{6}O}$, có liên kết $\\mathrm{C-O-C}$) có cùng công thức phân tử nhưng tính chất vật lí, hoá học khác biệt rõ rệt. Sự khác biệt này minh chứng cho luận điểm nào của thuyết cấu tạo hoá học?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tính chất của hợp chất chỉ phụ thuộc vào công thức phân tử."
+        },
+        {
+          "id": "b",
+          "text": "Tính chất của hợp chất phụ thuộc vào cấu tạo hoá học (trật tự liên kết giữa các nguyên tử), không chỉ phụ thuộc vào công thức phân tử."
+        },
+        { "id": "c", "text": "Hai chất này thực chất là một chất duy nhất." },
+        {
+          "id": "d",
+          "text": "Cấu tạo hoá học không ảnh hưởng gì đến tính chất hợp chất."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q68",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Glucose và fructose đều có cùng công thức phân tử $\\mathrm{C_{6}H_{12}O_{6}}$ nhưng có cấu tạo hoá học khác nhau (glucose có nhóm chức aldehyde, fructose có nhóm chức ketone), dẫn đến tính chất hoá học và độ ngọt cảm nhận khác nhau. Đây là một ví dụ về",
+      "options": [
+        { "id": "a", "text": "đồng đẳng." },
+        { "id": "b", "text": "đồng phân." },
+        { "id": "c", "text": "hai chất hoàn toàn giống nhau." },
+        { "id": "d", "text": "hiện tượng không có cơ sở khoa học." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q69",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Xăng thương phẩm chứa nhiều hydrocarbon đồng phân của nhau, ví dụ n-octane (mạch thẳng) và isooctane (mạch nhánh), đều có công thức phân tử $\\mathrm{C_{8}H_{18}}$ nhưng có chỉ số octane (khả năng chống kích nổ trong động cơ) khác nhau rõ rệt. Điều này cho thấy",
+      "options": [
+        {
+          "id": "a",
+          "text": "cấu tạo mạch carbon (thẳng hay nhánh) có ảnh hưởng quan trọng đến tính chất sử dụng thực tế của nhiên liệu."
+        },
+        {
+          "id": "b",
+          "text": "cấu tạo phân tử không ảnh hưởng gì đến hiệu suất động cơ."
+        },
+        {
+          "id": "c",
+          "text": "n-octane và isooctane là hai chất hoàn toàn không liên quan đến nhau."
+        },
+        {
+          "id": "d",
+          "text": "chỉ số octane chỉ phụ thuộc vào công thức phân tử, không phụ thuộc cấu tạo."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q70",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hợp chất có công thức phân tử $\\mathrm{C_{4}H_{10}}$ có bao nhiêu đồng phân mạch carbon (cấu tạo)?",
+      "options": [
+        { "id": "a", "text": "1" },
+        { "id": "b", "text": "2" },
+        { "id": "c", "text": "3" },
+        { "id": "d", "text": "4" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q71",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hợp chất có công thức phân tử $\\mathrm{C_{5}H_{12}}$ có bao nhiêu đồng phân cấu tạo (mạch carbon)?",
+      "options": [
+        { "id": "a", "text": "3" },
+        { "id": "b", "text": "2" },
+        { "id": "c", "text": "4" },
+        { "id": "d", "text": "5" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q72",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hợp chất hữu cơ có công thức phân tử $\\mathrm{C_{4}H_{10}O}$ (chỉ xét các đồng phân alcohol, mạch hở) có bao nhiêu đồng phân cấu tạo alcohol?",
+      "options": [
+        { "id": "a", "text": "2" },
+        { "id": "b", "text": "3" },
+        { "id": "c", "text": "4" },
+        { "id": "d", "text": "5" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q73",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hợp chất hữu cơ là hợp chất của nguyên tố nào (trừ một số hợp chất đơn giản như $\\mathrm{CO}$, $\\mathrm{CO_{2}}$, muối carbonate...)?",
+      "options": [
+        { "id": "a", "text": "Oxygen" },
+        { "id": "b", "text": "Carbon" },
+        { "id": "c", "text": "Nitrogen" },
+        { "id": "d", "text": "Hydrogen" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q74",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hai loại hợp chất hữu cơ chính là",
+      "options": [
+        { "id": "a", "text": "acid và base." },
+        { "id": "b", "text": "hydrocarbon và dẫn xuất hydrocarbon." },
+        { "id": "c", "text": "chất điện li và chất không điện li." },
+        { "id": "d", "text": "đồng đẳng và đồng phân." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q75",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phương pháp tách các chất lỏng dựa vào sự khác nhau về nhiệt độ sôi là",
+      "options": [
+        { "id": "a", "text": "chiết." },
+        { "id": "b", "text": "chưng cất." },
+        { "id": "c", "text": "kết tinh." },
+        { "id": "d", "text": "sắc kí." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q76",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phương pháp tách dựa vào sự khác nhau về độ tan của chất trong hai dung môi không trộn lẫn là",
+      "options": [
+        { "id": "a", "text": "chưng cất." },
+        { "id": "b", "text": "chiết." },
+        { "id": "c", "text": "kết tinh." },
+        { "id": "d", "text": "lọc." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q77",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Công thức đơn giản nhất cho biết",
+      "options": [
+        { "id": "a", "text": "đúng số nguyên tử mỗi nguyên tố trong phân tử." },
+        {
+          "id": "b",
+          "text": "tỉ lệ tối giản số nguyên tử các nguyên tố trong phân tử."
+        },
+        { "id": "c", "text": "khối lượng phân tử." },
+        { "id": "d", "text": "nhiệt độ sôi của hợp chất." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q78",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Mối quan hệ giữa công thức phân tử (CTPT) và công thức đơn giản nhất (CTĐGN) là",
+      "options": [
+        { "id": "a", "text": "CTPT = CTĐGN" },
+        {
+          "id": "b",
+          "text": "$\\text{CTPT} = (\\text{CTĐGN})_n$, với $n$ nguyên dương"
+        },
+        { "id": "c", "text": "CTPT luôn nhỏ hơn CTĐGN" },
+        { "id": "d", "text": "không có mối liên hệ nào" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q79",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong hợp chất hữu cơ, carbon luôn có hoá trị",
+      "options": [
+        { "id": "a", "text": "II" },
+        { "id": "b", "text": "III" },
+        { "id": "c", "text": "IV" },
+        { "id": "d", "text": "thay đổi tuỳ hợp chất" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q80",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong thí nghiệm xác định nguyên tố trong hợp chất hữu cơ, khí sinh ra làm đục nước vôi trong chứng tỏ hợp chất có chứa nguyên tố",
+      "options": [
+        { "id": "a", "text": "hydrogen." },
+        { "id": "b", "text": "carbon." },
+        { "id": "c", "text": "oxygen." },
+        { "id": "d", "text": "nitrogen." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q81",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phương pháp kết tinh dựa trên nguyên tắc nào sau đây?",
+      "options": [
+        { "id": "a", "text": "Sự khác nhau về nhiệt độ sôi." },
+        {
+          "id": "b",
+          "text": "Sự khác nhau về độ tan của chất rắn theo nhiệt độ."
+        },
+        { "id": "c", "text": "Sự khác nhau về khả năng hấp phụ." },
+        { "id": "d", "text": "Sự khác nhau về khối lượng phân tử." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q82",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hiện tượng các chất có cùng công thức phân tử nhưng khác cấu tạo hoá học, dẫn đến khác tính chất, được gọi là",
+      "options": [
+        { "id": "a", "text": "đồng vị." },
+        { "id": "b", "text": "đồng đẳng." },
+        { "id": "c", "text": "đồng phân." },
+        { "id": "d", "text": "đồng khối." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q83",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một hợp chất có %C = 40%, khối lượng mol $M = 60$ g/mol. Số nguyên tử carbon trong phân tử là",
+      "options": [
+        { "id": "a", "text": "1" },
+        { "id": "b", "text": "2" },
+        { "id": "c", "text": "3" },
+        { "id": "d", "text": "4" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q84",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phương pháp sắc kí dùng để tách các chất dựa trên",
+      "options": [
+        { "id": "a", "text": "sự khác nhau về nhiệt độ sôi." },
+        {
+          "id": "b",
+          "text": "sự khác nhau về khả năng hấp phụ (hoặc phân bố) trên pha tĩnh."
+        },
+        { "id": "c", "text": "sự khác nhau về độ tan theo nhiệt độ." },
+        { "id": "d", "text": "sự khác nhau về khối lượng riêng." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q85",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ethanol và dimethyl ether có cùng công thức phân tử $\\mathrm{C_{2}H_{6}O}$ nhưng tính chất khác biệt hẳn nhau (ethanol tan vô hạn trong nước, phản ứng với Na; dimethyl ether thì không). Đây là minh chứng cho",
+      "options": [
+        { "id": "a", "text": "hiện tượng đồng đẳng." },
+        {
+          "id": "b",
+          "text": "luận điểm \"cấu tạo hoá học quyết định tính chất\" của thuyết cấu tạo hoá học."
+        },
+        { "id": "c", "text": "hai chất giống hệt nhau." },
+        { "id": "d", "text": "sai số trong thực nghiệm." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q86",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một hợp chất hữu cơ dùng làm dung môi công nghiệp có %C = 52,17%, %H = 13,04%, %O = 34,78%, $M = 46$ g/mol. Công thức phân tử của hợp chất này là",
+      "options": [
+        { "id": "a", "text": "$\\mathrm{CH_{4}O}$" },
+        { "id": "b", "text": "$\\mathrm{C_{2}H_{6}O}$" },
+        { "id": "c", "text": "$\\mathrm{C_{3}H_{8}O}$" },
+        { "id": "d", "text": "$\\mathrm{C_{2}H_{4}O_{2}}$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q87",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong sản xuất đường mía, sau khi cô đặc nước mía, để nguội để đường kết tinh tách ra khỏi mật rỉ. Đây là ứng dụng của phương pháp",
+      "options": [
+        { "id": "a", "text": "chưng cất." },
+        { "id": "b", "text": "chiết." },
+        { "id": "c", "text": "kết tinh." },
+        { "id": "d", "text": "sắc kí." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q88",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đốt cháy hoàn toàn 4,5 gam hợp chất hữu cơ X (chỉ chứa C, H) thu được 13,2 gam $\\mathrm{CO_{2}}$ và 8,1 gam $\\mathrm{H_{2}O}$. Phần trăm khối lượng carbon trong X là",
+      "options": [
+        { "id": "a", "text": "80%" },
+        { "id": "b", "text": "60%" },
+        { "id": "c", "text": "40%" },
+        { "id": "d", "text": "20%" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q89",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hợp chất hữu cơ Z có công thức đơn giản nhất là $\\mathrm{CH_{2}}$ và tỉ khối hơi so với $\\mathrm{H_{2}}$ là 21. Công thức phân tử của Z là",
+      "options": [
+        { "id": "a", "text": "$\\mathrm{C_{2}H_{4}}$" },
+        { "id": "b", "text": "$\\mathrm{C_{3}H_{6}}$" },
+        { "id": "c", "text": "$\\mathrm{C_{4}H_{8}}$" },
+        { "id": "d", "text": "$\\mathrm{C_{5}H_{10}}$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q90",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hợp chất $\\mathrm{C_{4}H_{10}O}$ có tổng cộng bao nhiêu đồng phân cấu tạo (bao gồm cả alcohol và ether)?",
+      "options": [
+        { "id": "a", "text": "7" },
+        { "id": "b", "text": "4" },
+        { "id": "c", "text": "6" },
+        { "id": "d", "text": "8" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q91",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hợp chất hữu cơ là hợp chất của carbon, trừ",
+      "options": [
+        { "id": "a", "text": "các hydrocarbon." },
+        {
+          "id": "b",
+          "text": "$\\mathrm{CO}$, $\\mathrm{CO_{2}}$, muối carbonate, cyanide, carbide."
+        },
+        { "id": "c", "text": "các dẫn xuất chứa oxygen." },
+        { "id": "d", "text": "các hợp chất chứa nitrogen." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Theo quy ước, $\\mathrm{CO}$, $\\mathrm{CO_{2}}$, acid carbonic, muối carbonate, cyanide và carbide được xếp vào hợp chất vô cơ."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q92",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Chất nào sau đây thuộc loại hydrocarbon?",
+      "options": [
+        { "id": "a", "text": "$\\mathrm{C_{2}H_{5}OH}$." },
+        { "id": "b", "text": "$\\mathrm{CH_{3}COOH}$." },
+        { "id": "c", "text": "$\\mathrm{C_{6}H_{6}}$." },
+        { "id": "d", "text": "$\\mathrm{CH_{3}NH_{2}}$." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "Hydrocarbon chỉ chứa hai nguyên tố carbon và hydrogen; benzene $\\mathrm{C_{6}H_{6}}$ thoả mãn, ba chất còn lại là dẫn xuất của hydrocarbon."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q93",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nhóm chức là",
+      "options": [
+        { "id": "a", "text": "nguyên tử carbon bậc cao nhất trong phân tử." },
+        {
+          "id": "b",
+          "text": "nguyên tử hoặc nhóm nguyên tử gây ra những tính chất hoá học đặc trưng của hợp chất hữu cơ."
+        },
+        { "id": "c", "text": "phần mạch carbon không phân nhánh của phân tử." },
+        { "id": "d", "text": "số liên kết pi trong phân tử." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Nhóm chức quyết định tính chất hoá học đặc trưng, ví dụ –$\\mathrm{OH}$ của alcohol, –$\\mathrm{CHO}$ của aldehyde, –$\\mathrm{COOH}$ của carboxylic acid."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q94",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phương pháp nào sau đây dùng để tách hai chất lỏng có nhiệt độ sôi khác nhau nhiều và tan lẫn vào nhau?",
+      "options": [
+        { "id": "a", "text": "Chiết." },
+        { "id": "b", "text": "Kết tinh." },
+        { "id": "c", "text": "Chưng cất." },
+        { "id": "d", "text": "Lọc." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "Chưng cất dựa vào sự khác nhau về nhiệt độ sôi của các chất lỏng tan lẫn vào nhau."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q95",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Công thức phân tử cho biết",
+      "options": [
+        {
+          "id": "a",
+          "text": "thứ tự liên kết giữa các nguyên tử trong phân tử."
+        },
+        {
+          "id": "b",
+          "text": "số nguyên tử của mỗi nguyên tố có trong một phân tử."
+        },
+        { "id": "c", "text": "tỉ lệ tối giản số nguyên tử của các nguyên tố." },
+        { "id": "d", "text": "hình dạng không gian của phân tử." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Công thức phân tử biểu thị số nguyên tử thực của từng nguyên tố trong một phân tử; tỉ lệ tối giản là công thức đơn giản nhất."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q96",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nội dung nào sau đây <b>không</b> thuộc thuyết cấu tạo hoá học?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trong phân tử hợp chất hữu cơ, các nguyên tử liên kết theo đúng hoá trị và theo một thứ tự nhất định."
+        },
+        {
+          "id": "b",
+          "text": "Trong phân tử hợp chất hữu cơ, carbon có hoá trị IV và có thể liên kết với nhau tạo mạch."
+        },
+        {
+          "id": "c",
+          "text": "Tính chất của các chất phụ thuộc vào thành phần phân tử và cấu tạo hoá học."
+        },
+        {
+          "id": "d",
+          "text": "Các nguyên tử trong phân tử hợp chất hữu cơ luôn nằm trên cùng một mặt phẳng."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25,
+      "explanation": "Ba luận điểm đầu là nội dung của thuyết cấu tạo hoá học; luận điểm D không đúng vì nhiều phân tử hữu cơ có cấu trúc không gian ba chiều."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q97",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dãy chất nào sau đây là các chất đồng đẳng của nhau?",
+      "options": [
+        {
+          "id": "a",
+          "text": "$\\mathrm{CH_{4}}$, $\\mathrm{C_{2}H_{6}}$, $\\mathrm{C_{3}H_{8}}$."
+        },
+        {
+          "id": "b",
+          "text": "$\\mathrm{CH_{4}}$, $\\mathrm{C_{2}H_{4}}$, $\\mathrm{C_{3}H_{4}}$."
+        },
+        {
+          "id": "c",
+          "text": "$\\mathrm{C_{2}H_{6}}$, $\\mathrm{C_{2}H_{4}}$, $\\mathrm{C_{2}H_{2}}$."
+        },
+        {
+          "id": "d",
+          "text": "$\\mathrm{CH_{3}OH}$, $\\mathrm{CH_{3}OCH_{3}}$, $\\mathrm{C_{2}H_{5}OH}$."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Các chất đồng đẳng có cấu tạo tương tự nhau và hơn kém nhau một hay nhiều nhóm $\\mathrm{CH_{2}}$; dãy $\\mathrm{CH_{4}}$, $\\mathrm{C_{2}H_{6}}$, $\\mathrm{C_{3}H_{8}}$ là dãy đồng đẳng alkane."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-mc-q98",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Số công thức cấu tạo mạch hở ứng với công thức phân tử $\\mathrm{C_{4}H_{10}}$ là",
+      "options": [
+        { "id": "a", "text": "1." },
+        { "id": "b", "text": "2." },
+        { "id": "c", "text": "3." },
+        { "id": "d", "text": "4." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "$\\mathrm{C_{4}H_{10}}$ có hai công thức cấu tạo là butane $\\mathrm{CH_{3}CH_{2}CH_{2}CH_{3}}$ và 2-methylpropane $\\mathrm{(CH_{3})_{2}CHCH_{3}}$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q1",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét khái niệm và phân loại hợp chất hữu cơ.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Hợp chất hữu cơ là hợp chất của carbon, trừ một số hợp chất đơn giản như $\\mathrm{CO}$, $\\mathrm{CO_{2}}$, muối carbonate, cyanide, carbide.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Mọi hợp chất chứa nguyên tố carbon đều được gọi là hợp chất hữu cơ, không có ngoại lệ.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Hydrocarbon là hợp chất hữu cơ chỉ chứa hai nguyên tố carbon và hydrogen.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Dẫn xuất hydrocarbon không thể chứa nguyên tố nitrogen trong phân tử.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q2",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét đặc điểm chung của hợp chất hữu cơ.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Liên kết hoá học trong hợp chất hữu cơ chủ yếu là liên kết cộng hoá trị.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Đa số hợp chất hữu cơ có nhiệt độ nóng chảy, nhiệt độ sôi thấp hơn và dễ cháy hơn so với hợp chất vô cơ tương ứng.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Phản ứng của hợp chất hữu cơ thường xảy ra rất nhanh và chỉ theo một hướng duy nhất, giống hầu hết phản ứng vô cơ.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Đa số hợp chất hữu cơ tan tốt trong các dung môi hữu cơ hơn là trong nước.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q3",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét các thí nghiệm phân tích định tính nguyên tố trong hợp chất hữu cơ.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Để nhận biết carbon trong hợp chất hữu cơ, người ta dẫn sản phẩm cháy qua dung dịch nước vôi trong; nếu có kết tủa trắng thì có carbon.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Để nhận biết hydrogen, người ta dùng bông tẩm $\\mathrm{CuSO_{4}}$ khan; nếu bông chuyển từ màu xanh sang không màu thì chứng tỏ có hydrogen.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Phân tích định lượng nguyên tố giúp xác định phần trăm khối lượng từng nguyên tố, làm cơ sở xác định công thức phân tử hợp chất hữu cơ.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Kết quả phân tích định tính chỉ cho biết các nguyên tố có mặt, không cho biết tỉ lệ phần trăm khối lượng của chúng.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q4",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét vai trò của hoá học hữu cơ trong đời sống và công nghiệp.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Dầu mỏ và khí thiên nhiên là nguồn nguyên liệu hữu cơ quan trọng cho nhiều ngành công nghiệp hoá chất.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Hoá học hữu cơ chỉ có ý nghĩa trong nghiên cứu lý thuyết, không có ứng dụng thực tiễn nào đáng kể.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Nhóm chức là nhóm nguyên tử gây ra những tính chất hoá học đặc trưng của một loại hợp chất hữu cơ.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Việc phân tích thành phần nguyên tố của một hợp chất hữu cơ chưa biết không có ý nghĩa gì trong việc xác định công thức phân tử của hợp chất đó.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q5",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét nguyên tắc của các phương pháp tách biệt và tinh chế hợp chất hữu cơ.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Phương pháp chưng cất dựa trên sự khác nhau về nhiệt độ sôi của các chất.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Phương pháp chiết dựa trên sự khác nhau về nhiệt độ nóng chảy của các chất.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Phương pháp kết tinh dựa trên sự khác nhau về độ tan của chất rắn theo nhiệt độ.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Phương pháp sắc kí dựa trên sự khác nhau về khả năng hấp phụ hoặc phân bố của các chất trên pha tĩnh.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q6",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét quá trình nấu rượu truyền thống bằng phương pháp chưng cất.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Ethanol có nhiệt độ sôi thấp hơn nước nên bay hơi và ngưng tụ trước trong quá trình chưng cất.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Chưng cất giúp làm tăng nồng độ ethanol trong phần thu được so với hỗn hợp lên men ban đầu.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Chưng cất là phương pháp dựa trên sự khác nhau về độ tan của các chất trong dung môi.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Trong hỗn hợp lên men, nước có nhiệt độ sôi thấp hơn ethanol nên nước sẽ bay hơi trước.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q7",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét việc chiết xuất tinh dầu bằng chưng cất lôi cuốn hơi nước và kết tinh đường mía.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Chưng cất lôi cuốn hơi nước dựa trên tính chất tinh dầu dễ bay hơi cùng hơi nước và không tan (hoặc ít tan) trong nước.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Sau khi ngưng tụ, hỗn hợp hơi nước và tinh dầu tạo thành dung dịch đồng nhất, không thể tách lớp.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Kết tinh đường mía từ nước mía cô đặc là ứng dụng của phương pháp kết tinh, dựa trên sự giảm độ tan của đường khi hạ nhiệt độ.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Phần mật rỉ còn lại sau khi kết tinh đường chứa các tạp chất có độ tan cao hơn, không kết tinh cùng đường.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q8",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét việc lựa chọn phương pháp tách phù hợp cho các tình huống thực tế khác nhau.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Để tách hỗn hợp ba chất lỏng có nhiệt độ sôi gần như bằng nhau, phương pháp chưng cất phân đoạn luôn cho hiệu quả tách hoàn toàn, dễ dàng.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Để tách một chất tan tốt trong dầu hoả ra khỏi dung dịch nước, có thể dùng phương pháp chiết lỏng – lỏng với dầu hoả làm dung môi chiết.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Sắc kí bản mỏng chỉ dùng được cho chất khí, không thể áp dụng cho hỗn hợp chất lỏng hoặc chất rắn hoà tan.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Việc lựa chọn phương pháp tách phù hợp cần dựa vào tính chất vật lí đặc trưng của từng chất trong hỗn hợp.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q9",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét mối quan hệ giữa công thức đơn giản nhất (CTĐGN) và công thức phân tử (CTPT).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Công thức đơn giản nhất biểu thị tỉ lệ tối giản số nguyên tử của các nguyên tố trong phân tử.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Công thức phân tử luôn trùng với công thức đơn giản nhất đối với mọi hợp chất hữu cơ.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Để xác định CTPT từ CTĐGN, cần biết thêm khối lượng mol phân tử $M$ của hợp chất.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Với cùng một công thức đơn giản nhất, có thể có nhiều hợp chất khác nhau ứng với các công thức phân tử khác nhau ($n$ khác nhau).",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q10",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét vai trò của phổ khối lượng (MS) trong xác định cấu tạo hợp chất hữu cơ.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Phổ khối lượng (MS) là phương pháp hiện đại giúp xác định khối lượng mol phân tử của hợp chất hữu cơ.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Giá trị $m/z$ của peak ion phân tử trong phổ MS không liên quan gì đến khối lượng mol phân tử của chất.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Phổ khối lượng thường được dùng kết hợp với kết quả phân tích nguyên tố để xác định công thức phân tử chính xác của hợp chất.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Phổ khối lượng chỉ áp dụng được cho hợp chất vô cơ, không áp dụng cho hợp chất hữu cơ.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q11",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét việc xác định công thức phân tử ethanol từ phần trăm khối lượng nguyên tố và khối lượng mol $M$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Ethanol có %C = 52,17%, %H = 13,04%, %O = 34,78% và $M = 46$ g/mol thì công thức phân tử là $\\mathrm{C_{2}H_{6}O}$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Với hợp chất chỉ chứa C, H, O, nếu biết %C, %H và $M$ thì luôn xác định được %O bằng cách lấy 100% trừ đi %C và %H.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Công thức đơn giản nhất của ethanol $\\mathrm{(C_{2}H_{6}O)}$ là $\\mathrm{CH_{3}O}$ vì đây là tỉ lệ tối giản.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Nếu hai hợp chất có cùng công thức đơn giản nhất nhưng khác khối lượng mol phân tử $M$ thì chúng có thể là hai hợp chất khác nhau.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q12",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét việc xác định công thức phân tử các hydrocarbon trong khí gas.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Với hydrocarbon $\\mathrm{C}_x\\mathrm{H}_y$, số nguyên tử H luôn phải là số chẵn.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Propane $\\mathrm{(C_{3}H_{8})}$ có phần trăm khối lượng carbon khoảng 81,8%.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Số nguyên tử H trong phân tử hydrocarbon có thể lớn hơn $2x + 2$ (với $x$ là số nguyên tử C).",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Việc xác định đúng công thức phân tử của các thành phần hydrocarbon trong khí gas không có ý nghĩa thực tiễn nào.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q13",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét nội dung thuyết cấu tạo hoá học.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Thuyết cấu tạo hoá học được đề xuất bởi nhà bác học Butlerov.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Theo thuyết cấu tạo hoá học, các nguyên tử trong phân tử hợp chất hữu cơ liên kết với nhau một cách ngẫu nhiên, không theo trật tự nào.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Tính chất của hợp chất hữu cơ phụ thuộc vào cả thành phần phân tử và cấu tạo hoá học.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Carbon trong hợp chất hữu cơ luôn có hoá trị IV.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q14",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét hiện tượng đồng phân trong hoá học hữu cơ.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Đồng phân là các chất có cùng công thức phân tử nhưng khác nhau về cấu tạo hoá học.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Các chất đồng phân của nhau luôn có tính chất vật lí và hoá học hoàn toàn giống nhau.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Butane và isobutane là ví dụ về đồng phân mạch carbon, cùng công thức phân tử $\\mathrm{C_{4}H_{10}}$.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Ethanol và dimethyl ether là ví dụ về đồng phân mạch carbon, cùng công thức phân tử $\\mathrm{C_{2}H_{6}O}$.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q15",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét các ví dụ thực tế minh hoạ mối liên hệ giữa cấu tạo và tính chất.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Glucose và fructose có cùng công thức phân tử $\\mathrm{C_{6}H_{12}O_{6}}$ nhưng khác cấu tạo hoá học, dẫn đến tính chất và độ ngọt khác nhau.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "n-octane và isooctane có cùng công thức phân tử $\\mathrm{C_{8}H_{18}}$ nhưng khác nhau về chỉ số octane trong nhiên liệu.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Việc hai chất có cùng công thức phân tử nghĩa là chúng chắc chắn có cùng tính chất hoá học và vật lí.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Cấu tạo mạch carbon (thẳng hay phân nhánh) có thể ảnh hưởng đến tính chất sử dụng thực tế của một hợp chất (như chỉ số octane của nhiên liệu).",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q16",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét các loại đồng phân cấu tạo và ví dụ minh hoạ.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Đồng phân mạch carbon là các chất khác nhau về loại nhóm chức trong phân tử.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Đồng phân vị trí là các chất khác nhau về vị trí của liên kết bội hoặc nhóm chức trong phân tử.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Hợp chất $\\mathrm{C_{4}H_{10}}$ chỉ có duy nhất 1 đồng phân cấu tạo.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Hợp chất $\\mathrm{C_{5}H_{12}}$ có 3 đồng phân cấu tạo mạch carbon.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q17",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét đặc điểm chung và phân loại hợp chất hữu cơ.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Hợp chất hữu cơ là hợp chất của carbon (trừ một số hợp chất đơn giản như $\\mathrm{CO}$, $\\mathrm{CO_{2}}$, muối carbonate).",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Liên kết trong hợp chất hữu cơ chủ yếu là liên kết ion.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Hydrocarbon chỉ chứa hai nguyên tố C và H.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Phản ứng hữu cơ thường xảy ra nhanh và chỉ theo một hướng.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q18",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét các phương pháp tách biệt và tinh chế hợp chất hữu cơ.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Chưng cất dựa trên sự khác nhau về nhiệt độ sôi.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Chiết dựa trên sự khác nhau về độ tan trong hai dung môi không trộn lẫn.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Kết tinh dựa trên sự khác nhau về nhiệt độ sôi của chất rắn.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Sắc kí dựa trên sự khác nhau về khả năng hấp phụ của các chất trên pha tĩnh.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q19",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét mối quan hệ giữa công thức phân tử và công thức đơn giản nhất.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "CTPT luôn là bội nguyên dương của CTĐGN.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Để xác định CTPT chỉ cần biết CTĐGN, không cần biết thêm dữ kiện nào khác.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Phổ khối lượng (MS) là công cụ hiện đại để xác định khối lượng mol phân tử.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Hai chất có cùng CTĐGN nhưng khác khối lượng mol $M$ có thể là hai chất hữu cơ khác nhau.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q20",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét cấu tạo hoá học và hiện tượng đồng phân.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Đồng phân là các chất có cùng công thức phân tử nhưng khác cấu tạo hoá học.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Butane và isobutane là ví dụ về đồng phân mạch carbon.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Carbon trong hợp chất hữu cơ có hoá trị thay đổi tuỳ theo hợp chất.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Tính chất của hợp chất hữu cơ chỉ phụ thuộc vào công thức phân tử, không phụ thuộc cấu tạo.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-tf-q21",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Cho các nhận định về phương pháp xác định cấu tạo và tách chất hữu cơ.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Trên phổ hồng ngoại, tín hiệu hấp thụ mạnh và tù trong vùng khoảng $3200 - 3600\\ \\mathrm{cm^{-1}}$ đặc trưng cho nhóm –$\\mathrm{OH}$ của alcohol.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Khi chưng cất thường, chất có nhiệt độ sôi thấp hơn sẽ bay hơi và ngưng tụ trước.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Đồng phân là những hợp chất khác nhau nhưng có cùng công thức phân tử.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Hai chất $\\mathrm{CH_{3}CH_{2}OH}$ và $\\mathrm{CH_{3}OCH_{3}}$ là đồng đẳng của nhau.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "Ý d) sai vì hai chất này có cùng công thức phân tử $\\mathrm{C_{2}H_{6}O}$ nhưng khác nhóm chức nên là đồng phân, không phải đồng đẳng."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q1",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Đốt cháy hoàn toàn 6 gam hợp chất hữu cơ Z chỉ chứa C và H, thu được 17,6 gam $\\mathrm{CO_{2}}$ và 10,8 gam $\\mathrm{H_{2}O}$. Tính phần trăm khối lượng carbon trong Z.",
+      "answer": "80%",
+      "acceptedAnswers": ["80%", "80"],
+      "score": 0.5,
+      "explanation": "$n_{\\mathrm{CO_2}} = 0,4$ mol $\\Rightarrow m_{\\mathrm{C}} = 4,8$ gam $\\Rightarrow \\%\\mathrm{C} = \\dfrac{4,8}{6}\\cdot 100\\% = 80\\%$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q2",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Đốt cháy hoàn toàn 6 gam hợp chất hữu cơ T chỉ chứa C, H, O, thu được 13,2 gam $\\mathrm{CO_{2}}$ và 5,4 gam $\\mathrm{H_{2}O}$. Tính phần trăm khối lượng oxygen trong T.",
+      "answer": "30%",
+      "acceptedAnswers": ["30%", "30"],
+      "score": 0.5,
+      "explanation": "$m_{\\mathrm{C}} = 3,6$ gam; $m_{\\mathrm{H}} = 0,6$ gam $\\Rightarrow m_{\\mathrm{O}} = 6 - 4,2 = 1,8$ gam $\\Rightarrow \\%\\mathrm{O} = 30\\%$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q3",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một hợp chất hữu cơ M chỉ chứa C, H, O có phần trăm khối lượng lần lượt là 40%, 6,67%, 53,33% (chính là thành phần của đường glucose). Xác định công thức đơn giản nhất của M.",
+      "answer": "CH2O",
+      "acceptedAnswers": ["CH2O", "CH_2O", "$CH_2O$"],
+      "score": 0.5,
+      "explanation": "$n_{\\mathrm{C}} : n_{\\mathrm{H}} : n_{\\mathrm{O}} = \\frac{40}{12} : \\frac{6,67}{1} : \\frac{53,33}{16} = 1 : 2 : 1 \\Rightarrow \\mathrm{CH_2O}$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q4",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trong một thí nghiệm định tính, đốt cháy hoàn toàn một mẫu chất hữu cơ rồi dẫn sản phẩm cháy qua dung dịch $\\mathrm{Ca(OH)_{2}}$ dư, thu được 5 gam kết tủa $\\mathrm{CaCO_{3}}$. Tính số mol $\\mathrm{CO_{2}}$ đã phản ứng (chính là số mol carbon có trong mẫu chất).",
+      "answer": "0,05 mol",
+      "acceptedAnswers": ["0,05", "0.05", "0,05 mol", "0.05 mol"],
+      "score": 0.5,
+      "explanation": "$n_{\\mathrm{CaCO_3}} = \\dfrac{5}{100} = 0,05$ mol $= n_{\\mathrm{CO_2}}$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q5",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Đốt cháy hoàn toàn 2,3 gam ethanol (cồn y tế, thành phần chính gồm C, H, O), thu được 4,4 gam $\\mathrm{CO_{2}}$ và 2,7 gam $\\mathrm{H_{2}O}$. Tính khối lượng oxygen có trong mẫu ethanol này.",
+      "answer": "0,8 gam",
+      "acceptedAnswers": ["0,8", "0.8", "0,8 gam", "0.8 gam"],
+      "score": 0.5,
+      "explanation": "$m_{\\mathrm{O}} = 2,3 - (1,2 + 0,3) = 0,8$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q6",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Từ kết quả phân tích 2,3 gam ethanol chứa 1,2 gam C, 0,3 gam H và 0,8 gam O, xác định công thức đơn giản nhất của ethanol.",
+      "answer": "C2H6O",
+      "acceptedAnswers": ["C2H6O", "C_2H_6O", "$C_2H_6O$"],
+      "score": 0.5,
+      "explanation": "$n_{\\mathrm{C}} : n_{\\mathrm{H}} : n_{\\mathrm{O}} = 0,1 : 0,3 : 0,05 = 2 : 6 : 1 \\Rightarrow \\mathrm{C_2H_6O}$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q7",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trong quá trình chưng cất phân đoạn hỗn hợp ethanol – nước, ethanol có nhiệt độ sôi $78^\\circ\\mathrm{C}$, nước có nhiệt độ sôi $100^\\circ\\mathrm{C}$. Chất nào sẽ ngưng tụ và thu được trước trong quá trình chưng cất?",
+      "answer": "Ethanol",
+      "acceptedAnswers": ["Ethanol", "etanol", "rượu etylic"],
+      "score": 0.5,
+      "explanation": "Ethanol có nhiệt độ sôi thấp hơn ($78^\\circ\\mathrm{C}$) nên bay hơi và ngưng tụ trước."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q8",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Người ta hoà tan 20 gam một chất rắn X vào 100 gam nước ở $80^\\circ\\mathrm{C}$ (vừa đạt bão hoà ở nhiệt độ này). Khi làm lạnh dung dịch xuống $20^\\circ\\mathrm{C}$, độ tan của X ở $20^\\circ\\mathrm{C}$ là 8 gam/100 gam nước. Tính khối lượng chất X kết tinh trở lại (coi nước không bay hơi trong quá trình làm lạnh).",
+      "answer": "12 gam",
+      "acceptedAnswers": ["12", "12 gam", "12,0", "12.0"],
+      "score": 0.5,
+      "explanation": "$m_{\\text{kết tinh}} = 20 - 8 = 12$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q9",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trong thí nghiệm chiết lỏng – lỏng, người ta dùng 50 mL diethyl ether để chiết một chất hữu cơ Y từ 200 mL dung dịch nước chứa 5 gam Y. Biết hệ số phân bố của Y giữa ether và nước là 4 (nồng độ Y trong ether gấp 4 lần nồng độ Y trong nước ở trạng thái cân bằng). Tính khối lượng Y đã chuyển vào lớp ether sau khi đạt cân bằng phân bố.",
+      "answer": "2,5 gam",
+      "acceptedAnswers": ["2,5", "2.5", "2,5 gam", "2.5 gam"],
+      "score": 0.5,
+      "explanation": "Gọi $m$ là khối lượng Y vào ether: $\\frac{m}{50} = 4\\cdot\\frac{5 - m}{200} \\Rightarrow m = 2,5$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q10",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trong sản xuất đường mía, từ một lượng nước mía cô đặc, người ta thu được 120 kg đường kết tinh, biết hiệu suất kết tinh (tính theo khối lượng đường có trong nước mía cô đặc ban đầu) đạt 80%. Tính khối lượng đường có trong lượng nước mía cô đặc ban đầu.",
+      "answer": "150 kg",
+      "acceptedAnswers": ["150", "150 kg", "150,0", "150.0"],
+      "score": 0.5,
+      "explanation": "$m_{\\text{ban đầu}} = \\dfrac{120}{0,8} = 150$ kg."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q11",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trong chưng cất lôi cuốn hơi nước để tách tinh dầu, người ta thu được hỗn hợp ngưng tụ có khối lượng 250 gam, trong đó tinh dầu chiếm 4% khối lượng. Tính khối lượng tinh dầu thu được.",
+      "answer": "10 gam",
+      "acceptedAnswers": ["10", "10 gam", "10,0", "10.0"],
+      "score": 0.5,
+      "explanation": "$m_{\\text{tinh dầu}} = 250 \\cdot 4\\% = 10$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q12",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một mẫu hỗn hợp gồm ba chất hữu cơ được tách bằng sắc kí cột, thu được ba phân đoạn với thể tích dung dịch rửa giải lần lượt là 40 mL, 60 mL và 100 mL (tổng thể tích dung dịch đã dùng là 200 mL). Tính tỉ lệ phần trăm thể tích của phân đoạn thứ ba so với tổng thể tích dung dịch đã dùng.",
+      "answer": "50%",
+      "acceptedAnswers": ["50%", "50"],
+      "score": 0.5,
+      "explanation": "$\\%V = \\dfrac{100}{200}\\cdot 100\\% = 50\\%$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q13",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một hợp chất hữu cơ có công thức đơn giản nhất là $\\mathrm{CH_{2}O}$ và khối lượng mol phân tử $M = 90$ g/mol. Xác định công thức phân tử của hợp chất này.",
+      "answer": "C3H6O3",
+      "acceptedAnswers": ["C3H6O3", "C_3H_6O_3", "$C_3H_6O_3$"],
+      "score": 0.5,
+      "explanation": "$M_{\\mathrm{CH_2O}} = 30 \\Rightarrow n = \\dfrac{90}{30} = 3 \\Rightarrow \\mathrm{C_3H_6O_3}$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q14",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Đốt cháy hoàn toàn 4,5 gam hợp chất hữu cơ X (chỉ chứa C, H) thu được 13,2 gam $\\mathrm{CO_{2}}$ và 8,1 gam $\\mathrm{H_{2}O}$. Tính phần trăm khối lượng carbon trong X.",
+      "answer": "80%",
+      "acceptedAnswers": ["80%", "80"],
+      "score": 0.5,
+      "explanation": "$n_{\\mathrm{CO_2}} = 0,3$ mol $\\Rightarrow m_{\\mathrm{C}} = 3,6$ gam $\\Rightarrow \\%\\mathrm{C} = \\dfrac{3,6}{4,5}\\cdot 100\\% = 80\\%$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q15",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một hợp chất hữu cơ Y có phần trăm khối lượng C, H, O lần lượt là 40%, 6,67%, 53,33% và khối lượng mol phân tử $M = 180$ g/mol. Xác định công thức phân tử của Y.",
+      "answer": "C6H12O6",
+      "acceptedAnswers": ["C6H12O6", "C_6H_12O_6", "$C_6H_12O_6$"],
+      "score": 0.5,
+      "explanation": "$n = \\dfrac{180}{30} = 6 \\Rightarrow \\mathrm{C_6H_{12}O_6}$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q16",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Hợp chất hữu cơ Z có công thức đơn giản nhất là $\\mathrm{C_{3}H_{7}}$ và tỉ khối hơi so với khí hydrogen là 43. Xác định công thức phân tử của Z.",
+      "answer": "C6H14",
+      "acceptedAnswers": ["C6H14", "C_6H_14", "$C_6H_14$"],
+      "score": 0.5,
+      "explanation": "$M = 43\\cdot 2 = 86$; $M_{\\mathrm{C_3H_7}} = 43 \\Rightarrow n = 2 \\Rightarrow \\mathrm{C_6H_{14}}$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q17",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Đốt cháy hoàn toàn 3 gam hợp chất hữu cơ T (chỉ chứa C, H) thu được 8,8 gam $\\mathrm{CO_{2}}$ và 5,4 gam $\\mathrm{H_{2}O}$, biết tỉ khối hơi của T so với khí $\\mathrm{H_{2}}$ là 15. Xác định công thức phân tử của T.",
+      "answer": "C2H6",
+      "acceptedAnswers": ["C2H6", "C_2H_6", "$C_2H_6$"],
+      "score": 0.5,
+      "explanation": "$M = 30$; $n_{\\mathrm{C}} : n_{\\mathrm{H}} = 0,2 : 0,6 = 1 : 3 \\Rightarrow$ CTĐGN là $\\mathrm{CH_{3}}$ ($M = 15$) $\\Rightarrow n = 2 \\Rightarrow \\mathrm{C_2H_6}$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q18",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một hợp chất hữu cơ có công thức đơn giản nhất là $\\mathrm{C_{2}H_{4}O}$ và phân tử khối $M = 88$ g/mol. Xác định công thức phân tử của hợp chất này.",
+      "answer": "C4H8O2",
+      "acceptedAnswers": ["C4H8O2", "C_4H_8O_2", "$C_4H_8O_2$"],
+      "score": 0.5,
+      "explanation": "$M_{\\mathrm{C_2H_4O}} = 44 \\Rightarrow n = \\dfrac{88}{44} = 2 \\Rightarrow \\mathrm{C_4H_8O_2}$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q19",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Hợp chất có công thức phân tử $\\mathrm{C_{5}H_{12}}$ có bao nhiêu đồng phân cấu tạo mạch carbon?",
+      "answer": "3",
+      "acceptedAnswers": ["3", "3 đồng phân", "3 đồng phân cấu tạo"],
+      "score": 0.5,
+      "explanation": "3 đồng phân: pentane, 2-methylbutane, 2,2-dimethylpropane."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q20",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Hợp chất có công thức phân tử $\\mathrm{C_{4}H_{8}}$ (chỉ xét đồng phân alkene mạch hở) có bao nhiêu đồng phân cấu tạo alkene?",
+      "answer": "3",
+      "acceptedAnswers": ["3", "3 đồng phân", "3 đồng phân cấu tạo"],
+      "score": 0.5,
+      "explanation": "3 đồng phân cấu tạo: but-1-ene, but-2-ene, 2-methylpropene."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q21",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Hợp chất $\\mathrm{C_{3}H_{8}O}$ có bao nhiêu đồng phân alcohol (chứa nhóm –$\\mathrm{OH}$)?",
+      "answer": "2",
+      "acceptedAnswers": ["2", "2 đồng phân", "2 đồng phân alcohol"],
+      "score": 0.5,
+      "explanation": "2 đồng phân: propan-1-ol và propan-2-ol."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q22",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Hợp chất $\\mathrm{C_{4}H_{10}O}$ có tổng cộng bao nhiêu đồng phân cấu tạo (bao gồm cả alcohol và ether)?",
+      "answer": "7",
+      "acceptedAnswers": ["7", "7 đồng phân", "7 đồng phân cấu tạo"],
+      "score": 0.5,
+      "explanation": "4 đồng phân alcohol + 3 đồng phân ether = 7."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q23",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trong phân tử acetic acid $\\mathrm{CH_{3}COOH}$, có bao nhiêu liên kết $\\sigma$ và bao nhiêu liên kết $\\pi$?",
+      "answer": "7 liên kết sigma, 1 liên kết pi",
+      "acceptedAnswers": [
+        "7 liên kết sigma, 1 liên kết pi",
+        "7 liên kết \\sigma, 1 liên kết \\pi",
+        "7 sigma, 1 pi"
+      ],
+      "score": 0.5,
+      "explanation": "$\\mathrm{CH_{3}COOH}$ có 7 liên kết $\\sigma$ (3 $\\mathrm{C-H}$, 1 $\\mathrm{C-C}$, 1 $\\mathrm{C-O}$, 1 $\\mathrm{O-H}$, 1 $\\sigma$ của C=O) và 1 liên kết $\\pi$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q24",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Cho công thức cấu tạo thu gọn của isooctane (2,2,4-trimethylpentane): $\\mathrm{(CH_{3})_{3}C-CH_{2}-CH(CH_{3})-CH_{3}}$. Tổng số nguyên tử carbon trong phân tử isooctane là bao nhiêu?",
+      "answer": "8",
+      "acceptedAnswers": ["8", "8 nguyên tử", "8 nguyên tử carbon"],
+      "score": 0.5,
+      "explanation": "Đếm số nguyên tử C trong công thức: 8 nguyên tử carbon."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q25",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Đốt cháy hoàn toàn 3 gam hợp chất hữu cơ Y (chỉ chứa C, H, O), thu được 4,4 gam $\\mathrm{CO_{2}}$ và 1,8 gam $\\mathrm{H_{2}O}$. Tính phần trăm khối lượng oxygen trong Y (làm tròn đến hàng đơn vị).",
+      "answer": "53%",
+      "acceptedAnswers": ["53%", "53"],
+      "score": 0.5,
+      "explanation": "$m_{\\mathrm{C}} = 1,2$ gam; $m_{\\mathrm{H}} = 0,2$ gam $\\Rightarrow m_{\\mathrm{O}} = 3 - 1,4 = 1,6$ gam $\\Rightarrow \\%\\mathrm{O} \\approx 53\\%$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q26",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một hợp chất hữu cơ có công thức đơn giản nhất là $\\mathrm{CH_{2}O}$ và khối lượng mol $M = 120$ g/mol. Xác định công thức phân tử.",
+      "answer": "C4H8O4",
+      "acceptedAnswers": ["C4H8O4", "C_4H_8O_4", "$C_4H_8O_4$"],
+      "score": 0.5,
+      "explanation": "$n = \\dfrac{120}{30} = 4 \\Rightarrow \\mathrm{C_4H_8O_4}$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q27",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Hợp chất $\\mathrm{C_{5}H_{12}}$ có bao nhiêu đồng phân cấu tạo mạch carbon?",
+      "answer": "3",
+      "acceptedAnswers": ["3", "3 đồng phân", "3 đồng phân cấu tạo"],
+      "score": 0.5,
+      "explanation": "3 đồng phân mạch carbon của $\\mathrm{C_{5}H_{12}}$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q28",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trong thí nghiệm kết tinh, hoà tan 15 gam chất rắn X vào 100 gam nước nóng (vừa bão hoà ở nhiệt độ đó). Làm lạnh xuống nhiệt độ thấp hơn, độ tan của X còn 5 gam/100 gam nước. Tính khối lượng X kết tinh trở lại.",
+      "answer": "10 gam",
+      "acceptedAnswers": ["10", "10 gam", "10,0", "10.0"],
+      "score": 0.5,
+      "explanation": "$m_{\\text{kết tinh}} = 15 - 5 = 10$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q29",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Đốt cháy hoàn toàn 6 gam hợp chất hữu cơ Z (chỉ chứa C, H) thu được 17,6 gam $\\mathrm{CO_{2}}$ và 10,8 gam $\\mathrm{H_{2}O}$. Xác định phần trăm khối lượng hydrogen trong Z.",
+      "answer": "20%",
+      "acceptedAnswers": ["20%", "20"],
+      "score": 0.5,
+      "explanation": "$n_{\\mathrm{H_2O}} = 0,6$ mol $\\Rightarrow m_{\\mathrm{H}} = 1,2$ gam $\\Rightarrow \\%\\mathrm{H} = 20\\%$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q30",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Hợp chất hữu cơ T có phần trăm khối lượng C, H lần lượt là 85,71% và 14,29%, khối lượng mol $M = 42$ g/mol. Xác định công thức phân tử của T.",
+      "answer": "C3H6",
+      "acceptedAnswers": ["C3H6", "C_3H_6", "$C_3H_6$"],
+      "score": 0.5,
+      "explanation": "$n_{\\mathrm{C}} : n_{\\mathrm{H}} = \\dfrac{85,71}{12} : \\dfrac{14,29}{1} = 1 : 2 \\Rightarrow$ CTĐGN là $\\mathrm{CH_{2}}$ ($M = 14$) $\\Rightarrow n = 3 \\Rightarrow \\mathrm{C_3H_6}$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q31",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trên phổ khối lượng của hợp chất hữu cơ X, peak ion phân tử có giá trị $m/z$ lớn nhất bằng 60. Phân tử khối của X bằng bao nhiêu?",
+      "answer": "60",
+      "acceptedAnswers": ["60", "60 g/mol", "60 đvC"],
+      "score": 0.5,
+      "explanation": "Peak ion phân tử $[\\mathrm{M}]^+$ có $m/z$ bằng phân tử khối của chất; vậy $M$ của X bằng 60."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-3-sa-q32",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Hợp chất hữu cơ Y chứa 40,00% C; 6,67% H và còn lại là oxygen về khối lượng, có phân tử khối bằng 180. Số nguyên tử hydrogen trong một phân tử Y là bao nhiêu? (Cho C = 12, H = 1, O = 16.)",
+      "answer": "12",
+      "acceptedAnswers": ["12", "12 nguyên tử", "12 nguyên tử hydrogen"],
+      "score": 0.5,
+      "explanation": "$n_{\\mathrm{C}} : n_{\\mathrm{H}} : n_{\\mathrm{O}} = \\frac{40}{12} : \\frac{6,67}{1} : \\frac{53,33}{16} = 3,33 : 6,67 : 3,33 = 1 : 2 : 1$. Công thức đơn giản nhất là $\\mathrm{CH_{2}O}$ ($M = 30$). Vì $\\dfrac{180}{30} = 6$ nên công thức phân tử là $\\mathrm{C_{6}H_{12}O_{6}}$, có 12 nguyên tử hydrogen."
+    }
+  ]
+}

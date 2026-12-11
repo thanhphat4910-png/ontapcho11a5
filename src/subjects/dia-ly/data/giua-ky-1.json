@@ -1,0 +1,1169 @@
+{
+  "id": "giua-ky-1",
+  "title": "Đề cương ôn tập giữa kì I môn Địa lí lớp 11",
+  "duration": 45,
+  "questions": [
+    {
+      "id": "dia-ly-giua-ky-1-mc-q1",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong xu hướng toàn cầu hóa kinh tế, các tổ chức nào sau đây ngày càng đóng vai trò quan trọng trong việc chi phối các chuỗi giá trị toàn cầu?",
+      "options": [
+        { "id": "a", "text": "Hợp tác xã nông nghiệp." },
+        { "id": "b", "text": "Công ty đa quốc gia." },
+        { "id": "c", "text": "Câu lạc bộ thể thao." },
+        { "id": "d", "text": "Trung tâm bảo tồn di sản." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q2",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tổ chức thương mại nào sau đây hoạt động với phạm vi quy mô toàn cầu?",
+      "options": [
+        { "id": "a", "text": "Liên minh châu Âu." },
+        { "id": "b", "text": "Hiệp hội các quốc gia Đông Nam Á." },
+        { "id": "c", "text": "Tổ chức Thương mại Thế giới." },
+        { "id": "d", "text": "Thị trường chung Nam Mỹ." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q3",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Toàn cầu hóa là quá trình liên kết các quốc gia trên thế giới không phải về",
+      "options": [
+        { "id": "a", "text": "kinh tế." },
+        { "id": "b", "text": "văn hóa." },
+        { "id": "c", "text": "khoa học." },
+        { "id": "d", "text": "chính trị." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q4",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hệ quả tiêu cực của toàn cầu hóa kinh tế là",
+      "options": [
+        { "id": "a", "text": "tăng cường sự hợp tác quốc tế nhiều mặt." },
+        { "id": "b", "text": "đẩy nhanh đầu tư, làm sản xuất phát triển." },
+        { "id": "c", "text": "gia tăng nhanh khoảng cách giàu nghèo." },
+        { "id": "d", "text": "thúc đẩy sự tăng trưởng kinh tế toàn cầu." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q5",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Toàn cầu hóa kinh tế là quá trình liên kết các quốc gia trên thế giới về",
+      "options": [
+        { "id": "a", "text": "sản xuất, thương mại, tài chính." },
+        { "id": "b", "text": "thương mại, tài chính, giáo dục." },
+        { "id": "c", "text": "tài chính, giáo dục và chính trị." },
+        { "id": "d", "text": "giáo dục, chính trị và sản xuất." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q6",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một trong những biểu hiện của toàn cầu hóa kinh tế là",
+      "options": [
+        {
+          "id": "a",
+          "text": "các hoạt động giao lưu, trao đổi văn hóa giữa các quốc gia gia tăng."
+        },
+        {
+          "id": "b",
+          "text": "hợp tác quốc tế về giáo dục và đào tạo ngày càng mở rộng."
+        },
+        {
+          "id": "c",
+          "text": "sự gia tăng ảnh hưởng của các tổ chức liên minh quân sự khu vực."
+        },
+        {
+          "id": "d",
+          "text": "tiêu chuẩn toàn cầu ngày càng được áp dụng rộng rãi."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q7",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Biểu hiện của thương mại thế giới phát triển mạnh là",
+      "options": [
+        {
+          "id": "a",
+          "text": "mạng lưới liên kết tài chính toàn cầu mở rộng toàn thế giới."
+        },
+        {
+          "id": "b",
+          "text": "đầu tư nước ngoài tăng rất nhanh, nhất là lĩnh vực dịch vụ."
+        },
+        {
+          "id": "c",
+          "text": "thương mại điện tử có những bước phát triển mạnh mẽ."
+        },
+        {
+          "id": "d",
+          "text": "các công ti xuyên quốc gia hoạt động với phạm vi rất rộng."
+        }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q8",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Biểu hiện của các giao dịch quốc tế tài chính tăng nhanh là",
+      "options": [
+        {
+          "id": "a",
+          "text": "các tiêu chuẩn toàn cầu ngày càng được áp dụng rộng rãi."
+        },
+        {
+          "id": "b",
+          "text": "đầu tư nước ngoài tăng rất nhanh, nhất là trong dịch vụ."
+        },
+        {
+          "id": "c",
+          "text": "vai trò của Tổ chức Thương mại thế giới ngày càng lớn."
+        },
+        {
+          "id": "d",
+          "text": "các công ti xuyên quốc gia hoạt động với phạm vi rộng."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q9",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hệ quả quan trọng nhất của toàn cầu hóa kinh tế là",
+      "options": [
+        { "id": "a", "text": "đẩy nhanh đầu tư." },
+        { "id": "b", "text": "xóa đói giảm nghèo." },
+        { "id": "c", "text": "giao lưu, học tập." },
+        { "id": "d", "text": "thúc đẩy sản xuất." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q10",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sự ra đời của tổ chức nào sau đây là biểu hiện của toàn cầu hóa kinh tế?",
+      "options": [
+        { "id": "a", "text": "Liên minh châu Âu (EU)." },
+        { "id": "b", "text": "Tổ chức Thương mại thế giới (WTO)." },
+        { "id": "c", "text": "Hiệp hội các quốc gia Đông Nam Á (ASEAN)." },
+        { "id": "d", "text": "Thị trường chung Nam Mỹ (MERCOSUR)." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q11",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Biểu hiện của việc tăng cường áp dụng các tiêu chuẩn toàn cầu là",
+      "options": [
+        {
+          "id": "a",
+          "text": "mạng lưới liên kết tài chính toàn cầu được mở rộng."
+        },
+        {
+          "id": "b",
+          "text": "các tiêu chuẩn thống nhất áp dụng trên nhiều lĩnh vực."
+        },
+        {
+          "id": "c",
+          "text": "vai trò của Tổ chức Thương mại thế giới ngày càng lớn."
+        },
+        {
+          "id": "d",
+          "text": "các công ti xuyên quốc gia hoạt động với phạm vi rộng."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q12",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Thương mại thế giới hiện nay có đặc điểm nổi bật là",
+      "options": [
+        {
+          "id": "a",
+          "text": "thương mại điện tử phát triển do tác động cách mạng 4.0."
+        },
+        {
+          "id": "b",
+          "text": "giá trị thương mại toàn cầu chiếm tỉ trọng nhỏ trong GDP."
+        },
+        {
+          "id": "c",
+          "text": "EU là tổ chức có vai trò lớn nhất trong ngành thương mại."
+        },
+        {
+          "id": "d",
+          "text": "các nước đang phát triển chiếm tỉ trọng lớn trong thương mại toàn cầu."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q13",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Biểu hiện của thị trường tài chính quốc tế phát triển nhanh là",
+      "options": [
+        { "id": "a", "text": "triệt tiêu các ngân hàng nhỏ kém hiệu quả." },
+        { "id": "b", "text": "sự sát nhập của các ngân hàng lại với nhau." },
+        { "id": "c", "text": "sự kết nối giữa các ngân hàng lớn với nhau." },
+        { "id": "d", "text": "tăng phụ thuộc của các ngân hàng với nhau." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q14",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong bối cảnh toàn cầu hóa kinh tế, hoạt động đầu tư ra nước ngoài mang lại cơ hội chủ yếu nào sau đây cho các nước phát triển?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thu hút nguồn vốn đầu tư và tiếp thu công nghệ quản lý tiên tiến."
+        },
+        {
+          "id": "b",
+          "text": "Tận dụng nguồn tài nguyên, lao động giá rẻ và mở rộng thị trường tiêu thụ."
+        },
+        {
+          "id": "c",
+          "text": "Giải quyết triệt để tình trạng thất nghiệp và đào tạo lại lực lượng lao động trong nước."
+        },
+        {
+          "id": "d",
+          "text": "Giảm bớt sự phụ thuộc vào các chuỗi cung ứng và thị trường toàn cầu."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q15",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Việc thu hút đầu tư nước ngoài mang lại cơ hội chủ yếu nào sau đây đối với các nước đang phát triển?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bổ sung nguồn vốn phát triển và tiếp thu công nghệ, kĩ thuật hiện đại."
+        },
+        {
+          "id": "b",
+          "text": "Khai thác triệt để và mở rộng quy mô xuất khẩu tài nguyên thô."
+        },
+        {
+          "id": "c",
+          "text": "Tận dụng tối đa nguồn lao động giá rẻ mà không cần qua đào tạo."
+        },
+        {
+          "id": "d",
+          "text": "Chiếm lĩnh và làm chủ hoàn toàn thị trường tiêu thụ ở nước đi đầu tư."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q16",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phát biểu nào sau đây không đúng về tác động tích cực của toàn cầu hóa kinh tế đối với các nước đang phát triển?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mở ra cơ hội tiếp nhận các thành tựu khoa học và công nghệ hiện đại."
+        },
+        {
+          "id": "b",
+          "text": "Tạo điều kiện thuận lợi để đa dạng hóa, đa phương hóa quan hệ đối ngoại."
+        },
+        {
+          "id": "c",
+          "text": "Giúp gia tăng khả năng xuất khẩu và lan tỏa văn hóa sang các nước phát triển."
+        },
+        {
+          "id": "d",
+          "text": "Thúc đẩy thu hút vốn đầu tư nước ngoài và mở rộng thị trường xuất khẩu."
+        }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q17",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong tiến trình toàn cầu hóa kinh tế, các nước đang phát triển phải đối mặt với thách thức lớn nào sau đây về mặt kinh tế?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gia tăng lệ thuộc vào thị trường bên ngoài và các biến động toàn cầu."
+        },
+        {
+          "id": "b",
+          "text": "Suy giảm hoàn toàn các ngành kinh tế truyền thống ở nông thôn."
+        },
+        {
+          "id": "c",
+          "text": "Áp lực dân số tăng nhanh gây thiếu hụt lao động nghiêm trọng ở đô thị."
+        },
+        {
+          "id": "d",
+          "text": "Suy giảm nhanh chóng dòng vốn đầu tư nước ngoài vào công nghiệp."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q18",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong tiến trình toàn cầu hóa kinh tế, các nước đang phát triển phải đối mặt với thách thức lớn nào sau đây về mặt xã hội?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gia tăng khoảng cách giàu nghèo và phân hóa xã hội sâu sắc giữa các tầng lớp dân cư."
+        },
+        {
+          "id": "b",
+          "text": "Bị mất hoàn toàn quyền kiểm soát đối với quy mô và chất lượng nguồn lao động nội địa."
+        },
+        {
+          "id": "c",
+          "text": "Tình trạng thất nghiệp gia tăng ở tất cả các ngành kinh tế trong nước."
+        },
+        {
+          "id": "d",
+          "text": "Sự suy giảm nhanh chóng của quy mô dân số và tốc độ đô thị hóa ở khu vực nông thôn."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q19",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Về mặt chính trị, thách thức lớn nhất mà các nước đang phát triển phải đối mặt dưới tác động của toàn cầu hóa là gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nguy cơ suy giảm độc lập, tự chủ và gia tăng sức ép đối với chủ quyền quốc gia."
+        },
+        {
+          "id": "b",
+          "text": "Sự giải thể của các thể chế chính trị và chính phủ ở các quốc gia nhỏ."
+        },
+        {
+          "id": "c",
+          "text": "Mất đi khả năng tham gia và biểu quyết tại các tổ chức quốc tế và khu vực."
+        },
+        {
+          "id": "d",
+          "text": "Gia tăng nguy cơ xung đột quân sự trực tiếp giữa tất cả các nước nhận đầu tư."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q20",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Việc phân phối và tiêu dùng hàng hóa gia tăng mạnh mẽ trong bối cảnh toàn cầu hóa kinh tế gây ra hệ quả tiêu cực trực tiếp nào sau đây đối với môi trường?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Làm gia tăng đáng kể lượng rác thải ra môi trường, đặc biệt là rác thải nhựa."
+        },
+        {
+          "id": "b",
+          "text": "Triệt tiêu khả năng phát triển các nguồn năng lượng tái tạo của các nước lớn."
+        },
+        {
+          "id": "c",
+          "text": "Làm suy giảm nhanh chóng diện tích vùng chuyên canh nông nghiệp hữu cơ."
+        },
+        {
+          "id": "d",
+          "text": "Xóa bỏ sự đa dạng sinh học ở các quốc gia nghèo tài nguyên thiên nhiên."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q21",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Quốc gia nào sau đây đông dân nhất khu vực Mỹ La tinh?",
+      "options": [
+        { "id": "a", "text": "Mê-hi-cô." },
+        { "id": "b", "text": "Bra-xin." },
+        { "id": "c", "text": "Ác-hen-ti-na." },
+        { "id": "d", "text": "Pa-na-ma." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q22",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đặc điểm nổi bật về thành phần chủng tộc ở khu vực Mỹ La tinh?",
+      "options": [
+        { "id": "a", "text": "Đồng nhất, chỉ gồm người Ơ-rô-pê-ô-it." },
+        {
+          "id": "b",
+          "text": "Đa dạng bậc nhất thế giới với các chủng tộc và người lai."
+        },
+        { "id": "c", "text": "Đơn điệu, chủ yếu là người Môn-gô-lô-it." },
+        { "id": "d", "text": "Đa số là người bản địa (người Anh-điêng)." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q23",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Xu hướng thay đổi cơ cấu dân số theo tuổi ở Mỹ La tinh hiện nay?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tăng tỉ lệ nhóm dưới 15 tuổi, giảm nhóm 65 tuổi trở lên."
+        },
+        {
+          "id": "b",
+          "text": "Tăng tỉ lệ nhóm 65 tuổi trở lên, giảm tỉ lệ nhóm dưới 15 tuổi."
+        },
+        { "id": "c", "text": "Tỉ lệ các nhóm tuổi ổn định, ít thay đổi." },
+        { "id": "d", "text": "Giảm tỉ lệ nhóm từ 15 đến 64 tuổi." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q24",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dân cư khu vực Mỹ La tinh tập trung đông đúc ở khu vực nào sau đây?",
+      "options": [
+        { "id": "a", "text": "Rừng mưa nhiệt đới A-ma-dôn." },
+        { "id": "b", "text": "Vùng núi cao An-đét." },
+        {
+          "id": "c",
+          "text": "Các đảo vùng biển Ca-ri-bê và các đồng bằng, ven biển."
+        },
+        { "id": "d", "text": "Vùng hoang mạc A-ta-ca-ma." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q25",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Vấn đề dân cư - xã hội đáng quan tâm nhất ở Mỹ La tinh là",
+      "options": [
+        { "id": "a", "text": "có nhiều siêu đô thị dân đông." },
+        { "id": "b", "text": "tỉ lệ thất nghiệp ở thành thị cao." },
+        { "id": "c", "text": "dân nông thôn vào đô thị đông." },
+        { "id": "d", "text": "chênh lệch giàu nghèo rất lớn." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q26",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Văn hoá Mỹ La tinh là sự kết hợp giữa văn hoá của các chủng tộc di dân tới và nền văn hoá cổ đại nào?",
+      "options": [
+        { "id": "a", "text": "Ai Cập, Lưỡng Hà." },
+        { "id": "b", "text": "Hy Lạp, La Mã." },
+        { "id": "c", "text": "In-ca, May-a, A-dơ-tếch." },
+        { "id": "d", "text": "In-ca, La Mã." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q27",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dân cư Mỹ La tinh có đặc điểm nào sau đây?",
+      "options": [
+        { "id": "a", "text": "Gia tăng dân số thấp." },
+        { "id": "b", "text": "Tỉ suất nhập cư lớn." },
+        { "id": "c", "text": "Cơ cấu dân số vàng." },
+        { "id": "d", "text": "Dân số đang trẻ hóa." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q28",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Mỹ La tinh là khu vực có tỉ lệ dân thành thị",
+      "options": [
+        { "id": "a", "text": "cao và tăng nhanh." },
+        { "id": "b", "text": "rất cao và tăng chậm." },
+        { "id": "c", "text": "cao và tăng chậm." },
+        { "id": "d", "text": "thấp nhưng tăng nhanh." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q29",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Vấn đề xã hội tồn tại lớn nhất ở khu vực Mỹ La tinh hiện nay là",
+      "options": [
+        { "id": "a", "text": "thiếu hụt lực lượng lao động nghiêm trọng." },
+        { "id": "b", "text": "tài nguyên thiên nhiên suy giảm nghiêm trọng." },
+        {
+          "id": "c",
+          "text": "chênh lệch giàu nghèo lớn và tỉ lệ người nghèo cao."
+        },
+        { "id": "d", "text": "mật độ dân số quá cao trên toàn lãnh thổ." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q30",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tỉ lệ dân số sống ở các khu ổ chuột tại các siêu đô thị Mỹ La tinh phản ánh hậu quả của hiện tượng nào?",
+      "options": [
+        { "id": "a", "text": "Đô thị hóa tự phát." },
+        { "id": "b", "text": "Công nghiệp hóa diễn ra quá nhanh." },
+        { "id": "c", "text": "Tỷ lệ sinh sản giảm mạnh ở thành thị." },
+        { "id": "d", "text": "Sự di dân từ thành thị về nông thôn." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q31",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Lễ hội Cac-na-van (Carnival) nổi tiếng thế giới, mang đậm nét văn hóa độc đáo của khu vực Mỹ Latinh, được tổ chức hàng năm lớn nhất ở quốc gia nào?",
+      "options": [
+        { "id": "a", "text": "Bra-xin." },
+        { "id": "b", "text": "Chi-lê." },
+        { "id": "c", "text": "Cu-ba." },
+        { "id": "d", "text": "Ar-gen-ti-na." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q32",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khái niệm 'Favela' ở Mỹ Latinh (đặc biệt là tại Bra-xin) được dùng để chỉ",
+      "options": [
+        {
+          "id": "a",
+          "text": "các khu đô thị sinh thái cao cấp dành cho tầng lớp thượng lưu."
+        },
+        {
+          "id": "b",
+          "text": "các vùng đồng bằng tập trung chăn nuôi bò quy mô lớn."
+        },
+        {
+          "id": "c",
+          "text": "các khu nhà ở tự phát, thiếu tiện nghi và cơ sở hạ tầng (khu ổ chuột)."
+        },
+        {
+          "id": "d",
+          "text": "các trung tâm công nghệ cao và khu chế xuất công nghiệp."
+        }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q33",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cơ cấu 'dân số vàng' mang lại lợi thế chủ yếu nào cho sự phát triển kinh tế khu vực Mỹ La tinh?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tự động hoá hoàn toàn ngành nông nghiệp và dịch vụ."
+        },
+        {
+          "id": "b",
+          "text": "Cung cấp nguồn lao động dồi dào và thu hút nguồn vốn đầu tư nước ngoài."
+        },
+        {
+          "id": "c",
+          "text": "Giải quyết triệt để vấn đề phân hoá giàu nghèo và thất nghiệp."
+        },
+        { "id": "d", "text": "Làm giảm mật độ dân số ở các vùng ven biển." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q34",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Việc phân bố dân cư không đều gây ra khó khăn lớn nhất nào đối với phát triển kinh tế Mỹ La tinh?",
+      "options": [
+        { "id": "a", "text": "Làm giảm tốc độ đô thị hoá của toàn khu vực." },
+        {
+          "id": "b",
+          "text": "Khó khăn cho việc khai thác tài nguyên thiên nhiên."
+        },
+        { "id": "c", "text": "Làm chênh lệch mức sinh giữa các vùng." },
+        { "id": "d", "text": "Làm mất đi tính đa dạng văn hoá của khu vực." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q35",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Về mặt xã hội, quá trình đô thị hoá tự phát ở Mỹ La tinh gây ra hậu quả tiêu cực nào?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thúc đẩy nhanh chóng quá trình công nghiệp hoá nông thôn."
+        },
+        {
+          "id": "b",
+          "text": "Gia tăng thất nghiệp, ô nhiễm môi trường, tệ nạn xã hội và mất an ninh trật tự."
+        },
+        {
+          "id": "c",
+          "text": "Làm suy giảm tài nguyên thiên nhiên của khu vực."
+        },
+        { "id": "d", "text": "Làm giảm mật độ dân số tại các vùng duyên hải." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q36",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tỉ lệ dân đô thị ở khu vực Mỹ La tinh cao vượt trội so với các nước đang phát triển do nguyên nhân chủ yếu nào sau đây?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Khu vực Mỹ La tinh có nền kinh tế phát triển cao."
+        },
+        {
+          "id": "b",
+          "text": "Lịch sử nhập cư, khai thác lãnh thổ và quá trình đô thị hoá tự phát."
+        },
+        {
+          "id": "c",
+          "text": "Sự đa dạng và giàu có của điều kiện tự nhiên, tài nguyên thiên nhiên."
+        },
+        {
+          "id": "d",
+          "text": "Tỉ lệ gia tăng dân số tự nhiên ở khu vực thành thị tăng đột biến."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q37",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Mỹ La tinh có nền văn hóa độc đáo, đa dạng chủ yếu do",
+      "options": [
+        { "id": "a", "text": "có nhiều thành phần dân tộc." },
+        { "id": "b", "text": "có người bản địa và da đen." },
+        { "id": "c", "text": "nhiều quốc gia nhập cư đến." },
+        { "id": "d", "text": "nhiều lứa tuổi cùng hòa hợp." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q38",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hiện tượng “đô thị hóa tự phát” ở khu vực Mỹ La-tinh phản ánh điều nào sau đây về mối quan hệ giữa kinh tế và đô thị hóa?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Đô thị hóa diễn ra chậm hơn nhiều so với tốc độ tăng trưởng kinh tế trung bình."
+        },
+        {
+          "id": "b",
+          "text": "Sự phát triển đồng bộ giữa quá trình công nghiệp hóa và hiện đại hóa đất nước."
+        },
+        {
+          "id": "c",
+          "text": "Nền kinh tế phát triển mạnh mẽ thúc đẩy sự thay đổi nhanh chóng bộ mặt đô thị."
+        },
+        {
+          "id": "d",
+          "text": "Tốc độ đô thị hóa nhanh hơn trình độ phát triển kinh tế - xã hội của khu vực."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q39",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Số dân đô thị ở khu vực Mỹ La tinh tăng nhanh chủ yếu do",
+      "options": [
+        { "id": "a", "text": "di cư từ nông thôn đến và gia tăng tự nhiên." },
+        {
+          "id": "b",
+          "text": "lao động kĩ thuật gia tăng và tỉ suất sinh cao."
+        },
+        { "id": "c", "text": "nhập cư từ châu lục khác đến nhiều, di cư ít." },
+        { "id": "d", "text": "lao động ở khu vực dịch vụ tăng và nhập cư." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q40",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Do đô thị hóa tự phát nên dân đô thị ở khu vực Mỹ La-tinh",
+      "options": [
+        {
+          "id": "a",
+          "text": "ổn định việc làm, không gian cư trú rộng, thu nhập rất cao."
+        },
+        {
+          "id": "b",
+          "text": "thất nghiệp đông, thu nhập thấp, môi trường sống không tốt."
+        },
+        {
+          "id": "c",
+          "text": "chủ yếu là làm thuê, mức sống thấp, điều kiện sống khó khăn."
+        },
+        {
+          "id": "d",
+          "text": "thiếu việc làm, dân trí thấp, thu nhập thấp và không ổn định."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q41",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hai loại cây lương thực được trồng phổ biến và là cây lương thực chính ở khu vực Mỹ Latinh là",
+      "options": [
+        { "id": "a", "text": "Ngô và lúa mì." },
+        { "id": "b", "text": "Lúa gạo và khoai tây." },
+        { "id": "c", "text": "Yến mạch và lúa mạch." },
+        { "id": "d", "text": "Sắn và cao lương." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q42",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Các loại cây công nghiệp nhiệt đới nào sau đây được trồng phổ biến và đóng vai trò quan trọng trong xuất khẩu của khu vực Mỹ Latinh?",
+      "options": [
+        { "id": "a", "text": "Chè, củ cải đường, lúa mạch." },
+        { "id": "b", "text": "Cà phê, ca cao, mía, đậu tương." },
+        { "id": "c", "text": "Cao su, cà phê, lúa mì." },
+        { "id": "d", "text": "Cây bông vải, cà phê." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q43",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Quốc gia nào ở Mỹ Latinh giữ vị trí đứng đầu thế giới về sản lượng và xuất khẩu cà phê?",
+      "options": [
+        { "id": "a", "text": "Mê-hi-cô." },
+        { "id": "b", "text": "Bra-xin." },
+        { "id": "c", "text": "Ác-hen-ti-na." },
+        { "id": "d", "text": "Chi-lê." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q44",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hình thức tổ chức sản xuất nông nghiệp chủ yếu ở khu vực Mỹ La tinh là",
+      "options": [
+        { "id": "a", "text": "hộ gia đình." },
+        { "id": "b", "text": "hợp tác xã." },
+        { "id": "c", "text": "trang trại." },
+        { "id": "d", "text": "du canh du cư." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q45",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sản phẩm nông nghiệp nổi bật nhất của Mỹ La tinh là",
+      "options": [
+        { "id": "a", "text": "lương thực." },
+        { "id": "b", "text": "cây công nghiệp." },
+        { "id": "c", "text": "thực phẩm." },
+        { "id": "d", "text": "gia súc." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q46",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nguồn khoáng sản phong phú là cơ sở để nhiều quốc gia Mỹ La tinh phát triển ngành công nghiệp nào sau đây?",
+      "options": [
+        { "id": "a", "text": "Công nghiệp dệt may." },
+        { "id": "b", "text": "Công nghiệp khai khoáng và luyện kim." },
+        { "id": "c", "text": "Công nghiệp sản xuất đồ gỗ." },
+        { "id": "d", "text": "Công nghiệp chế biến lương thực." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q47",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ngành du lịch ở Mỹ La tinh thu hút đông đảo du khách quốc tế nhờ có lợi thế nổi bật về",
+      "options": [
+        { "id": "a", "text": "Các khu công nghệ cao hiện đại." },
+        { "id": "b", "text": "Thiên nhiên đa dạng và văn hóa đặc sắc." },
+        { "id": "c", "text": "Dịch vụ du lịch đa dạng, giá rẻ." },
+        { "id": "d", "text": "Hệ thống giao thông phát triển, hiện đại." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q48",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ngành công nghiệp chế tạo, sản xuất ô tô, tàu biển và hàng không của Mỹ Latinh tập trung chủ yếu ở quốc gia nào?",
+      "options": [
+        { "id": "a", "text": "Mê-hi-cô và Bra-xin." },
+        { "id": "b", "text": "Ga-ti-ma-la và Ha-hai-ti." },
+        { "id": "c", "text": "Pa-ra-goay và U-ru-goay." },
+        { "id": "d", "text": "Bô-li-vi-a và Ê-cua-đo." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q49",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tổ chức các nước xuất khẩu dầu mỏ (OPEC) có sự tham gia của quốc gia Mỹ Latinh nào sau đây ngay từ khi thành lập?",
+      "options": [
+        { "id": "a", "text": "Bra-xin." },
+        { "id": "b", "text": "Vê-ne-zu-ê-la." },
+        { "id": "c", "text": "Ác-hen-ti-na." },
+        { "id": "d", "text": "Pê-ru." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-mc-q50",
+      "section": "Phần I: Trắc nghiệm nhiều lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hoạt động ngoại thương của khu vực Mỹ Latinh phụ thuộc nhiều nhất vào các thị trường trao đổi thương mại nào?",
+      "options": [
+        { "id": "a", "text": "Hoa Kỳ, Trung Quốc và EU." },
+        { "id": "b", "text": "Châu Phi và Nam Á." },
+        { "id": "c", "text": "Đông Nam Á và Trung Á." },
+        { "id": "d", "text": "Châu Á và Châu Đại Dương." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-tf-q1",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Cho biểu đồ sau: Trị giá thương mại toàn thế giới, giai đoạn 2000 - 2024 (Tỷ USD)",
+      "chart": {
+        "type": "bar",
+        "labels": ["2000", "2010", "2018", "2020", "2024"],
+        "datasets": [
+          {
+            "label": "Giá trị thương mại",
+            "data": [16038.5, 37918.9, 49815, 44071.3, 33000],
+            "backgroundColor": "#0891b2"
+          }
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Giá trị thương mại tăng liên tục qua các năm từ năm 2000 đến năm 2024.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Năm 2018 có giá trị thương mại đạt mức cao nhất trong cả giai đoạn.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Năm 2018 so với năm 2000, trị giá thương mại toàn thế giới tăng 3,11 lần.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Sự sụt giảm giá trị thương mại giai đoạn sau 2018 - 2024 phản ánh sự đứt gãy chuỗi cung ứng do ảnh hưởng của đại dịch COVID-19.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "a sai vì có sụt giảm sau 2018. d sai vì giai đoạn 2020-2024 có phục hồi."
+    },
+    {
+      "id": "dia-ly-giua-ky-1-tf-q2",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Cho thông tin sau: Trong bối cảnh toàn cầu hoá diễn ra mạnh mẽ, khu vực hoá kinh tế đã trở thành một xu thế tất yếu và nổi bật của nền kinh tế thế giới hiện đại. Việc hình thành và phát triển ngày càng nhiều các tổ chức liên kết kinh tế khu vực không chỉ gia tăng sức mạnh kinh tế cho từng quốc gia thành viên, mà còn đóng vai trò quan trọng trong nền kinh tế thế giới.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Sự hình thành của xu thế khu vực hóa kinh tế xuất phát từ tính tương đồng về điều kiện tự nhiên, nền tảng lịch sử - văn hóa, cùng nhu cầu tối ưu hóa lợi ích kinh tế chung.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "EU, ASEAN, APEC, UN, WTO là những ví dụ điển hình cho các hình thức liên kết kinh tế khu vực hiện nay.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Việc tham gia các liên kết khu vực giúp các nước thành viên chủ động ứng phó với các thách thức chung và nâng cao vị thế trong quan hệ quốc tế.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Tham gia vào các tổ chức khu vực như ASEAN mang lại cho Việt Nam nhiều cơ hội để mở rộng thị trường xuất khẩu hàng hoá.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "dia-ly-giua-ky-1-tf-q3",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Cho đoạn thông tin sau: Khu vực hóa thúc đẩy quá trình mở cửa thị trường ở các quốc gia, tạo lập nên những thị trường khu vực rộng lớn. Tuy nhiên, xu hướng này cũng đặt ra không ít thách thức, đòi hỏi các nước phải chủ động ứng phó để vừa giải quyết các vấn đề chung, vừa đảm bảo tính tự chủ và phát triển bền vững.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Việc gia tăng kí kết các hiệp định thương mại song phương và đa phương là một trong những biểu hiện của xu hướng khu vực hóa kinh tế.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Một trong những hệ quả tiêu cực của khu vực hóa kinh tế là tạo ra các rào cản thương mại đối với các quốc gia nằm ngoài khu vực.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Nhằm đảm bảo tính tự chủ và tránh xung đột lợi ích, mỗi quốc gia chỉ có thể tham gia vào một tổ chức liên kết kinh tế khu vực duy nhất.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Khu vực hóa kinh tế mang tính chất khép kín, làm cản trở tiến trình toàn cầu hóa và phân mảnh nền kinh tế thế giới thành các thị trường đối lập.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "dia-ly-giua-ky-1-tf-q4",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Cho biểu đồ: Cơ cấu GDP của Bra-xin năm 2020 và năm 2024 (%)",
+      "charts": [
+        {
+          "title": "Năm 2020",
+          "type": "doughnut",
+          "labels": ["Nông, lâm, thủy sản", "Công nghiệp", "Dịch vụ", "Thuế"],
+          "datasets": [
+            {
+              "data": [5.7, 19.5, 61.4, 13.4],
+              "backgroundColor": ["#f59e0b", "#ef4444", "#0891b2", "#6b7280"]
+            }
+          ]
+        },
+        {
+          "title": "Năm 2024",
+          "type": "doughnut",
+          "labels": ["Nông, lâm, thủy sản", "Công nghiệp", "Dịch vụ", "Thuế"],
+          "datasets": [
+            {
+              "data": [5.8, 20.9, 59.2, 14.1],
+              "backgroundColor": ["#f59e0b", "#ef4444", "#0891b2", "#6b7280"]
+            }
+          ]
+        }
+      ],
+      "statements": [
+        {
+          "id": "a",
+          "text": "Trong cơ cấu GDP của Bra-xin, ngành dịch vụ luôn chiếm tỉ trọng cao nhất ở cả hai năm 2020 và 2024.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Tỉ trọng ngành nông nghiệp, lâm nghiệp và thủy sản của Bra-xin tăng nhẹ từ năm 2020 đến năm 2024.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Tỉ trọng ngành công nghiệp của Bra-xin giảm từ năm 2020 đến năm 2024.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Từ năm 2020 đến năm 2024 ngành dịch vụ của Bra-xin giảm tỉ trọng chủ yếu do tập trung đẩy mạnh công nghiệp hóa.",
+          "correct": true
+        }
+      ],
+      "score": 1,
+      "explanation": "c sai vì công nghiệp tăng từ 19.5% lên 20.9%."
+    },
+    {
+      "id": "dia-ly-giua-ky-1-tf-q5",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Cho thông tin sau: Khu vực Mỹ La-tinh đóng góp khoảng 6% vào GDP thế giới. Quy mô GDP của các nước trong khu vực có sự chênh lệch lớn. Nền kinh tế của nhiều quốc gia vẫn còn phụ thuộc nhiều vào nước ngoài về vốn, công nghệ và thị trường.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Bra-xin và Mê-hi-cô là hai quốc gia sở hữu quy mô GDP đứng đầu khu vực Mỹ La-tinh.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Sự chênh lệch lớn về GDP phản ánh trình độ phát triển kinh tế giữa các quốc gia trong khu vực còn thiếu tính đồng đều.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Mặc dù đóng góp 6% vào GDP thế giới, tốc độ tăng trưởng GDP của khu vực Mỹ La-tinh nhìn chung vẫn không ổn định và có sự biến động qua các giai đoạn.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Việc đẩy mạnh thu hút vốn đầu tư nước ngoài là trụ cột chiến lược giúp các nước Mỹ La-tinh giảm thiểu rủi ro nợ công và gia tăng tính tự chủ kinh tế.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "dia-ly-giua-ky-1-sa-q1",
+      "section": "Phần III: Trả lời ngắn",
+      "type": "short-answer",
+      "content": "Cho bảng số liệu: Dân số Bra-xin năm 2024 là 213 triệu người, diện tích là 8.515 triệu km². Tính mật độ dân số của Bra-xin (làm tròn đến hàng đơn vị).",
+      "answer": "25",
+      "acceptedAnswers": ["25", "25 người/km2"],
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-giua-ky-1-fb-q1",
+      "section": "Phần IV: Điền khuyết / Tự luận",
+      "type": "fill-blank",
+      "content": "Điền từ thích hợp vào chỗ trống để hoàn thành thuận lợi về vị trí địa lí của Mỹ La-tinh: Mỹ La-tinh tiếp giáp hai đại dương lớn: phía đông giáp {{b1}}, phía tây giáp {{b2}}, tạo điều kiện thuận lợi phát triển kinh tế biển. Đặc biệt, sở hữu {{b3}} mang lại lợi thế chiến lược cực kỳ quan trọng về địa - kinh tế và địa - chính trị.",
+      "blanks": [
+        { "id": "b1", "correctAnswerId": "a1" },
+        { "id": "b2", "correctAnswerId": "a2" },
+        { "id": "b3", "correctAnswerId": "a3" }
+      ],
+      "options": [
+        { "id": "a1", "text": "Đại Tây Dương" },
+        { "id": "a2", "text": "Thái Bình Dương" },
+        { "id": "a3", "text": "kênh đào Panama" },
+        { "id": "d1", "text": "Ấn Độ Dương" },
+        { "id": "d2", "text": "kênh đào Xuy-ê" }
+      ],
+      "score": 0.25,
+      "explanation": "Vị trí địa lý đặc biệt của Mỹ La-tinh với hai đại dương và kênh đào Panama."
+    },
+    {
+      "id": "dia-ly-giua-ky-1-fb-q2",
+      "section": "Phần IV: Điền khuyết / Tự luận",
+      "type": "fill-blank",
+      "content": "Điền từ thích hợp: Về điều kiện tự nhiên, Mỹ La-tinh có đất {{b1}} màu mỡ (đồng bằng La-nốt, La Pla-ta) và đất feralit (sơn nguyên Bra-xin) thuận lợi phát triển vùng chuyên canh cây công nghiệp. Khí hậu phần lớn mang tính chất nóng ẩm tạo điều kiện phát triển nền nông nghiệp {{b2}} đa dạng. Hệ thống sông ngòi dày đặc, nhiều sông lớn giàu tiềm năng {{b3}} và giao thông.",
+      "blanks": [
+        { "id": "b1", "correctAnswerId": "a1" },
+        { "id": "b2", "correctAnswerId": "a2" },
+        { "id": "b3", "correctAnswerId": "a3" }
+      ],
+      "options": [
+        { "id": "a1", "text": "phù sa" },
+        { "id": "a2", "text": "nhiệt đới" },
+        { "id": "a3", "text": "thủy điện" },
+        { "id": "d1", "text": "badan" },
+        { "id": "d2", "text": "ôn đới" },
+        { "id": "d3", "text": "nhiệt điện" }
+      ],
+      "score": 0.25
+    }
+  ]
+}

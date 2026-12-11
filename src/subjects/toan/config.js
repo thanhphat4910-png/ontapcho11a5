@@ -1,0 +1,16 @@
+export default {
+  id: "toan",
+  name: "Toán",
+  icon: "calculator",
+  color: "#2563eb",
+  features: {},
+  exams: [
+    {
+      id: "toan-giua-ky-1",
+      title: "Đề thi Giữa kì I môn Toán 11",
+      path: "./src/subjects/toan/data/de-giua-ky-1.json",
+      duration: 45,
+      description: "Cre: Nguyễn Thành Phát",
+    },
+  ],
+};

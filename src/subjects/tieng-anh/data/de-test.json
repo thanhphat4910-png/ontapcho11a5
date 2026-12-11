@@ -1,0 +1,536 @@
+{
+  "id": "tieng-anh-giua-ky-1",
+  "title": "Kiểm tra giữa kỳ I",
+  "duration": 45,
+  "questions": [
+    {
+      "id": "tieng-anh-giua-ky-1-l1-q1",
+      "group_id": "listening-1",
+      "group_type": "audio",
+      "group_audio": "./src/subjects/tieng-anh/assets/audio/listening.mp3",
+      "group_instruction": "Part 1: Listen to a man asking for information in a travel agency and circle the correct answer.",
+      "type": "multiple-choice",
+      "content": "The plane leaves at ________.",
+      "options": [
+        { "id": "a", "text": "11 a.m" },
+        { "id": "b", "text": "2 p.m" },
+        { "id": "c", "text": "3 p.m" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Dựa vào đoạn băng nghe."
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-l1-q2",
+      "group_id": "listening-1",
+      "type": "multiple-choice",
+      "content": "The bus station is in ________.",
+      "options": [
+        { "id": "a", "text": "Mill Street" },
+        { "id": "b", "text": "Kingston Street" },
+        { "id": "c", "text": "Race Street" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-l1-q3",
+      "group_id": "listening-1",
+      "type": "multiple-choice",
+      "content": "The journey to the airport takes ________.",
+      "options": [
+        { "id": "a", "text": "1 hour" },
+        { "id": "b", "text": "2 hours" },
+        { "id": "c", "text": "one and a half hours" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-l1-q4",
+      "group_id": "listening-1",
+      "type": "multiple-choice",
+      "content": "The man’s ticket to Buenos Aires will cost ________.",
+      "options": [
+        { "id": "a", "text": "£200" },
+        { "id": "b", "text": "£240" },
+        { "id": "c", "text": "£300" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-l1-q5",
+      "group_id": "listening-1",
+      "type": "multiple-choice",
+      "content": "The coach costs ________.",
+      "options": [
+        { "id": "a", "text": "£11" },
+        { "id": "b", "text": "£10" },
+        { "id": "c", "text": "£13.50" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-l2-q1",
+      "group_id": "listening-2",
+      "group_type": "audio",
+      "group_audio": "./src/subjects/tieng-anh/assets/audio/listening2.mp3",
+      "group_instruction": "Part 2: You will hear a student telephoning a school. Listen and write in the missing information.",
+      "type": "short-answer",
+      "content": "Name of school: International Language School. Next course begins - Day: ________",
+      "answer": "Monday",
+      "acceptedAnswers": ["monday", "Monday"],
+      "score": 0.25,
+      "explanation": "Dựa vào đoạn băng nghe."
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-l2-q2",
+      "group_id": "listening-2",
+      "type": "short-answer",
+      "content": "Date: 3rd, ________",
+      "answer": "May",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-l2-q3",
+      "group_id": "listening-2",
+      "type": "short-answer",
+      "content": "Classes begin at: 9.15. Should be here earlier, at: ________",
+      "answer": "9.00",
+      "acceptedAnswers": ["9.00", "9:00", "9"],
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-l2-q4",
+      "group_id": "listening-2",
+      "type": "short-answer",
+      "content": "Address: ________ London Road",
+      "answer": "57",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-l2-q5",
+      "group_id": "listening-2",
+      "type": "short-answer",
+      "content": "Near: ________",
+      "answer": "station",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-r1-q1",
+      "group_id": "reading-1",
+      "group_type": "passage",
+      "group_instruction": "Read the following passage and mark the letter A, B, C, or D to indicate the correct word or phrase that best fits each of the numbered blanks.",
+      "group_passage": {
+        "content": "Fathers in today’s families are spending more time with their children than at any point in the past 100 years. __( 1 )__ the number of hours the average woman spends at home with her children has declined since the early 1900s, as more and more women enter the workforce, there has been a decrease in the number of children per family and an increase in __( 2 )__ attention to each child. As a result, mothers today in the United States, __( 3 )__ those who work part- or full-time, spend almost twice as much time with each child as mothers did in the 1920s. People __( 4 )__ raised children in the 1940s and 1950s typically report that their own adult children and grandchildren communicate far better with their kids and spend more time __( 5 )__ with homework than they did."
+      },
+      "type": "multiple-choice",
+      "content": "Câu 1: ________",
+      "options": [
+        { "id": "a", "text": "However" },
+        { "id": "b", "text": "Besides" },
+        { "id": "c", "text": "Unless" },
+        { "id": "d", "text": "Although" }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-r1-q2",
+      "group_id": "reading-1",
+      "type": "multiple-choice",
+      "content": "Câu 2: ________",
+      "options": [
+        { "id": "a", "text": "isolated" },
+        { "id": "b", "text": "individual" },
+        { "id": "c", "text": "unique" },
+        { "id": "d", "text": "single" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-r1-q3",
+      "group_id": "reading-1",
+      "type": "multiple-choice",
+      "content": "Câu 3: ________",
+      "options": [
+        { "id": "a", "text": "adding" },
+        { "id": "b", "text": "counting" },
+        { "id": "c", "text": "including" },
+        { "id": "d", "text": "taking" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-r1-q4",
+      "group_id": "reading-1",
+      "type": "multiple-choice",
+      "content": "Câu 4: ________",
+      "options": [
+        { "id": "a", "text": "whom" },
+        { "id": "b", "text": "who" },
+        { "id": "c", "text": "when" },
+        { "id": "d", "text": "which" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-r1-q5",
+      "group_id": "reading-1",
+      "type": "multiple-choice",
+      "content": "Câu 5: ________",
+      "options": [
+        { "id": "a", "text": "to help" },
+        { "id": "b", "text": "helping" },
+        { "id": "c", "text": "on help" },
+        { "id": "d", "text": "help" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-mc-q6",
+      "type": "multiple-choice",
+      "content": "Thanks to many investors, my dream to set up my own trading company came ________.",
+      "options": [
+        { "id": "a", "text": "real" },
+        { "id": "b", "text": "true" },
+        { "id": "c", "text": "exact" },
+        { "id": "d", "text": "right" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-mc-q7",
+      "type": "multiple-choice",
+      "content": "He suffered ________ serious depression after losing his beloved pet.",
+      "options": [
+        { "id": "a", "text": "from" },
+        { "id": "b", "text": "of" },
+        { "id": "c", "text": "for" },
+        { "id": "d", "text": "in" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-mc-q8",
+      "type": "multiple-choice",
+      "content": "It would be unreasonable ________ him ________ you money if you didn't pay it back.",
+      "options": [
+        { "id": "a", "text": "to expect/lend" },
+        { "id": "b", "text": "to expect/to lend" },
+        { "id": "c", "text": "expect/to lend" },
+        { "id": "d", "text": "expecting/lending" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-mc-q9",
+      "type": "multiple-choice",
+      "content": "My grandpa is the most conservative person in my family. He never ________ about way of life.",
+      "options": [
+        { "id": "a", "text": "gives his view" },
+        { "id": "b", "text": "keeps in mind" },
+        { "id": "c", "text": "gives his opinion" },
+        { "id": "d", "text": "changes his mind" }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-mc-q10",
+      "type": "multiple-choice",
+      "content": "My car broke down yesterday, so I ________ catch a taxi to the office.",
+      "options": [
+        { "id": "a", "text": "should" },
+        { "id": "b", "text": "had better" },
+        { "id": "c", "text": "must" },
+        { "id": "d", "text": "had to" }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-mc-q11",
+      "type": "multiple-choice",
+      "content": "Ted: “Swimming should be made part of the school curriculum.” - Kate: “________. It is an essential life skill.”",
+      "options": [
+        { "id": "a", "text": "You can make it." },
+        { "id": "b", "text": "Not at all." },
+        { "id": "c", "text": "I can’t agree with you more." },
+        { "id": "d", "text": "Oh, that’s a problem." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-mc-q12",
+      "type": "multiple-choice",
+      "content": "You seem more ________ now.",
+      "options": [
+        { "id": "a", "text": "relaxed" },
+        { "id": "b", "text": "relax" },
+        { "id": "c", "text": "relaxing" },
+        { "id": "d", "text": "relaxingly" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-mc-q13",
+      "type": "multiple-choice",
+      "content": "Parents are always willing to lend a sympathetic ________ to their children when they have problems.",
+      "options": [
+        { "id": "a", "text": "ear" },
+        { "id": "b", "text": "eye" },
+        { "id": "c", "text": "hand" },
+        { "id": "d", "text": "paw" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-mc-q14",
+      "type": "multiple-choice",
+      "content": "My parents are glad ________ my success in finding a job after graduation.",
+      "options": [
+        { "id": "a", "text": "to see" },
+        { "id": "b", "text": "seeing" },
+        { "id": "c", "text": "to be seen" },
+        { "id": "d", "text": "see" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-mc-q15",
+      "type": "multiple-choice",
+      "content": "Hoa ________ feed the cats because her mother has done it already.",
+      "options": [
+        { "id": "a", "text": "must" },
+        { "id": "b", "text": "has to" },
+        { "id": "c", "text": "doesn't have to" },
+        { "id": "d", "text": "should" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-r2-q16",
+      "group_id": "reading-2",
+      "group_type": "passage",
+      "group_instruction": "Read the following passage and mark the letter A, B, C, or D to indicate the correct answer to each of the questions.",
+      "group_passage": {
+        "content": "Stella McCartney was born in 1972, the daughter of pop star Sir Paul McCartney. She is the youngest of three sisters. One sister is a potter and the other sister does the same job as their mother used to do – she works as a photographer. Stella's brother, James, is a musician. Stella first hit the newspaper headlines in 1995 when she graduated in fashion design from art college. At her final show, her clothes were modeled by her friends, Naomi Campbell and Kate Moss, both well-known models. Unsurprisingly, the student show became front-page news around the world. Stella hadn't been in the news before as a fashion designer but she had spent time working in the fashion world since she was fifteen. In March 1997, Stella went to work for the fashion house Chloe. People said the famous fashion house had given her the job because of her surname and her famous parents but Stella soon showed how good she was. She designs clothes which she would like to wear herself, although she's not a model, and many famous models and actors choose to wear them. In 2001 Stella started her own fashion house and has since opened stores around the world and won many prizes. A lifelong vegetarian, McCartney does not use any leather or fur in her design. Instead, she uses silk, wool and other animal-derived fabrics."
+      },
+      "type": "multiple-choice",
+      "content": "Câu 16: Which of the following is NOT true about Stella's family?",
+      "options": [
+        { "id": "a", "text": "She has three sisters." },
+        { "id": "b", "text": "One of her sisters is a photographer." },
+        { "id": "c", "text": "She is the youngest." },
+        { "id": "d", "text": "Her father is a famous singer." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Thông tin sai: 'She is the youngest of three sisters' -> gia đình có tổng cộng 3 chị em gái, nên Stella chỉ có 2 chị gái chứ không phải 3."
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-r2-q17",
+      "group_id": "reading-2",
+      "type": "multiple-choice",
+      "content": "Câu 17: Stella, Naomi Campbell and Kate Moss ________.",
+      "options": [
+        { "id": "a", "text": "met for the first time at her fashion show" },
+        { "id": "b", "text": "are very famous fashion models" },
+        { "id": "c", "text": "had been friends before 1995" },
+        { "id": "d", "text": "all performed at the final show in 1995" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "Dẫn chứng: 'At her final show, her clothes were modeled by her friends...'"
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-r2-q18",
+      "group_id": "reading-2",
+      "type": "multiple-choice",
+      "content": "Câu 18: Which of the following is TRUE about the show?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Everyone was surprised when Stella's show was successful."
+        },
+        {
+          "id": "b",
+          "text": "The models performed clothes designed by Stella."
+        },
+        { "id": "c", "text": "The show was the last show of Stella." },
+        { "id": "d", "text": "There was no one famous appearing in the show." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Dẫn chứng: 'At her final show, her clothes were modeled by her friends...'"
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-r2-q19",
+      "group_id": "reading-2",
+      "type": "multiple-choice",
+      "content": "Câu 19: Stella thinks about the kinds of clothes that ________.",
+      "options": [
+        { "id": "a", "text": "famous people like to wear" },
+        { "id": "b", "text": "she likes to wear" },
+        { "id": "c", "text": "well-known models perform beautifully" },
+        { "id": "d", "text": "bring her prizes" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Dẫn chứng: 'She designs clothes which she would like to wear herself...'"
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-r2-q20",
+      "group_id": "reading-2",
+      "type": "multiple-choice",
+      "content": "Câu 20: The word “lifelong” in the passage is closest in meaning to ________.",
+      "options": [
+        { "id": "a", "text": "permanent" },
+        { "id": "b", "text": "inconstant" },
+        { "id": "c", "text": "temporary" },
+        { "id": "d", "text": "changing" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "lifelong = permanent (suốt đời, lâu dài)"
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-r3-q21",
+      "group_id": "reading-3",
+      "group_type": "passage",
+      "group_instruction": "Read the following passage and mark the letter A, B, C, or D to indicate the correct option that best fits each of the numbered blanks.",
+      "group_passage": {
+        "content": "It happens once every four years, 32 countries, 352 players, 150 staff and millions of fans. That is the World Cup, thirty-two nations will come together as one to support their country, tears will be shed, hearts will be broken, and __( 21 )__ as the nations battle it out for the trophy. The World Cup is __( 22 )__ in the world, __( 23 )__ it has the most viewers, but also by the amount of money put towards hosting the match stadiums, ticket purchases, and merchandise purchases. Some can argue that this is too much money being spent on useless investments __( 24 )__ all that money into helping out Brazil's economy. A massive amount of money is spent just on this solo event, but this event __( 25 )__ to boost Brazil’s economy by $90 billion. Not only that, but there are already 3.6 million jobs both short-term and long-term the competition is expected to generate. That is identical to the number of jobs the Olympics has created. This is not just entertainment; __( 26 )__ Brazil in many ways."
+      },
+      "type": "multiple-choice",
+      "content": "Câu 21: ________",
+      "options": [
+        { "id": "a", "text": "spirits will be lifted" },
+        { "id": "b", "text": "spirits are lifted" },
+        { "id": "c", "text": "spirits be lifted" },
+        { "id": "d", "text": "we will lift spirits" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Cấu trúc song hành thì tương lai đơn bị động: 'tears will be shed, hearts will be broken, and spirits will be lifted'."
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-r3-q22",
+      "group_id": "reading-3",
+      "type": "multiple-choice",
+      "content": "Câu 22: ________",
+      "options": [
+        { "id": "a", "text": "truly the biggest sporting event" },
+        { "id": "b", "text": "surely the biggest sporting event" },
+        { "id": "c", "text": "true the biggest sport event" },
+        { "id": "d", "text": "truly the biggest sported event" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Trạng từ 'truly' bổ nghĩa cho cụm danh từ phía sau; 'sporting event' là cụm danh từ cố định (sự kiện thể thao)."
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-r3-q23",
+      "group_id": "reading-3",
+      "type": "multiple-choice",
+      "content": "Câu 23: ________",
+      "options": [
+        { "id": "a", "text": "not only the fact that" },
+        { "id": "b", "text": "only by the fact that" },
+        { "id": "c", "text": "not only fact that" },
+        { "id": "d", "text": "not only by the fact that" }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25,
+      "explanation": "Cấu trúc song hành: 'not only by the fact that..., but also by the amount of money...'."
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-r3-q24",
+      "group_id": "reading-3",
+      "type": "multiple-choice",
+      "content": "Câu 24: ________",
+      "options": [
+        { "id": "a", "text": "where you could put towards" },
+        { "id": "b", "text": "until you could put towards" },
+        { "id": "c", "text": "after you could put towards" },
+        { "id": "d", "text": "when you could put towards" }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25,
+      "explanation": "Liên từ 'when' mang nghĩa 'trong khi đáng lẽ ra' (when you could put towards...)."
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-r3-q25",
+      "group_id": "reading-3",
+      "type": "multiple-choice",
+      "content": "Câu 25: ________",
+      "options": [
+        { "id": "a", "text": "were expected" },
+        { "id": "b", "text": "is expected" },
+        { "id": "c", "text": "can expected" },
+        { "id": "d", "text": "be expected" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Chủ ngữ số ít 'this event' chia thì hiện tại đơn bị động -> is expected."
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-r3-q26",
+      "group_id": "reading-3",
+      "type": "multiple-choice",
+      "content": "Câu 26: ________",
+      "options": [
+        { "id": "a", "text": "this can be benefited" },
+        { "id": "b", "text": "this can benefit" },
+        { "id": "c", "text": "this can benefited" },
+        { "id": "d", "text": "which can benefit" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Chủ động sau động từ khuyết thiếu: 'can + V-inf' -> this can benefit Brazil."
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-mc-q27",
+      "type": "multiple-choice",
+      "content": "Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful paragraph/letter/conversation.\n\na. Secondly, swimming is an excellent way to keep myself fit and healthy.\nb. Among my favourite sports and hobbies, I like swimming the best for several reasons.\nc. In addition, it helps promote our friendship and solidarity.\nd. Firstly, I think playing in the water could bring great joy. It also helps reduce stress and I always feel refreshed and relaxed after swimming for about half an hour.\ne. Also, it helps build up my muscle strength and prevent many heart and lung diseases.\nf. Finally, besides being a great sport, swimming is also an important survival skill, because without knowing how to swim well, it could be dangerous if there is a flood, or simply if we want to play near bodies of water.",
+      "options": [
+        { "id": "a", "text": "b — d — e — a — c — f" },
+        { "id": "b", "text": "b — c — a — e — d — f" },
+        { "id": "c", "text": "b — e — d — a — c — f" },
+        { "id": "d", "text": "b — a — d — e — c — f" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Trình tự đoạn văn: Mở đoạn (b) -> Lý do 1 (d) -> Lý do 2 (a - e) -> Bổ sung (c) -> Kết đoạn (f)."
+    },
+    {
+      "id": "tieng-anh-giua-ky-1-mc-q28",
+      "type": "multiple-choice",
+      "content": "Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful paragraph.\n\na. Also, we don't have to get dressed well for class.\nb. Moreover, we can be more independent in our learning. Students have more freedom to learn at their own pace and in their own environment.\nc. Firstly, it is convenient and comfortable for students. We don't have to get up early to prepare for school in the morning.\nd. However, online learning still has disadvantages. Learning online is difficult to concentrate. There are many distractions on the Internet. We also can have some bad health problems after learning online.\ne. Online learning has both advantages and disadvantages.",
+      "options": [
+        { "id": "a", "text": "e — a — c — b — d" },
+        { "id": "b", "text": "c — e — a — b — d" },
+        { "id": "c", "text": "c — a — b — d — e" },
+        { "id": "d", "text": "e — c — a — b — d" }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25,
+      "explanation": "Trình tự đoạn văn: Mở đoạn (e) -> Lợi ích 1 (c - a) -> Lợi ích 2 (b) -> Bất lợi (d)."
+    }
+  ]
+}

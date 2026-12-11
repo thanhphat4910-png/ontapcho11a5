@@ -1,0 +1,842 @@
+{
+  "id": "lich-su-giua-ky-1-bai-2",
+  "title": "Đề cương ôn tập giữa kì I môn Lịch sử lớp 11 (Bài 2)",
+  "duration": 45,
+  "questions": [
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q1",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Cuộc cách mạng tư sản nào sau đây đã đánh dấu sự mở rộng của chủ nghĩa tư bản ra ngoài phạm vi châu Âu?",
+      "options": [
+        { "id": "a", "text": "Cách mạng tư sản Pháp." },
+        { "id": "b", "text": "Cách mạng tư sản Anh." },
+        {
+          "id": "c",
+          "text": "Chiến tranh giành độc lập của các thuộc địa Anh ở Bắc Mỹ."
+        },
+        { "id": "d", "text": "Cuộc thống nhất nước Đức." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q2",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Ở châu Âu, sau cách mạng tư sản Anh, quốc gia nào tiếp theo xác lập chủ nghĩa tư bản thông qua cách mạng?",
+      "options": [
+        { "id": "a", "text": "Đức." },
+        { "id": "b", "text": "Pháp." },
+        { "id": "c", "text": "I-ta-li-a." },
+        { "id": "d", "text": "Hà Lan." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q3",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Sự thắng lợi của cuộc cách mạng nào sau đây đã khẳng định sự xác lập của chủ nghĩa tư bản ở các nước I-ta-li-a và Đức?",
+      "options": [
+        { "id": "a", "text": "Cách mạng công nghiệp." },
+        { "id": "b", "text": "Các cuộc đấu tranh thống nhất đất nước." },
+        { "id": "c", "text": "Các cuộc cải cách nông nô." },
+        { "id": "d", "text": "Cuộc Duy tân Minh Trị." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q4",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Cuối thế kỉ XIX - đầu thế kỉ XX, các nước tư bản chuyển sang giai đoạn nào sau đây?",
+      "options": [
+        { "id": "a", "text": "Chủ nghĩa tư bản hiện đại." },
+        { "id": "b", "text": "Chủ nghĩa đế quốc." },
+        { "id": "c", "text": "Chủ nghĩa tư bản tự do cạnh tranh." },
+        { "id": "d", "text": "Thời kì xác lập chủ nghĩa tư bản." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q5",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Theo V. I. Lê-nin, đặc điểm nổi bật của chủ nghĩa tư bản ở giai đoạn sau cùng là sự xuất hiện của",
+      "options": [
+        { "id": "a", "text": "các công trường thủ công." },
+        { "id": "b", "text": "các tổ chức độc quyền." },
+        { "id": "c", "text": "tầng lớp quý tộc mới." },
+        { "id": "d", "text": "các phường hội kinh doanh." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q6",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Hình thức tổ chức độc quyền phổ biến ở nước Mỹ được gọi là gì?",
+      "options": [
+        { "id": "a", "text": "Các-ten (Cartel)." },
+        { "id": "b", "text": "Xanh-đi-ca (Syndicate)." },
+        { "id": "c", "text": "Tơ-rốt (Trust)." },
+        { "id": "d", "text": "Phường hội." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q7",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Cuộc cải cách nào đã đưa Nhật Bản từ một nước phong kiến trở thành nước tư bản chủ nghĩa?",
+      "options": [
+        { "id": "a", "text": "Cách mạng Tân Hợi." },
+        { "id": "b", "text": "Duy tân Minh Trị." },
+        { "id": "c", "text": "Cải cách Ra-ma V." },
+        { "id": "d", "text": "Cuộc vận động Duy tân." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q8",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Cuộc cách mạng nào ở châu Á đã lật đổ triều đại Mãn Thanh, mở đường cho chủ nghĩa tư bản phát triển?",
+      "options": [
+        { "id": "a", "text": "Cách mạng Tân Hợi." },
+        { "id": "b", "text": "Cách mạng tháng Mười." },
+        { "id": "c", "text": "Phong trào Nghĩa Hòa đoàn." },
+        { "id": "d", "text": "Cuộc khởi nghĩa Thái bình Thiên quốc." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q9",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Chủ nghĩa tư bản hiện đại được xác định bắt đầu từ thời điểm nào?",
+      "options": [
+        { "id": "a", "text": "Sau Cách mạng Pháp." },
+        { "id": "b", "text": "Sau Cách mạng công nghiệp." },
+        { "id": "c", "text": "Sau Chiến tranh thế giới thứ hai." },
+        { "id": "d", "text": "Sau khi Liên Xô sụp đổ." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q10",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Một trong những biểu hiện mới của chủ nghĩa tư bản hiện đại là sự kết hợp giữa",
+      "options": [
+        {
+          "id": "a",
+          "text": "sức mạnh kinh tế của tổ chức độc quyền với sức mạnh chính trị của nhà nước."
+        },
+        { "id": "b", "text": "giai cấp tư sản với giai cấp công nhân." },
+        { "id": "c", "text": "các nước tư bản với các nước xã hội chủ nghĩa." },
+        { "id": "d", "text": "kinh tế nông nghiệp với kinh tế công nghiệp." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q11",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Nhóm các quốc gia nào sau đây được coi là diễn đàn kinh tế của các quốc gia tư bản phát triển nhất thế giới?",
+      "options": [
+        { "id": "a", "text": "ASEAN." },
+        { "id": "b", "text": "G7." },
+        { "id": "c", "text": "BRICS." },
+        { "id": "d", "text": "EU." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q12",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Tiềm năng của chủ nghĩa tư bản hiện đại được thể hiện rõ nhất ở lĩnh vực nào dưới đây?",
+      "options": [
+        { "id": "a", "text": "Khoa học - công nghệ." },
+        { "id": "b", "text": "Sản xuất nông nghiệp lạc hậu." },
+        { "id": "c", "text": "Chế độ quân chủ chuyên chế." },
+        { "id": "d", "text": "Nền kinh tế bao cấp." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q13",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Thách thức lớn nhất mà chủ nghĩa tư bản hiện đại đang phải đối mặt trong lĩnh vực kinh tế là",
+      "options": [
+        { "id": "a", "text": "thiếu hụt lao động trình độ cao." },
+        {
+          "id": "b",
+          "text": "các cuộc khủng hoảng tài chính mang tính toàn cầu."
+        },
+        { "id": "c", "text": "sự biến mất của các tổ chức độc quyền." },
+        { "id": "d", "text": "sự dư thừa năng lượng sạch." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q14",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Phong trào \"Chiếm lấy phố Uôn\" nổ ra tại Mỹ nhằm phản đối vấn đề gì?",
+      "options": [
+        { "id": "a", "text": "Chống biến đổi khí hậu." },
+        { "id": "b", "text": "Sự bất bình đẳng và chênh lệch giàu nghèo." },
+        { "id": "c", "text": "Sự phát triển của khoa học kĩ thuật." },
+        { "id": "d", "text": "Các cuộc chiến tranh xâm lược thuộc địa." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q15",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Nội dung nào sau đây phản ánh đúng bản chất của chủ nghĩa đế quốc?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Là sự mở rộng quyền lực thông qua việc xâm chiếm và thống trị các vùng đất khác."
+        },
+        {
+          "id": "b",
+          "text": "Là quá trình các nước tư bản giúp đỡ các nước nghèo phát triển kinh tế."
+        },
+        {
+          "id": "c",
+          "text": "Là việc xây dựng một thế giới hòa bình, không có chiến tranh thuộc địa."
+        },
+        {
+          "id": "d",
+          "text": "Là sự rút lui của các tổ chức độc quyền khỏi thị trường quốc tế."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q16",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Các cuộc cách mạng công nghiệp khẳng định sự thắng lợi của chủ nghĩa tư bản vì đã",
+      "options": [
+        {
+          "id": "a",
+          "text": "tạo ra lực lượng sản xuất đồ sộ, làm thay đổi bộ mặt kinh tế - xã hội."
+        },
+        {
+          "id": "b",
+          "text": "xoá bỏ hoàn toàn mâu thuẫn giữa tư sản và vô sản."
+        },
+        {
+          "id": "c",
+          "text": "giúp các nước tư bản thoát khỏi sự phụ thuộc vào thuộc địa."
+        },
+        {
+          "id": "d",
+          "text": "đưa giai cấp công nhân lên nắm quyền lãnh đạo xã hội."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q17",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Đặc điểm chung của các cuộc cách mạng tư sản ở Mỹ La-tinh trong nửa đầu thế kỉ XIX là gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lật đổ chế độ phong kiến trong nước để thành lập các vương triều."
+        },
+        {
+          "id": "b",
+          "text": "Đấu tranh chống thực dân Tây Ban Nha và Bồ Đào Nha để giành độc lập."
+        },
+        {
+          "id": "c",
+          "text": "Chống lại sự thống trị của các nước đế quốc trẻ như Mỹ và Nhật."
+        },
+        {
+          "id": "d",
+          "text": "Thiết lập chế độ xã hội chủ nghĩa đầu tiên ở khu vực."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q18",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Sự xuất hiện của các tổ chức độc quyền cuối thế kỉ XIX là hệ quả trực tiếp của",
+      "options": [
+        { "id": "a", "text": "sự suy yếu của giai cấp tư sản." },
+        {
+          "id": "b",
+          "text": "quá trình cạnh tranh gay gắt và tích tụ tư bản."
+        },
+        {
+          "id": "c",
+          "text": "sự can thiệp hoàn toàn của nhà nước vào kinh tế."
+        },
+        { "id": "d", "text": "sự đình trệ của cách mạng khoa học kĩ thuật." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q19",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Tại sao nước Anh được mệnh danh là “đế quốc mà Mặt Trời không bao giờ lặn”?",
+      "options": [
+        { "id": "a", "text": "Vì nước Anh nằm ở gần cực Bắc của Trái Đất." },
+        {
+          "id": "b",
+          "text": "Vì hệ thống thuộc địa của Anh trải rộng khắp các châu lục."
+        },
+        {
+          "id": "c",
+          "text": "Vì nước Anh đi đầu trong cuộc cách mạng năng lượng mặt trời."
+        },
+        {
+          "id": "d",
+          "text": "Vì Anh là nước duy nhất có chủ nghĩa tư bản phát triển."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q20",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Điểm khác biệt quan trọng của chủ nghĩa tư bản hiện đại so với chủ nghĩa tư bản thời kì tự do cạnh tranh là",
+      "options": [
+        {
+          "id": "a",
+          "text": "sự biến mất của mâu thuẫn giai cấp trong xã hội."
+        },
+        {
+          "id": "b",
+          "text": "nhà nước tăng cường điều chỉnh và can thiệp vào nền kinh tế."
+        },
+        {
+          "id": "c",
+          "text": "các nước tư bản không còn thực hiện chính sách xâm lược."
+        },
+        {
+          "id": "d",
+          "text": "kinh tế tư nhân bị xoá bỏ hoàn toàn bởi kinh tế nhà nước."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q21",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Nhận định nào sau đây là đúng về tiềm năng của chủ nghĩa tư bản hiện đại?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Đã giải quyết được triệt để mâu thuẫn giữa giàu và nghèo."
+        },
+        {
+          "id": "b",
+          "text": "Có khả năng tự điều chỉnh để tồn tại và phát triển trong bối cảnh mới."
+        },
+        {
+          "id": "c",
+          "text": "Không còn phải đối mặt với bất kì cuộc khủng hoảng nào."
+        },
+        {
+          "id": "d",
+          "text": "Sức sản xuất đã đạt đến giới hạn và không thể phát triển thêm."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q22",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Thách thức về \"vấn đề chính trị, xã hội nan giải\" của chủ nghĩa tư bản Mỹ hiện nay được biểu hiện qua",
+      "options": [
+        { "id": "a", "text": "nạn phân biệt chủng tộc và bạo lực súng đạn." },
+        {
+          "id": "b",
+          "text": "sự thống nhất tuyệt đối giữa các đảng phái chính trị."
+        },
+        {
+          "id": "c",
+          "text": "việc xoá bỏ hoàn toàn các tệ nạn xã hội trong trường học."
+        },
+        {
+          "id": "d",
+          "text": "sự công bằng tuyệt đối trong hưởng thụ phúc lợi xã hội."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q23",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Ý nghĩa quan trọng nhất của cuộc Duy tân Minh Trị đối với Nhật Bản là",
+      "options": [
+        {
+          "id": "a",
+          "text": "đưa Nhật Bản trở thành thuộc địa kiểu mới của Mỹ."
+        },
+        {
+          "id": "b",
+          "text": "giúp Nhật Bản tránh được nguy cơ bị thực dân phương Tây xâm lược."
+        },
+        {
+          "id": "c",
+          "text": "xoá bỏ hoàn toàn giai cấp nông dân trong xã hội Nhật."
+        },
+        {
+          "id": "d",
+          "text": "đưa Nhật Bản trở thành trung tâm của phe xã hội chủ nghĩa."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q24",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Chủ nghĩa tư bản không thể giải quyết triệt để các cuộc khủng hoảng kinh tế vì",
+      "options": [
+        {
+          "id": "a",
+          "text": "bản chất của chủ nghĩa tư bản dựa trên sở hữu tư nhân và sự phát triển tự phát."
+        },
+        {
+          "id": "b",
+          "text": "các nước tư bản thiếu kinh nghiệm trong quản lí kinh tế vĩ mô."
+        },
+        {
+          "id": "c",
+          "text": "trình độ khoa học kĩ thuật của các nước tư bản còn quá thấp."
+        },
+        {
+          "id": "d",
+          "text": "sự cản trở của các nước đang phát triển đối với thị trường toàn cầu."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q25",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Từ kinh nghiệm của cuộc Duy tân Minh Trị (Nhật Bản), các nước đang phát triển có thể rút ra bài học gì trong quá trình công nghiệp hóa hiện nay?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chỉ tập trung phát triển quân sự để đối phó với ngoại xâm."
+        },
+        {
+          "id": "b",
+          "text": "Đóng cửa thị trường để bảo vệ các doanh nghiệp trong nước."
+        },
+        {
+          "id": "c",
+          "text": "Tiến hành cải cách đồng bộ trên nhiều lĩnh vực, chú trọng giáo dục và kĩ thuật."
+        },
+        {
+          "id": "d",
+          "text": "Duy trì nguyên vẹn các thể chế chính trị phong kiến lỗi thời."
+        }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q26",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Việc các nước đế quốc đẩy mạnh xâm lược thuộc địa cuối thế kỉ XIX đã để lại hậu quả lâu dài nào cho các nước Á và châu Phi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Làm cho các nước này sớm trở thành những quốc gia công nghiệp phát triển."
+        },
+        {
+          "id": "b",
+          "text": "Gây ra sự nghèo nàn, lạc hậu và những mâu thuẫn sắc tộc, biên giới kéo dài."
+        },
+        {
+          "id": "c",
+          "text": "Giúp các dân tộc bản địa nhanh chóng tiếp cận với văn minh phương Tây một cách bình đẳng."
+        },
+        {
+          "id": "d",
+          "text": "Xoá bỏ hoàn toàn chế độ phong kiến và thiết lập nền dân chủ hiện đại."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q27",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Nhận định \"1% dân số giàu có sở hữu tài sản bằng 99% dân số còn lại\" trong phong trào \"Chiếm lấy phố Uôn\" cho thấy điều gì về bản chất của chủ nghĩa tư bản?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sự công bằng trong phân phối thành quả kinh tế."
+        },
+        {
+          "id": "b",
+          "text": "Sự bất bình đẳng sâu sắc trong lòng xã hội tư bản."
+        },
+        { "id": "c", "text": "Sự biến mất của giai cấp tư sản độc quyền." },
+        {
+          "id": "d",
+          "text": "Hiệu quả tuyệt đối của mô hình kinh tế thị trường tư bản."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q28",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Sự phát triển nhảy vọt của cách mạng khoa học - công nghệ trong giai đoạn chủ nghĩa tư bản hiện đại có tác động như thế nào đến lực lượng lao động?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Làm giảm nhu cầu về lao động có trình độ chuyên môn cao."
+        },
+        {
+          "id": "b",
+          "text": "Đòi hỏi lực lượng lao động phải không ngừng nâng cao trình độ và kĩ năng."
+        },
+        {
+          "id": "c",
+          "text": "Khiến cho công nhân không còn vai trò gì trong quá trình sản xuất."
+        },
+        {
+          "id": "d",
+          "text": "Giúp xoá bỏ hoàn toàn sự bóc lột sức lao động trong các nhà máy."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q29",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Trước những thách thức về biến đổi khí hậu và an ninh năng lượng, các nước tư bản hiện đại đang có xu hướng",
+      "options": [
+        {
+          "id": "a",
+          "text": "quay trở lại sử dụng hoàn toàn năng lượng hóa thạch để giảm chi phí."
+        },
+        {
+          "id": "b",
+          "text": "tìm kiếm và chuyển đổi sang các nguồn năng lượng xanh, sạch."
+        },
+        {
+          "id": "c",
+          "text": "đình chỉ toàn bộ hoạt động sản xuất công nghiệp để bảo vệ môi trường."
+        },
+        {
+          "id": "d",
+          "text": "bỏ mặc các vấn đề môi trường cho các nước đang phát triển tự giải quyết."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-mc-q30",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Vận dụng hiểu biết về tiềm năng của chủ nghĩa tư bản hiện đại, yếu tố nào sau đây đóng vai trò \"đòn bẩy\" quan trọng nhất cho sự tăng trưởng kinh tế hiện nay?",
+      "options": [
+        { "id": "a", "text": "Việc duy trì các hàng rào thuế quan bảo hộ." },
+        {
+          "id": "b",
+          "text": "Việc ứng dụng thành tựu của cuộc Cách mạng công nghiệp lần thứ tư."
+        },
+        {
+          "id": "c",
+          "text": "Việc tăng cường quân sự hóa nền kinh tế quốc gia."
+        },
+        {
+          "id": "d",
+          "text": "Việc hạn chế sự tự do dịch chuyển của dòng vốn quốc tế."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-tf-q1",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau: “Ở châu Âu, sau Cách mạng tư sản Anh và đặc biệt là Cách mạng tư sản Pháp, chủ nghĩa tư bản từng bước được xác lập. Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mĩ nửa sau thế kỉ XVIII đánh dấu sự mở rộng của chủ nghĩa tư bản ở ngoài châu Âu. Từ thập kỉ 60 của thế kỉ XVIII, cuộc cách mạng công nghiệp bắt đầu từ Anh, sau đó lan ra các nước Pháp, Đức,... đã tạo ra những chuyển biến to lớn về kinh tế – xã hội, làm thay đổi bộ mặt của các nước này và khẳng định sự thắng lợi của chủ nghĩa tư bản. Nửa sau thế kỉ XIX, các cuộc cách mạng tư sản tiếp diễn dưới những hình thức khác nhau và giành được thắng lợi. Sự kiện đấu tranh thống nhất I-ta-li-a và Đức đã dẫn đến sự xác lập chủ nghĩa tư bản rộng khắp ở châu Âu và Bắc Mĩ.” (Đỗ Thanh Bình (chủ biên), Sách giáo khoa Lịch sử 11 bộ Cánh diều, NXB Đại học Sư phạm, 2023, tr 13-14).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Cách mạng công nghiệp bắt đầu từ nước Anh vào nửa sau thế kỉ XVIII.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ mở đầu cho sự xác lập của chủ nghĩa tư bản ngay tại châu Âu.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Cách mạng công nghiệp không chỉ thúc đẩy lực lượng sản xuất phát triển mà còn là nhân tố quyết định khẳng định sự thắng lợi của chế độ tư bản chủ nghĩa.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Sự thành công của các cuộc cách mạng tư sản thời kì này cho thấy chủ nghĩa tư bản là một hệ thống xã hội hoàn hảo và không còn mâu thuẫn giai cấp.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-tf-q2",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau: “Sự phát triển nhanh chóng của chủ nghĩa tư bản kéo theo nhu cầu ngày càng cao về nguyên liệu và nhân công, dẫn đến việc tăng cường chính sách xâm lược, mở rộng thuộc địa. Cuối thế kỉ XIX - đầu thế kỉ XX, các nước tư bản chuyển sang giai đoạn đế quốc chủ nghĩa. Chủ nghĩa đế quốc là hệ quả trực tiếp của quá trình xâm lược thuộc địa nhằm tìm kiếm thị trường, thu lợi nhuận và đầu tư tư bản ở nước ngoài. Trong quá trình xâm lược thuộc địa, các nước đế quốc đã thiết lập hệ thống thuộc địa ở châu Á, châu Phi và khu vực Mĩ La-tinh. Trong số các nước đế quốc, nước Anh được mệnh danh là 'đế quốc mà Mặt Trời không bao giờ lặn' nhờ có hệ thống thuộc địa rộng lớn nhất.” (Vũ Minh Giang (chủ biên), Sách giáo khoa Lịch sử 11 bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2023, tr 13-14).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Cuối thế kỉ XIX - đầu thế kỉ XX, các nước tư bản chuyển sang giai đoạn đế quốc chủ nghĩa.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Nước Đức là quốc gia sở hữu hệ thống thuộc địa rộng lớn nhất thế giới vào năm 1914.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Nhu cầu về thị trường, nguyên liệu và nguồn nhân công là động lực cốt lõi thúc đẩy các nước tư bản đẩy mạnh chính sách xâm lược thuộc địa.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Việc các nước đế quốc thiết lập hệ thống thuộc địa ở châu Á, châu Phi đã giúp các quốc gia này nhanh chóng tiến lên chủ nghĩa tư bản một cách bình đẳng.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-tf-q3",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau: “Ở châu Á, cuộc Duy tân Minh Trị bắt đầu từ năm 1868, đưa Nhật Bản từ một nước phong kiến trở thành nước tư bản chủ nghĩa. Cuộc cải cách này bao gồm những chuyển biến toàn diện trên các lĩnh vực: chính trị, kinh tế, quân sự, văn hoá, xã hội, giáo dục. Cuộc cải cách đã đưa nền kinh tế Nhật Bản phát triển mạnh mẽ trong 30 năm cuối thế kỉ XIX, đồng thời giúp Nhật Bản tránh được nguy cơ bị xâm lược. Ở Trung Quốc, Cách mạng Tân Hợi (1911) do những trí thức cấp tiến và tiểu tư sản lãnh đạo đã lật đổ triều đại Mãn Thanh. Mặc dù cuộc cách mạng này không thực sự thủ tiêu giai cấp phong kiến nhưng đã mở đường cho chủ nghĩa tư bản phát triển ở quốc gia lớn nhất, đông dân nhất châu Á.” (Vũ Minh Giang (chủ biên), Sách giáo khoa Lịch sử 11 bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2023, tr 15).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Cuộc Duy tân Minh Trị ở Nhật Bản bùng nổ vào giữa thế kỉ XX.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Cách mạng Tân Hợi (1911) ở Trung Quốc đã lật đổ triều đại Mãn Thanh, chấm dứt chế độ quân chủ chuyên chế.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Cả Duy tân Minh Trị và Cách mạng Tân Hợi đều góp phần mở đường cho chủ nghĩa tư bản phát triển ở châu Á.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Cải cách Duy tân Minh Trị để lại bài học kinh nghiệm cho Việt Nam về việc chủ động cải cách, hội nhập quốc tế để phát triển kinh tế và bảo vệ độc lập dân tộc.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-tf-q4",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau: “Thời kì xác lập chủ nghĩa tư bản là thời kì tự do cạnh tranh của chủ nghĩa tư bản. Cuối thế kỉ XIX - đầu thế kỉ XX, chủ nghĩa tư bản chuyển sang giai đoạn độc quyền. Trong khoảng 3 thập kỉ, việc sử dụng những nguồn năng lượng mới cùng nhiều thành tựu khoa học - kĩ thuật đã thúc đẩy sự phát triển mạnh mẽ của nền kinh tế. Cùng với sự phát triển kinh tế, quá trình cạnh tranh gay gắt làm cho các xí nghiệp vừa và nhỏ bị phá sản, dẫn đến sự xuất hiện những xí nghiệp khổng lồ và các tổ chức độc quyền. Sự phát triển của các tổ chức độc quyền tạo ra cơ sở cho bước chuyển của chủ nghĩa tư bản từ tự do cạnh tranh sang độc quyền.” (Đỗ Thanh Bình (chủ biên), Sách giáo khoa Lịch sử 11 bộ Cánh diều, NXB Đại học Sư phạm, 2023, tr 16).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Các-ten, xanh-đi-ca, tơ-rốt là các hình thức tiêu biểu của các tổ chức độc quyền.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Giai đoạn xác lập chủ nghĩa tư bản cũng đồng thời là giai đoạn chủ nghĩa tư bản đã bước vào thời kì độc quyền.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Sự tích tụ tư sản sản xuất và sự phá sản của các xí nghiệp vừa và nhỏ dưới tác động của cạnh tranh gay gắt là nguyên nhân dẫn đến sự ra đời các tổ chức độc quyền.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Sự xuất hiện của các tổ chức độc quyền đã xoá bỏ hoàn toàn quy luật cạnh tranh trong nền kinh tế thị trường tư bản chủ nghĩa.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-tf-q5",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau: “Chủ nghĩa tư bản hiện đại là thuật ngữ dùng để chỉ một giai đoạn phát triển của chủ nghĩa tư bản từ sau Chiến tranh thế giới thứ hai đến nay với những biểu hiện mới. Tiêu biểu trong đó là sự kết hợp giữa sức mạnh kinh tế của các tổ chức độc quyền tư nhân với sức mạnh chính trị của nhà nước tư bản. Chủ nghĩa tư bản hiện đại có sức sản xuất phát triển cao trên cơ sở những thành tựu của cách mạng khoa học - công nghệ. Nền sản xuất này đòi hỏi lực lượng lao động phải có trình độ cao để đáp ứng sự phát triển nhảy vọt. Đồng thời, chủ nghĩa tư bản không ngừng điều chỉnh để tồn tại và phát triển trong bối cảnh mới.” (Vũ Minh Giang (chủ biên), Sách giáo khoa Lịch sử 11 bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2023, tr 17).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Chủ nghĩa tư bản hiện đại là thuật ngữ chỉ giai đoạn phát triển của chủ nghĩa tư bản từ sau Chiến tranh thế giới thứ hai đến nay.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Trong giai đoạn hiện đại, nhà nước tư sản hoàn toàn không can thiệp hay kết hợp với các tổ chức độc quyền tư nhân.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Khả năng tự điều chỉnh và ứng dụng khoa học - công nghệ là những yếu tố quan trọng giúp chủ nghĩa tư bản hiện đại tiếp tục tồn tại và phát triển.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Nhờ sự điều chỉnh chính sách, chủ nghĩa tư bản hiện đại đã hoàn toàn xóa bỏ bản chất bóc lột giá trị thặng dư đối với người lao động.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-tf-q6",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau: “Tiềm năng của chủ nghĩa tư bản hiện đại được biểu hiện cụ thể trên các lĩnh vực như kinh tế, khoa học - công nghệ, kinh nghiệm quản lí và khả năng tự điều chỉnh. Chủ nghĩa tư bản có ưu thế trong việc sử dụng những thành tựu của cuộc Cách mạng công nghiệp lần thứ tư để phát triển kinh tế. Các nước tư bản phát triển trở thành trung tâm kinh tế, tài chính, khoa học - công nghệ của thế giới. Những quốc gia này sở hữu quy mô nền kinh tế và thu nhập bình quân đầu người thuộc hàng cao nhất thế giới. Nhóm G7 được sáng lập năm 1976 là một điển hình tiêu biểu cho tập hợp các quốc gia tư bản phát triển nhất thế giới.” (Hà Minh Hồng (chủ biên), Sách giáo khoa Lịch sử 11 bộ Chân trời sáng tạo, NXB Giáo dục Việt Nam, 2023, tr 17-18).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Các nước tư bản phát triển hiện nay đóng vai trò là các trung tâm kinh tế, tài chính lớn của thế giới.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Nhóm G7 là tập hợp các quốc gia đang phát triển thuộc khu vực châu Á và châu Phi.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Trình độ phát triển cao về khoa học - công nghệ và kinh nghiệm quản lý tạo nên sức mạnh kinh tế quan trọng cho chủ nghĩa tư bản hiện đại.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Việt Nam hoàn toàn có thể chủ động tiếp thu, học hỏi các kinh nghiệm quản lý công nghiệp hóa, hiện đại hóa từ các nước tư bản phát triển để đẩy mạnh...",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-tf-q7",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn tư liệu sau: “Chủ nghĩa tư bản hiện đại đang phải đối mặt với nhiều thách thức to lớn và khó giải quyết. Thứ nhất, chủ nghĩa tư bản khó có thể giải quyết dứt điểm những cuộc khủng hoảng kinh tế, tài chính mang tính toàn cầu. Từ cuộc khủng hoảng dầu mỏ năm 1973 đến nay, các nước tư bản phát triển đã chú trọng tìm kiếm các nguồn năng lượng mới, xanh và sạch. Tuy nhiên, quá trình chuyển đổi năng lượng diễn ra chậm chạp và sự phụ thuộc vào dầu mỏ vẫn còn rất lớn. Khủng hoảng năng lượng tiếp tục gây ra nhiều tác động tiêu cực như lạm phát cao, suy thoái kinh tế và ô nhiễm môi trường nghiêm trọng.” (Vũ Minh Giang (chủ biên), Sách giáo khoa Lịch sử 11 bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2023, tr 18).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Khủng hoảng năng lượng và ô nhiễm môi trường là những thách thức mà các nước tư bản đang phải đối mặt.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Cuộc khủng hoảng dầu mỏ năm 1973 đã giúp các nước tư bản chấm dứt hoàn toàn sự phụ thuộc vào nguồn năng lượng hóa thạch.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Các cuộc khủng hoảng kinh tế, tài chính mang tính toàn cầu bắt nguồn từ những mâu thuẫn nội tại vốn có của phương thức sản xuất tư bản chủ nghĩa.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Các vấn đề an ninh phi truyền thống như biến đổi khí hậu hay khủng hoảng năng lượng chỉ có thể giải quyết hiệu quả thông qua sự hợp tác quốc tế rộng rãi, không phân biệt chế độ chính trị.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-2-tf-q8",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau: “Bên cạnh các thách thức kinh tế, chủ nghĩa tư bản hiện đại còn đối mặt với những vấn đề chính trị, xã hội nan giải. Sự chênh lệch giàu nghèo ngày càng gia tăng làm sâu sắc thêm tình trạng bất bình đẳng xã hội. Phong trào 'Chiếm lấy phố Uôn' (Occupy Wall Street) xuất hiện ở Mĩ vào đầu năm 2011 với khẩu hiệu '99% chống lại 1%'. Tên gọi này phản ánh thực trạng 1% dân số Mĩ giàu có nắm giữ lượng tài sản bằng cả 99% dân số cộng lại. Chỉ sau một thời gian ngắn, phong trào này đã nhanh chóng lan rộng sang nhiều bang ở Mĩ và hàng trăm thành phố ở các nước tư bản khác.” (Đỗ Thanh Bình (chủ biên), Sách giáo khoa Lịch sử 11 bộ Cánh diều, NXB Đại học Sư phạm, 2023, tr 19).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Phong trào \"Chiếm lấy phố Uôn\" bùng nổ tại Mỹ vào đầu năm 2011.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Khẩu hiệu \"99% chống lại 1%\" thể hiện sự bình đẳng tuyệt đối về mặt kinh tế giữa các tầng lớp trong xã hội Mỹ.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Sự bùng nổ và lan rộng của phong trào \"Chiếm lấy phố Uôn\" chứng tỏ mâu thuẫn giai cấp và tình trạng phân hóa giàu nghèo trong xã hội tư bản ngày càng sâu sắc.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Sự xuất hiện của phong trào \"Chiếm lấy phố Uôn\" là dấu hiệu cho thấy chủ nghĩa tư bản hiện đại đã hoàn toàn diệt vong và không còn khả năng tự điều chỉnh.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    }
+  ]
+}

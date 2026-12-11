@@ -1,0 +1,3062 @@
+{
+  "id": "hoa-hoc-on-tap-chuong-2",
+  "title": "Đề cương ôn tập Hoá học 11 - Chương 2: Nitrogen và Sulfur",
+  "duration": 45,
+  "questions": [
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q1",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cấu hình electron của nguyên tử nitrogen ($Z = 7$) là",
+      "options": [
+        { "id": "a", "text": "$1s^2 2s^2 2p^3$" },
+        { "id": "b", "text": "$1s^2 2s^2 2p^4$" },
+        { "id": "c", "text": "$1s^2 2s^2 2p^2$" },
+        { "id": "d", "text": "$1s^2 2s^2 2p^5$" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q2",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong phân tử $N_2$, hai nguyên tử nitrogen liên kết với nhau bằng",
+      "options": [
+        { "id": "a", "text": "một liên kết đơn." },
+        { "id": "b", "text": "một liên kết đôi." },
+        {
+          "id": "c",
+          "text": "một liên kết ba, gồm 1 liên kết $\\sigma$ và 2 liên kết $\\pi$."
+        },
+        { "id": "d", "text": "liên kết ion." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q3",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nguyên nhân chính khiến khí $N_2$ khá trơ về mặt hóa học ở nhiệt độ thường là do",
+      "options": [
+        { "id": "a", "text": "$N_2$ không tan trong nước." },
+        {
+          "id": "b",
+          "text": "phân tử $N_2$ có liên kết ba bền vững, năng lượng liên kết lớn, khó bị phá vỡ ở điều kiện thường."
+        },
+        { "id": "c", "text": "nitrogen có độ âm điện nhỏ." },
+        { "id": "d", "text": "$N_2$ là khí nhẹ hơn không khí." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q4",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong không khí, nitrogen chiếm khoảng",
+      "options": [
+        { "id": "a", "text": "21% thể tích." },
+        { "id": "b", "text": "78% thể tích." },
+        { "id": "c", "text": "1% thể tích." },
+        { "id": "d", "text": "50% thể tích." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q5",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khí nitrogen có tính chất vật lí nào sau đây?",
+      "options": [
+        { "id": "a", "text": "Màu vàng lục, mùi hắc, độc." },
+        {
+          "id": "b",
+          "text": "Không màu, không mùi, không vị, hóa lỏng ở nhiệt độ rất thấp ($-196^\\circ C$)."
+        },
+        { "id": "c", "text": "Màu nâu đỏ, tan tốt trong nước." },
+        { "id": "d", "text": "Màu trắng, dễ cháy trong không khí." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q6",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong phân tử $N_2$, số oxi hóa của nitrogen là",
+      "options": [
+        { "id": "a", "text": "$-3$." },
+        { "id": "b", "text": "$0$." },
+        { "id": "c", "text": "$+5$." },
+        { "id": "d", "text": "$+3$." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q7",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ứng dụng nào sau đây <b>không</b> đúng với nitrogen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nitrogen lỏng dùng để bảo quản mẫu vật sinh học ở nhiệt độ rất thấp."
+        },
+        {
+          "id": "b",
+          "text": "Khí nitrogen dùng tạo môi trường trơ, chống oxi hóa trong bảo quản thực phẩm, linh kiện điện tử."
+        },
+        {
+          "id": "c",
+          "text": "Nitrogen là nguyên liệu chính để tổng hợp ammonia trong công nghiệp."
+        },
+        {
+          "id": "d",
+          "text": "Nitrogen được dùng làm nhiên liệu đốt cháy tỏa nhiệt trong động cơ."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q8",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ở nhiệt độ rất cao (như trong tia lửa điện hoặc sấm sét), nitrogen phản ứng với oxygen theo phương trình",
+      "options": [
+        { "id": "a", "text": "$N_2 + O_2 \\rightarrow N_2O_5$" },
+        { "id": "b", "text": "$N_2(g) + O_2(g) \\rightleftharpoons 2NO(g)$" },
+        { "id": "c", "text": "$2N_2 + O_2 \\rightarrow 2N_2O$" },
+        { "id": "d", "text": "$N_2 + 2O_2 \\rightarrow 2NO_2$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q9",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong phản ứng $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$, nitrogen đóng vai trò là",
+      "options": [
+        { "id": "a", "text": "chất khử, vì số oxi hóa N tăng từ 0 lên $+3$." },
+        {
+          "id": "b",
+          "text": "chất oxi hóa, vì số oxi hóa N giảm từ 0 xuống $-3$."
+        },
+        { "id": "c", "text": "vừa là chất khử vừa là chất oxi hóa." },
+        { "id": "d", "text": "không thay đổi số oxi hóa." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q10",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ở nhiệt độ thường, kim loại lithium (Li) có thể phản ứng trực tiếp với khí $N_2$ tạo lithium nitride theo phương trình",
+      "options": [
+        { "id": "a", "text": "$6Li + N_2 \\rightarrow 2Li_3N$" },
+        { "id": "b", "text": "$2Li + N_2 \\rightarrow 2LiN$" },
+        { "id": "c", "text": "$3Li + N_2 \\rightarrow Li_3N_2$" },
+        { "id": "d", "text": "$Li + N_2 \\rightarrow LiN_2$" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q11",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong phản ứng $N_2(g) + O_2(g) \\rightleftharpoons 2NO(g)$, nitrogen đóng vai trò là",
+      "options": [
+        { "id": "a", "text": "chất oxi hóa, vì số oxi hóa giảm." },
+        { "id": "b", "text": "chất khử, vì số oxi hóa N tăng từ 0 lên $+2$." },
+        { "id": "c", "text": "không thay đổi số oxi hóa." },
+        { "id": "d", "text": "vừa oxi hóa vừa khử chính nó." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q12",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong tự nhiên, một phần nitrogen từ khí quyển được chuyển hóa thành hợp chất chứa nitrogen mà cây trồng có thể hấp thụ (quá trình cố định đạm) nhờ",
+      "options": [
+        { "id": "a", "text": "chỉ duy nhất phản ứng cháy trong công nghiệp." },
+        {
+          "id": "b",
+          "text": "vi khuẩn cố định đạm sống trong đất, ở rễ cây họ đậu và hiện tượng sấm sét trong khí quyển."
+        },
+        {
+          "id": "c",
+          "text": "$N_2$ tự chuyển hóa mà không cần điều kiện nào."
+        },
+        { "id": "d", "text": "quá trình quang hợp của thực vật." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q13",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Những cơn giông kèm sấm sét cung cấp năng lượng rất lớn, đủ để phá vỡ liên kết ba bền vững trong phân tử $N_2$, khởi đầu cho quá trình cố định đạm tự nhiên: $N_2$ hóa hợp với $O_2$ trong không khí, sản phẩm sau đó tiếp tục bị oxi hóa và hòa tan vào nước mưa, cung cấp một phần đạm cho đất. Sản phẩm đầu tiên tạo thành trực tiếp từ $N_2$ và $O_2$ trong quá trình này là",
+      "options": [
+        { "id": "a", "text": "$NH_3$" },
+        { "id": "b", "text": "$NO$" },
+        { "id": "c", "text": "$N_2O_5$" },
+        { "id": "d", "text": "$HNO_3$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q14",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong công nghiệp thực phẩm, khí nitrogen thường được bơm vào bên trong bao bì các sản phẩm như khoai tây chiên, hạt điều rang... thay thế không khí. Mục đích chính của việc này là",
+      "options": [
+        {
+          "id": "a",
+          "text": "làm tăng khối lượng sản phẩm để bán được giá cao hơn."
+        },
+        {
+          "id": "b",
+          "text": "$N_2$ trơ về mặt hóa học, hạn chế phản ứng oxi hóa chất béo trong thực phẩm bởi oxygen, giúp bảo quản lâu hơn, đồng thời giữ bao bì căng phồng chống dập vỡ sản phẩm."
+        },
+        { "id": "c", "text": "$N_2$ có mùi thơm giúp tăng hương vị sản phẩm." },
+        {
+          "id": "d",
+          "text": "$N_2$ có tính khử mạnh nên tiêu diệt vi khuẩn có hại."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q15",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nitrogen lỏng có nhiệt độ sôi rất thấp ($-196^\\circ C$ ở áp suất thường) nên được sử dụng phổ biến trong y học, sinh học để bảo quản mẫu vật (tế bào gốc, tinh trùng, phôi...) trong thời gian dài. Nguyên nhân chính giúp nitrogen lỏng phù hợp cho mục đích này là",
+      "options": [
+        { "id": "a", "text": "nitrogen lỏng có giá thành rất rẻ." },
+        {
+          "id": "b",
+          "text": "nhiệt độ cực thấp ức chế gần như hoàn toàn hoạt động trao đổi chất, phân hủy sinh học của mẫu vật, đồng thời $N_2$ trơ về hóa học nên không phản ứng làm hỏng mẫu."
+        },
+        { "id": "c", "text": "nitrogen lỏng có màu để dễ quan sát mẫu vật." },
+        {
+          "id": "d",
+          "text": "nitrogen lỏng có tính acid mạnh giúp khử trùng mẫu vật."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q16",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một bình chứa hỗn hợp khí có thể tích 20 lít gồm $N_2$ và $O_2$ theo tỉ lệ thể tích gần đúng $4 : 1$ (mô phỏng thành phần không khí). Tính thể tích khí $N_2$ có trong bình.",
+      "options": [
+        { "id": "a", "text": "16 lít" },
+        { "id": "b", "text": "4 lít" },
+        { "id": "c", "text": "15,6 lít" },
+        { "id": "d", "text": "5 lít" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$V_{N_2} = 20 \\times \\frac{4}{5} = 16$ lít."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q17",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong một thí nghiệm mô phỏng phản ứng tổng hợp ammonia trong công nghiệp, người ta cho 5 mol $N_2$ và 15 mol $H_2$ (đúng tỉ lệ hệ số phản ứng) vào bình kín ở điều kiện thích hợp có xúc tác Fe. Biết hiệu suất phản ứng đạt 60% (tính theo $N_2$). Tính khối lượng $NH_3$ thu được.",
+      "options": [
+        { "id": "a", "text": "102 gam" },
+        { "id": "b", "text": "170 gam" },
+        { "id": "c", "text": "84 gam" },
+        { "id": "d", "text": "51 gam" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$n_{N_2}$ phản ứng $= 5 \\times 60\\% = 3$ mol $\\Rightarrow n_{NH_3} = 6$ mol $\\Rightarrow m = 6 \\times 17 = 102$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q18",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đốt cháy hoàn toàn một mẫu magnesium (Mg) trong bình chứa khí $N_2$ dư, thu được magnesium nitride ($Mg_3N_2$) theo phương trình $3Mg + N_2 \\rightarrow Mg_3N_2$. Dùng 7,2 gam Mg phản ứng vừa đủ với khí $N_2$, tính khối lượng $Mg_3N_2$ thu được (giả sử hiệu suất phản ứng đạt 100%).",
+      "options": [
+        { "id": "a", "text": "10 gam" },
+        { "id": "b", "text": "15 gam" },
+        { "id": "c", "text": "20 gam" },
+        { "id": "d", "text": "5 gam" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$n_{Mg} = \\frac{7,2}{24} = 0,3$ mol $\\Rightarrow n_{Mg_3N_2} = 0,1$ mol $\\Rightarrow m = 0,1 \\times 100 = 10$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q19",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong phân tử $NH_3$, nguyên tử nitrogen có số oxi hóa là",
+      "options": [
+        { "id": "a", "text": "$-3$" },
+        { "id": "b", "text": "$0$" },
+        { "id": "c", "text": "$+3$" },
+        { "id": "d", "text": "$+5$" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q20",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phân tử $NH_3$ có dạng hình học là",
+      "options": [
+        { "id": "a", "text": "tam giác phẳng." },
+        {
+          "id": "b",
+          "text": "chóp tam giác (tháp tam giác), do N còn một cặp electron chưa liên kết."
+        },
+        { "id": "c", "text": "đường thẳng." },
+        { "id": "d", "text": "tứ diện đều." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q21",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khí ammonia ($NH_3$) có tính chất vật lí nào sau đây?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Không màu, mùi khai xốc, tan rất nhiều trong nước."
+        },
+        { "id": "b", "text": "Màu vàng lục, mùi hắc, ít tan trong nước." },
+        { "id": "c", "text": "Không màu, không mùi, không tan trong nước." },
+        { "id": "d", "text": "Màu nâu đỏ, độc, nặng hơn không khí nhiều lần." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q22",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong nước, ammonia thể hiện tính chất của một",
+      "options": [
+        { "id": "a", "text": "acid mạnh." },
+        { "id": "b", "text": "acid yếu." },
+        {
+          "id": "c",
+          "text": "base yếu, theo cân bằng $NH_3 + H_2O \\rightleftharpoons NH_4^+ + OH^-$."
+        },
+        { "id": "d", "text": "chất trung tính, không phản ứng với nước." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q23",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Muối ammonium là hợp chất chứa cation $NH_4^+$. Tính chất chung của các muối ammonium là",
+      "options": [
+        { "id": "a", "text": "hầu hết đều không tan trong nước." },
+        {
+          "id": "b",
+          "text": "đều tan tốt trong nước, khi tan điện li hoàn toàn thành ion."
+        },
+        { "id": "c", "text": "đều có màu đặc trưng riêng." },
+        {
+          "id": "d",
+          "text": "đều bền với nhiệt, không bị phân hủy khi đun nóng."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q24",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đặc điểm chung của các muối ammonium khi bị đun nóng là",
+      "options": [
+        {
+          "id": "a",
+          "text": "rất bền, không bị phân hủy dù ở nhiệt độ rất cao."
+        },
+        { "id": "b", "text": "kém bền nhiệt, dễ bị phân hủy khi đun nóng." },
+        { "id": "c", "text": "chuyển thành kim loại ammonium." },
+        { "id": "d", "text": "không có hiện tượng gì xảy ra." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q25",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ứng dụng nào sau đây <b>không</b> phải của ammonia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sản xuất phân đạm (ammonium nitrate, ammonium sulfate...)."
+        },
+        { "id": "b", "text": "Nguyên liệu sản xuất nitric acid ($HNO_3$)." },
+        {
+          "id": "c",
+          "text": "Dùng làm chất làm lạnh (chất sinh hàn) trong công nghiệp."
+        },
+        {
+          "id": "d",
+          "text": "Dùng làm nhiên liệu đốt cháy chính trong động cơ ô tô phổ thông."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q26",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi cho khí $NH_3$ tiếp xúc gần với khí $HCl$, hiện tượng quan sát được là",
+      "options": [
+        {
+          "id": "a",
+          "text": "xuất hiện khói trắng do phản ứng $NH_3(g) + HCl(g) \\rightarrow NH_4Cl(s)$."
+        },
+        { "id": "b", "text": "không có hiện tượng gì." },
+        { "id": "c", "text": "hai khí phản ứng nổ mạnh." },
+        { "id": "d", "text": "xuất hiện kết tủa màu vàng." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q27",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Để nhận biết ion $NH_4^+$ trong dung dịch, người ta thường",
+      "options": [
+        {
+          "id": "a",
+          "text": "cho tác dụng với dung dịch $AgNO_3$, quan sát kết tủa."
+        },
+        {
+          "id": "b",
+          "text": "cho tác dụng với dung dịch kiềm (như $NaOH$), đun nhẹ; nếu có khí mùi khai thoát ra làm xanh quỳ tím ẩm thì có ion $NH_4^+$."
+        },
+        {
+          "id": "c",
+          "text": "cho tác dụng với dung dịch $BaCl_2$, quan sát kết tủa trắng."
+        },
+        { "id": "d", "text": "đun nóng trực tiếp, quan sát màu ngọn lửa." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q28",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong phản ứng đốt cháy $NH_3$ có xúc tác Pt: $4NH_3 + 5O_2 \\xrightarrow{xt, t^\\circ} 4NO + 6H_2O$, ammonia đóng vai trò là",
+      "options": [
+        { "id": "a", "text": "chất oxi hóa, vì N nhận electron." },
+        {
+          "id": "b",
+          "text": "chất khử, vì số oxi hóa N tăng từ $-3$ lên $+2$."
+        },
+        { "id": "c", "text": "không thay đổi số oxi hóa." },
+        {
+          "id": "d",
+          "text": "chất tạo môi trường, không tham gia phản ứng oxi hóa – khử."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q29",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "So với nước, tính base của ammonia",
+      "options": [
+        { "id": "a", "text": "yếu hơn nhiều vì $NH_3$ không có nhóm $-OH$." },
+        {
+          "id": "b",
+          "text": "mạnh hơn, vì nguyên tử N trong $NH_3$ có khả năng nhận proton ($H^+$) tốt hơn oxygen trong nước."
+        },
+        { "id": "c", "text": "bằng nhau vì cả hai đều là base yếu." },
+        { "id": "d", "text": "không so sánh được vì $NH_3$ không phải base." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q30",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi đun nóng, muối ammonium chloride ($NH_4Cl$) bị phân hủy theo phương trình",
+      "options": [
+        {
+          "id": "a",
+          "text": "$NH_4Cl \\xrightarrow{t^\\circ} NH_3 + HCl$ (dễ thăng hoa, hai khí tái kết hợp khi gặp lạnh)."
+        },
+        {
+          "id": "b",
+          "text": "$NH_4Cl \\xrightarrow{t^\\circ} N_2 + 2HCl + H_2$"
+        },
+        {
+          "id": "c",
+          "text": "$NH_4Cl \\xrightarrow{t^\\circ} NH_3 + Cl_2 + H_2$"
+        },
+        { "id": "d", "text": "$NH_4Cl$ không bị phân hủy khi đun nóng." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q31",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong công nghiệp chế biến thực phẩm và các kho lạnh lớn (kho đông lạnh thủy sản, kho bảo quản nông sản), ammonia lỏng thường được dùng làm chất sinh hàn thay vì các hợp chất CFC. Ưu điểm chính khiến $NH_3$ được lựa chọn trong hệ thống làm lạnh công nghiệp là",
+      "options": [
+        {
+          "id": "a",
+          "text": "$NH_3$ có nhiệt bay hơi lớn, hiệu suất làm lạnh cao, giá thành rẻ, không gây hại tầng ozone như CFC."
+        },
+        {
+          "id": "b",
+          "text": "$NH_3$ không độc, có thể hít trực tiếp mà không gây nguy hiểm."
+        },
+        { "id": "c", "text": "$NH_3$ có màu sắc đẹp giúp dễ phát hiện rò rỉ." },
+        {
+          "id": "d",
+          "text": "$NH_3$ có khối lượng riêng lớn hơn nhiều so với không khí nên luôn an toàn."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q32",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong nông nghiệp, phân đạm ammonium sulfate ($(NH_4)_2SO_4$) được bón cho cây trồng để cung cấp nguyên tố nitrogen. Trong đất, ion $NH_4^+$ có thể chuyển hóa thành dạng nitrate nhờ vi khuẩn nitrate hóa. Việc bón phân đạm ammonium liên tục với lượng lớn, không hợp lý có thể gây ra tác hại nào sau đây?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Làm đất kiềm hóa mạnh do $NH_4^+$ có tính base rất mạnh."
+        },
+        {
+          "id": "b",
+          "text": "Làm đất bị chua hóa dần do quá trình nitrate hóa sinh ra $H^+$, đồng thời gây ô nhiễm nguồn nước do dư thừa nitrate."
+        },
+        {
+          "id": "c",
+          "text": "Không gây ảnh hưởng gì đến môi trường đất và nước."
+        },
+        {
+          "id": "d",
+          "text": "Làm giảm hoàn toàn khả năng sinh trưởng của mọi loại cây trồng."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q33",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Bột nở dùng trong làm bánh đôi khi chứa ammonium hydrogencarbonate ($NH_4HCO_3$). Khi nướng bánh ở nhiệt độ cao, muối này bị phân hủy: $NH_4HCO_3 \\xrightarrow{t^\\circ} NH_3 + CO_2 + H_2O$, các khí sinh ra giúp bột bánh nở xốp. Việc sử dụng $NH_4HCO_3$ (thay vì baking soda $NaHCO_3$) trong một số loại bánh truyền thống có ưu điểm là",
+      "options": [
+        {
+          "id": "a",
+          "text": "phân hủy hoàn toàn thành các chất khí bay hơi hết, không để lại dư vị muối kiềm trong bánh sau khi nướng."
+        },
+        {
+          "id": "b",
+          "text": "làm bánh có màu vàng đẹp hơn nhờ phản ứng tạo màu đặc trưng."
+        },
+        { "id": "c", "text": "có tính acid mạnh giúp bảo quản bánh lâu hơn." },
+        { "id": "d", "text": "không sinh khí nên bánh không bị nở phồng." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q34",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho 200 mL dung dịch $NH_3$ 1 mol/L tác dụng vừa đủ với dung dịch $HCl$, thu được dung dịch chứa muối ammonium chloride. Tính khối lượng $NH_4Cl$ thu được (giả sử phản ứng xảy ra hoàn toàn).",
+      "options": [
+        { "id": "a", "text": "10,7 gam" },
+        { "id": "b", "text": "5,35 gam" },
+        { "id": "c", "text": "21,4 gam" },
+        { "id": "d", "text": "16,05 gam" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$n_{NH_3} = 0,2 \\times 1 = 0,2$ mol $\\Rightarrow n_{NH_4Cl} = 0,2$ mol $\\Rightarrow m = 0,2 \\times 53,5 = 10,7$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q35",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho 5 mol $NH_3$ phản ứng với oxygen dư (xúc tác Pt) theo phương trình $4NH_3 + 5O_2 \\xrightarrow{xt, t^\\circ} 4NO + 6H_2O$, biết hiệu suất phản ứng đạt 80%. Tính thể tích khí NO thu được, đo ở điều kiện chuẩn (1 mol khí chiếm 24,79 lít).",
+      "options": [
+        { "id": "a", "text": "99,16 lít" },
+        { "id": "b", "text": "123,95 lít" },
+        { "id": "c", "text": "79,33 lít" },
+        { "id": "d", "text": "24,79 lít" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$n_{NO} = 5 \\times 80\\% = 4$ mol $\\Rightarrow V = 4 \\times 24,79 = 99,16$ lít."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q36",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nhiệt phân hoàn toàn 16 gam muối ammonium nitrate ($NH_4NO_3$) theo phương trình $NH_4NO_3 \\xrightarrow{t^\\circ} N_2O + 2H_2O$. Tính thể tích khí $N_2O$ thu được, đo ở điều kiện chuẩn (1 mol khí chiếm 24,79 lít).",
+      "options": [
+        { "id": "a", "text": "4,958 lít" },
+        { "id": "b", "text": "2,479 lít" },
+        { "id": "c", "text": "9,916 lít" },
+        { "id": "d", "text": "24,79 lít" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$n_{NH_4NO_3} = \\frac{16}{80} = 0,2$ mol $\\Rightarrow n_{N_2O} = 0,2$ mol $\\Rightarrow V = 0,2 \\times 24,79 = 4,958$ lít."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q37",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nitrogen monoxide (NO) là khí",
+      "options": [
+        { "id": "a", "text": "màu nâu đỏ, độc." },
+        {
+          "id": "b",
+          "text": "không màu, hóa nâu trong không khí do phản ứng với oxygen."
+        },
+        { "id": "c", "text": "màu vàng lục, mùi hắc." },
+        { "id": "d", "text": "không màu và không phản ứng với oxygen." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q38",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nitrogen dioxide ($NO_2$) là khí",
+      "options": [
+        { "id": "a", "text": "không màu, không mùi." },
+        { "id": "b", "text": "màu nâu đỏ, mùi hắc, độc." },
+        { "id": "c", "text": "màu vàng lục, không độc." },
+        { "id": "d", "text": "màu trắng, dễ cháy." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q39",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nguồn phát sinh các oxide của nitrogen ($NO_x$) gồm",
+      "options": [
+        { "id": "a", "text": "chỉ có nguồn tự nhiên như núi lửa, sấm sét." },
+        {
+          "id": "b",
+          "text": "chỉ có nguồn nhân tạo như khí thải động cơ, nhà máy nhiệt điện."
+        },
+        {
+          "id": "c",
+          "text": "cả nguồn tự nhiên (sấm sét, núi lửa, cháy rừng) và nguồn nhân tạo (khí thải động cơ, nhà máy nhiệt điện, đốt nhiên liệu hóa thạch)."
+        },
+        {
+          "id": "d",
+          "text": "$NO_x$ không tồn tại trong tự nhiên, chỉ sinh ra từ hoạt động công nghiệp."
+        }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q40",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nitric acid ($HNO_3$) tinh khiết là chất lỏng",
+      "options": [
+        { "id": "a", "text": "có màu vàng đặc trưng, không tan trong nước." },
+        {
+          "id": "b",
+          "text": "không màu, tan vô hạn trong nước, dễ bị phân hủy một phần dưới ánh sáng tạo $NO_2$ làm dung dịch ngả màu vàng."
+        },
+        {
+          "id": "c",
+          "text": "có màu xanh lam, chỉ tan trong dung môi hữu cơ."
+        },
+        { "id": "d", "text": "ở thể rắn tại nhiệt độ thường." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q41",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong nước, nitric acid là",
+      "options": [
+        { "id": "a", "text": "một acid yếu, điện li không hoàn toàn." },
+        {
+          "id": "b",
+          "text": "một acid mạnh, điện li hoàn toàn thành $H^+$ và $NO_3^-$."
+        },
+        { "id": "c", "text": "một base mạnh." },
+        { "id": "d", "text": "một chất không điện li." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q42",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tính chất hóa học đặc trưng, nổi bật của nitric acid là",
+      "options": [
+        { "id": "a", "text": "tính khử mạnh." },
+        { "id": "b", "text": "tính acid mạnh và tính oxi hóa mạnh." },
+        { "id": "c", "text": "tính base mạnh." },
+        { "id": "d", "text": "hoàn toàn trơ về mặt hóa học." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q43",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hầu hết các muối nitrate",
+      "options": [
+        { "id": "a", "text": "không tan trong nước." },
+        { "id": "b", "text": "tan tốt trong nước, là chất điện li mạnh." },
+        { "id": "c", "text": "chỉ tan trong dung môi hữu cơ." },
+        { "id": "d", "text": "đều có màu đặc trưng." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q44",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khí NO khi tiếp xúc với không khí (có oxygen) sẽ nhanh chóng chuyển sang màu nâu đỏ theo phản ứng",
+      "options": [
+        { "id": "a", "text": "$2NO + O_2 \\rightarrow 2NO_2$" },
+        { "id": "b", "text": "$NO + O_2 \\rightarrow NO_3$" },
+        { "id": "c", "text": "$4NO + O_2 \\rightarrow 2N_2O_3$" },
+        { "id": "d", "text": "NO không phản ứng với oxygen ở nhiệt độ thường." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q45",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi cho kim loại (như Cu) tác dụng với dung dịch $HNO_3$, sản phẩm khử của $N^{+5}$ tạo thành",
+      "options": [
+        {
+          "id": "a",
+          "text": "luôn là khí $H_2$, giống phản ứng với acid thông thường."
+        },
+        {
+          "id": "b",
+          "text": "là NO, $NO_2$ hoặc các sản phẩm khử khác của nitrogen (không phải $H_2$), tùy vào nồng độ acid và độ hoạt động kim loại."
+        },
+        {
+          "id": "c",
+          "text": "luôn luôn là khí $N_2$ duy nhất trong mọi trường hợp."
+        },
+        { "id": "d", "text": "không có sản phẩm khử nào được tạo thành." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q46",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ở nhiệt độ thường, $HNO_3$ đặc, nguội",
+      "options": [
+        {
+          "id": "a",
+          "text": "phản ứng mãnh liệt với Al, Fe, Cr, giải phóng khí $NO_2$."
+        },
+        {
+          "id": "b",
+          "text": "thụ động hóa (không phản ứng) với Al, Fe, Cr do tạo lớp oxide bền bảo vệ bề mặt kim loại."
+        },
+        { "id": "c", "text": "không phản ứng với bất kì kim loại nào." },
+        { "id": "d", "text": "chỉ phản ứng với các kim loại quý như Au, Pt." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q47",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi nhiệt phân muối nitrate của kim loại hoạt động trung bình (đứng từ Mg đến Cu trong dãy hoạt động, như $Cu(NO_3)_2$), sản phẩm thường là",
+      "options": [
+        { "id": "a", "text": "muối nitrite $+ O_2$" },
+        { "id": "b", "text": "oxide kim loại $+ NO_2 + O_2$" },
+        { "id": "c", "text": "kim loại $+ NO_2 + O_2$" },
+        { "id": "d", "text": "muối nitrate không bị nhiệt phân." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q48",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Để nhận biết ion $NO_3^-$ trong dung dịch, người ta thường cho tác dụng với",
+      "options": [
+        { "id": "a", "text": "dung dịch $AgNO_3$, quan sát kết tủa trắng." },
+        {
+          "id": "b",
+          "text": "bột đồng (Cu) và dung dịch $H_2SO_4$ loãng, đun nóng; nếu có khí không màu hóa nâu trong không khí thoát ra thì có ion $NO_3^-$."
+        },
+        { "id": "c", "text": "dung dịch $BaCl_2$, quan sát kết tủa trắng." },
+        { "id": "d", "text": "quỳ tím, quan sát sự đổi màu." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q49",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khí thải từ động cơ đốt trong của phương tiện giao thông và các nhà máy nhiệt điện chứa một lượng đáng kể khí $NO_x$. Trong khí quyển, $NO_x$ có thể phản ứng với hơi nước và oxygen tạo thành nitric acid, hòa vào các hạt mưa, gây ra hiện tượng nào sau đây?",
+      "options": [
+        { "id": "a", "text": "Hiệu ứng nhà kính." },
+        {
+          "id": "b",
+          "text": "Mưa acid, gây hại cho cây trồng, công trình xây dựng và các hệ sinh thái nước ngọt."
+        },
+        { "id": "c", "text": "Suy giảm tầng ozone." },
+        { "id": "d", "text": "Hiện tượng phú dưỡng ở các sông hồ." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q50",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ở các đô thị lớn có mật độ phương tiện giao thông cao, dưới tác dụng ánh sáng mặt trời, các khí $NO_x$ và hydrocarbon trong khí thải có thể phản ứng tạo thành hỗn hợp chất ô nhiễm thứ cấp (trong đó có ozone tầng thấp), gọi là hiện tượng",
+      "options": [
+        { "id": "a", "text": "mưa acid." },
+        {
+          "id": "b",
+          "text": "sương mù quang hóa (photochemical smog), gây hại cho hệ hô hấp con người."
+        },
+        { "id": "c", "text": "hiệu ứng nhà kính." },
+        { "id": "d", "text": "thủng tầng ozone." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q51",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nitric acid là nguyên liệu quan trọng trong nhiều ngành công nghiệp. Ứng dụng nào sau đây <b>không</b> đúng với nitric acid?",
+      "options": [
+        { "id": "a", "text": "Sản xuất phân đạm (như ammonium nitrate)." },
+        { "id": "b", "text": "Sản xuất thuốc nổ (như TNT)." },
+        {
+          "id": "c",
+          "text": "Tẩy rửa, làm sạch bề mặt kim loại trước khi mạ."
+        },
+        {
+          "id": "d",
+          "text": "Dùng làm chất bảo quản thực phẩm phổ biến trong gia đình."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q52",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho 19,2 gam đồng (Cu) tác dụng hoàn toàn với dung dịch $HNO_3$ loãng dư, thu được khí NO (sản phẩm khử duy nhất) theo phương trình $3Cu + 8HNO_3 \\rightarrow 3Cu(NO_3)_2 + 2NO + 4H_2O$. Tính thể tích khí NO sinh ra, đo ở điều kiện chuẩn (1 mol khí chiếm 24,79 lít).",
+      "options": [
+        { "id": "a", "text": "4,958 lít" },
+        { "id": "b", "text": "2,479 lít" },
+        { "id": "c", "text": "7,437 lít" },
+        { "id": "d", "text": "9,916 lít" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$n_{Cu} = \\frac{19,2}{64} = 0,3$ mol $\\Rightarrow n_{NO} = 0,3 \\times \\frac{2}{3} = 0,2$ mol $\\Rightarrow V = 0,2 \\times 24,79 = 4,958$ lít."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q53",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hòa tan hoàn toàn 5,6 gam Fe bằng dung dịch $HNO_3$ đặc, nóng, dư, thu được khí $NO_2$ (sản phẩm khử duy nhất) theo phương trình $Fe + 6HNO_3 \\rightarrow Fe(NO_3)_3 + 3NO_2 + 3H_2O$. Tính thể tích khí $NO_2$ sinh ra, đo ở điều kiện chuẩn (1 mol khí chiếm 24,79 lít).",
+      "options": [
+        { "id": "a", "text": "7,437 lít" },
+        { "id": "b", "text": "2,479 lít" },
+        { "id": "c", "text": "4,958 lít" },
+        { "id": "d", "text": "24,79 lít" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$n_{Fe} = 0,1$ mol $\\Rightarrow n_{NO_2} = 0,3$ mol $\\Rightarrow V = 0,3 \\times 24,79 = 7,437$ lít."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q54",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nhiệt phân hoàn toàn 34 gam $AgNO_3$ theo phương trình $2AgNO_3 \\xrightarrow{t^\\circ} 2Ag + 2NO_2 + O_2$. Tính khối lượng Ag thu được.",
+      "options": [
+        { "id": "a", "text": "21,6 gam" },
+        { "id": "b", "text": "10,8 gam" },
+        { "id": "c", "text": "43,2 gam" },
+        { "id": "d", "text": "16,2 gam" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$n_{AgNO_3} = \\frac{34}{170} = 0,2$ mol $\\Rightarrow n_{Ag} = 0,2$ mol $\\Rightarrow m = 0,2 \\times 108 = 21,6$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q55",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nguyên tử sulfur (S, $Z = 16$) có cấu hình electron lớp ngoài cùng là",
+      "options": [
+        { "id": "a", "text": "$3s^2 3p^4$" },
+        { "id": "b", "text": "$2s^2 2p^4$" },
+        { "id": "c", "text": "$3s^2 3p^6$" },
+        { "id": "d", "text": "$3s^2 3p^2$" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q56",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ở điều kiện thường, đơn chất sulfur (lưu huỳnh) là",
+      "options": [
+        { "id": "a", "text": "chất khí không màu." },
+        {
+          "id": "b",
+          "text": "chất rắn màu vàng, không tan trong nước, tan trong một số dung môi hữu cơ."
+        },
+        { "id": "c", "text": "chất lỏng màu nâu đỏ." },
+        { "id": "d", "text": "chất rắn màu trắng, tan tốt trong nước." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q57",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong các hợp chất, sulfur thường có các số oxi hóa phổ biến là",
+      "options": [
+        { "id": "a", "text": "$-2$, $0$, $+4$, $+6$" },
+        { "id": "b", "text": "$-1$, $0$, $+3$, $+5$" },
+        { "id": "c", "text": "chỉ có $-2$" },
+        { "id": "d", "text": "chỉ có $+6$" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q58",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khí sulfur dioxide ($SO_2$) có tính chất vật lí nào sau đây?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Không màu, mùi hắc, độc, nặng hơn không khí, tan tốt trong nước."
+        },
+        { "id": "b", "text": "Không màu, không mùi, nhẹ hơn không khí." },
+        { "id": "c", "text": "Màu vàng lục, không tan trong nước." },
+        { "id": "d", "text": "Màu nâu đỏ, không độc." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q59",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "$SO_2$ là một oxide acid, khi tác dụng với dung dịch base (như $NaOH$) sẽ tạo thành",
+      "options": [
+        { "id": "a", "text": "muối sulfide." },
+        { "id": "b", "text": "muối sulfate." },
+        {
+          "id": "c",
+          "text": "muối sulfite hoặc hydrogensulfite (tùy tỉ lệ mol)."
+        },
+        { "id": "d", "text": "không phản ứng." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q60",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong phân tử $SO_2$, sulfur có số oxi hóa $+4$, là số oxi hóa trung gian giữa $-2$ và $+6$ nên $SO_2$",
+      "options": [
+        { "id": "a", "text": "chỉ thể hiện tính oxi hóa." },
+        { "id": "b", "text": "chỉ thể hiện tính khử." },
+        {
+          "id": "c",
+          "text": "vừa có thể thể hiện tính khử, vừa có thể thể hiện tính oxi hóa tùy chất phản ứng cùng."
+        },
+        {
+          "id": "d",
+          "text": "hoàn toàn không tham gia phản ứng oxi hóa – khử."
+        }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q61",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ứng dụng nào sau đây là của sulfur (lưu huỳnh)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lưu hóa cao su, sản xuất diêm, thuốc trừ sâu, nguyên liệu sản xuất $H_2SO_4$."
+        },
+        {
+          "id": "b",
+          "text": "Dùng làm chất bán dẫn chính trong vi mạch điện tử."
+        },
+        {
+          "id": "c",
+          "text": "Dùng làm chất tẩy trắng chính trong xử lí nước sinh hoạt."
+        },
+        { "id": "d", "text": "Dùng làm nhiên liệu tên lửa duy nhất." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q62",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho sulfur tác dụng với khí hydrogen ở nhiệt độ thích hợp: $S + H_2 \\xrightarrow{t^\\circ} H_2S$. Trong phản ứng này, sulfur đóng vai trò là",
+      "options": [
+        { "id": "a", "text": "chất khử, vì số oxi hóa S tăng." },
+        {
+          "id": "b",
+          "text": "chất oxi hóa, vì số oxi hóa S giảm từ 0 xuống $-2$."
+        },
+        { "id": "c", "text": "không thay đổi số oxi hóa." },
+        { "id": "d", "text": "vừa oxi hóa vừa khử." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q63",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho sulfur cháy trong khí oxygen: $S + O_2 \\xrightarrow{t^\\circ} SO_2$. Trong phản ứng này, sulfur đóng vai trò là",
+      "options": [
+        { "id": "a", "text": "chất khử, vì số oxi hóa S tăng từ 0 lên $+4$." },
+        { "id": "b", "text": "chất oxi hóa, vì số oxi hóa S giảm." },
+        { "id": "c", "text": "không thay đổi số oxi hóa." },
+        { "id": "d", "text": "chất xúc tác." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q64",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "$SO_2$ làm mất màu dung dịch bromine theo phương trình $SO_2 + Br_2 + 2H_2O \\rightarrow H_2SO_4 + 2HBr$. Trong phản ứng này, $SO_2$ đóng vai trò là",
+      "options": [
+        { "id": "a", "text": "chất oxi hóa, vì số oxi hóa S giảm." },
+        {
+          "id": "b",
+          "text": "chất khử, vì số oxi hóa S tăng từ $+4$ lên $+6$."
+        },
+        { "id": "c", "text": "chất xúc tác." },
+        { "id": "d", "text": "không tham gia phản ứng oxi hóa – khử." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q65",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho khí $SO_2$ tác dụng với khí $H_2S$: $SO_2 + 2H_2S \\rightarrow 3S + 2H_2O$. Trong phản ứng này, $SO_2$ đóng vai trò là",
+      "options": [
+        { "id": "a", "text": "chất khử, vì số oxi hóa S tăng." },
+        {
+          "id": "b",
+          "text": "chất oxi hóa, vì số oxi hóa S trong $SO_2$ giảm từ $+4$ xuống 0."
+        },
+        { "id": "c", "text": "không thay đổi số oxi hóa." },
+        { "id": "d", "text": "chất xúc tác cho phản ứng." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q66",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi dẫn khí $SO_2$ vào dung dịch thuốc tím ($KMnO_4$) đã acid hóa, hiện tượng quan sát được là",
+      "options": [
+        {
+          "id": "a",
+          "text": "dung dịch không đổi màu vì $SO_2$ không phản ứng với $KMnO_4$."
+        },
+        {
+          "id": "b",
+          "text": "dung dịch màu tím nhạt dần rồi mất màu do $SO_2$ có tính khử, khử $Mn^{+7}$ (trong $KMnO_4$) xuống $Mn^{2+}$."
+        },
+        { "id": "c", "text": "xuất hiện kết tủa màu đen." },
+        { "id": "d", "text": "dung dịch chuyển sang màu xanh lam đậm hơn." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q67",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khí $SO_2$ sinh ra chủ yếu từ quá trình đốt các nhiên liệu hóa thạch có chứa lưu huỳnh (như than đá, dầu mỏ) trong các nhà máy nhiệt điện, khu công nghiệp. Trong khí quyển, $SO_2$ có thể bị oxi hóa và kết hợp với hơi nước tạo thành sulfuric acid, là một trong các nguyên nhân chính gây ra hiện tượng",
+      "options": [
+        { "id": "a", "text": "hiệu ứng nhà kính." },
+        { "id": "b", "text": "mưa acid." },
+        { "id": "c", "text": "thủng tầng ozone." },
+        { "id": "d", "text": "hiện tượng phú dưỡng." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q68",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "$SO_2$ được dùng làm chất bảo quản trong một số thực phẩm như mứt trái cây sấy khô, rượu vang (chất bảo quản E220) nhờ khả năng diệt khuẩn, chống oxi hóa, ức chế nấm mốc. Tuy nhiên, việc sử dụng $SO_2$ trong thực phẩm cần tuân thủ giới hạn cho phép vì",
+      "options": [
+        {
+          "id": "a",
+          "text": "$SO_2$ có thể gây phản ứng dị ứng, khó thở ở một số người nhạy cảm nếu dùng vượt quá liều lượng cho phép."
+        },
+        {
+          "id": "b",
+          "text": "$SO_2$ hoàn toàn không có tác dụng phụ nào dù dùng với liều lượng bao nhiêu."
+        },
+        {
+          "id": "c",
+          "text": "$SO_2$ làm thực phẩm có màu sắc bắt mắt hơn nên cần hạn chế vì lý do thẩm mỹ."
+        },
+        {
+          "id": "d",
+          "text": "$SO_2$ làm tăng giá trị dinh dưỡng của thực phẩm nên cần kiểm soát để tránh thừa dinh dưỡng."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q69",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Từ giữa thế kỉ XIX, Charles Goodyear phát hiện rằng khi trộn lưu huỳnh vào cao su tự nhiên rồi nung nóng (quá trình lưu hóa), sản phẩm thu được có độ bền cơ học và độ đàn hồi cao hơn hẳn, ứng dụng rộng rãi trong sản xuất lốp xe. Vai trò của lưu huỳnh trong quá trình lưu hóa cao su là",
+      "options": [
+        { "id": "a", "text": "làm dung môi hòa tan cao su." },
+        {
+          "id": "b",
+          "text": "tạo các cầu nối (liên kết ngang) giữa các mạch polymer cao su, làm tăng độ bền và độ đàn hồi của vật liệu."
+        },
+        { "id": "c", "text": "làm chất tẩy màu cho cao su." },
+        { "id": "d", "text": "làm giảm khối lượng phân tử của cao su." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q70",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đốt cháy hoàn toàn 6,4 gam sulfur trong khí oxygen dư, thu được khí $SO_2$ theo phương trình $S + O_2 \\xrightarrow{t^\\circ} SO_2$. Tính thể tích khí $SO_2$ sinh ra, đo ở điều kiện chuẩn (1 mol khí chiếm 24,79 lít).",
+      "options": [
+        { "id": "a", "text": "4,958 lít" },
+        { "id": "b", "text": "2,479 lít" },
+        { "id": "c", "text": "9,916 lít" },
+        { "id": "d", "text": "24,79 lít" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$n_S = \\frac{6,4}{32} = 0,2$ mol $\\Rightarrow n_{SO_2} = 0,2$ mol $\\Rightarrow V = 0,2 \\times 24,79 = 4,958$ lít."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q71",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dẫn 2,479 lít khí $SO_2$ (đkc, 1 mol khí chiếm 24,79 lít) vào 200 mL dung dịch $NaOH$ 1 mol/L. Tính khối lượng muối thu được sau phản ứng.",
+      "options": [
+        { "id": "a", "text": "12,6 gam $Na_2SO_3$" },
+        { "id": "b", "text": "10,4 gam $NaHSO_3$" },
+        { "id": "c", "text": "6,3 gam $Na_2SO_3$" },
+        { "id": "d", "text": "20,8 gam $NaHSO_3$" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$n_{SO_2} = 0,1$ mol; $n_{NaOH} = 0,2$ mol. Tỉ lệ $\\frac{n_{NaOH}}{n_{SO_2}} = 2$ nên chỉ tạo $Na_2SO_3$: $SO_2 + 2NaOH \\rightarrow Na_2SO_3 + H_2O$. $n_{Na_2SO_3} = 0,1$ mol $\\Rightarrow m = 0,1 \\times 126 = 12,6$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q72",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dẫn $V$ lít khí $SO_2$ (đkc, 1 mol khí chiếm 24,79 lít) vào 100 mL dung dịch $Ba(OH)_2$ 0,5 mol/L, phản ứng vừa đủ tạo 10,85 gam kết tủa $BaSO_3$ duy nhất theo phương trình $SO_2 + Ba(OH)_2 \\rightarrow BaSO_3 + H_2O$. Giá trị của $V$ là",
+      "options": [
+        { "id": "a", "text": "1,2395 lít" },
+        { "id": "b", "text": "2,479 lít" },
+        { "id": "c", "text": "0,6198 lít" },
+        { "id": "d", "text": "3,7185 lít" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$n_{BaSO_3} = \\frac{10,85}{217} = 0,05$ mol $\\Rightarrow n_{SO_2} = 0,05$ mol $\\Rightarrow V = 0,05 \\times 24,79 = 1,2395$ lít."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q73",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Công thức phân tử của sulfuric acid là",
+      "options": [
+        { "id": "a", "text": "$H_2SO_3$" },
+        { "id": "b", "text": "$H_2SO_4$" },
+        { "id": "c", "text": "$HSO_4$" },
+        { "id": "d", "text": "$H_2S_2O_7$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q74",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "$H_2SO_4$ loãng là một acid",
+      "options": [
+        { "id": "a", "text": "yếu, điện li không hoàn toàn." },
+        { "id": "b", "text": "mạnh, điện li hoàn toàn (ở nấc 1) trong nước." },
+        { "id": "c", "text": "không điện li trong nước." },
+        { "id": "d", "text": "chỉ thể hiện tính base." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q75",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "$H_2SO_4$ đặc có tính chất đặc trưng nào sau đây?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tính háo nước mạnh (hút ẩm, hút nước từ các hợp chất hữu cơ)."
+        },
+        { "id": "b", "text": "Không hút ẩm, không hút nước." },
+        { "id": "c", "text": "Chỉ có tính acid yếu." },
+        { "id": "d", "text": "Không có khả năng oxi hóa." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q76",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ngoài tính acid, $H_2SO_4$ đặc (đặc biệt khi đun nóng) còn có",
+      "options": [
+        { "id": "a", "text": "tính khử mạnh." },
+        { "id": "b", "text": "tính oxi hóa mạnh." },
+        { "id": "c", "text": "tính base mạnh." },
+        { "id": "d", "text": "hoàn toàn không phản ứng với kim loại." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q77",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Muối sulfate là muối chứa gốc $SO_4^{2-}$. Hầu hết các muối sulfate",
+      "options": [
+        {
+          "id": "a",
+          "text": "tan tốt trong nước, trừ một số muối ít tan như $BaSO_4$, $PbSO_4$, $CaSO_4$ (ít tan)."
+        },
+        { "id": "b", "text": "đều không tan trong nước." },
+        { "id": "c", "text": "đều có màu đặc trưng." },
+        { "id": "d", "text": "đều dễ bị phân hủy ở nhiệt độ thường." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q78",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ion $SO_4^{2-}$ trong dung dịch có thể được nhận biết bằng dung dịch chứa ion $Ba^{2+}$ (như $BaCl_2$), tạo kết tủa",
+      "options": [
+        { "id": "a", "text": "màu vàng, tan trong acid mạnh." },
+        {
+          "id": "b",
+          "text": "màu trắng ($BaSO_4$), không tan trong acid mạnh."
+        },
+        { "id": "c", "text": "màu xanh lam, tan trong nước." },
+        { "id": "d", "text": "không có hiện tượng gì xảy ra." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q79",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ứng dụng nào sau đây <b>không</b> phải của sulfuric acid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sản xuất phân bón (như superphosphate, ammonium sulfate)."
+        },
+        { "id": "b", "text": "Dùng làm chất điện li trong ắc quy chì – acid." },
+        {
+          "id": "c",
+          "text": "Sản xuất phẩm nhuộm, chất tẩy rửa, chế biến dầu mỏ."
+        },
+        {
+          "id": "d",
+          "text": "Dùng làm gia vị hoặc phụ gia thực phẩm phổ biến."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q80",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho Fe tác dụng với dung dịch $H_2SO_4$ loãng, phương trình xảy ra là",
+      "options": [
+        {
+          "id": "a",
+          "text": "$Fe + H_2SO_4\\ (loãng) \\rightarrow FeSO_4 + H_2\\uparrow$"
+        },
+        {
+          "id": "b",
+          "text": "$2Fe + 6H_2SO_4\\ (loãng) \\rightarrow Fe_2(SO_4)_3 + 3SO_2 + 6H_2O$"
+        },
+        { "id": "c", "text": "Fe không phản ứng với $H_2SO_4$ loãng." },
+        {
+          "id": "d",
+          "text": "$Fe + H_2SO_4\\ (loãng) \\rightarrow Fe_2O_3 + H_2S$"
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q81",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho Cu tác dụng với $H_2SO_4$ đặc, nóng, phương trình xảy ra là",
+      "options": [
+        {
+          "id": "a",
+          "text": "$Cu + H_2SO_4$ đặc, nóng $\\rightarrow CuSO_4 + H_2$ (Cu là kim loại yếu nên vẫn giải phóng $H_2$)."
+        },
+        {
+          "id": "b",
+          "text": "$Cu + 2H_2SO_4$ đặc, nóng $\\rightarrow CuSO_4 + SO_2 + 2H_2O$."
+        },
+        { "id": "c", "text": "Cu không phản ứng với $H_2SO_4$ đặc, nóng." },
+        {
+          "id": "d",
+          "text": "$Cu + H_2SO_4$ đặc, nóng $\\rightarrow Cu_2O + SO_3$."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q82",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "$H_2SO_4$ đặc có khả năng làm than hóa (chuyển thành carbon màu đen) đường saccharose, giấy, vải cotton... Hiện tượng này xảy ra chủ yếu do",
+      "options": [
+        {
+          "id": "a",
+          "text": "$H_2SO_4$ đặc có tính háo nước mạnh, chiếm lấy các nguyên tử H, O trong hợp chất hữu cơ dưới dạng nước, để lại carbon."
+        },
+        {
+          "id": "b",
+          "text": "$H_2SO_4$ đặc có màu đen đặc trưng nên nhuộm đen các vật liệu."
+        },
+        {
+          "id": "c",
+          "text": "nhiệt độ phòng thí nghiệm quá cao làm cháy vật liệu."
+        },
+        {
+          "id": "d",
+          "text": "$H_2SO_4$ đặc phản ứng tạo khí $CO_2$ làm vật liệu chuyển màu đen."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q83",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phản ứng nào sau đây dùng để nhận biết ion sulfate ($SO_4^{2-}$) trong dung dịch?",
+      "options": [
+        {
+          "id": "a",
+          "text": "$Na_2SO_4 + 2AgNO_3 \\rightarrow Ag_2SO_4$ (kết tủa vàng) $+ 2NaNO_3$"
+        },
+        {
+          "id": "b",
+          "text": "$Na_2SO_4 + BaCl_2 \\rightarrow BaSO_4\\downarrow$ (trắng) $+ 2NaCl$"
+        },
+        {
+          "id": "c",
+          "text": "$Na_2SO_4 + 2NaOH$ $\\rightarrow$ không phản ứng"
+        },
+        {
+          "id": "d",
+          "text": "$Na_2SO_4 + HCl$ $\\rightarrow$ không có hiện tượng gì đặc trưng"
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q84",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "So sánh $H_2SO_4$ loãng và $H_2SO_4$ đặc:",
+      "options": [
+        {
+          "id": "a",
+          "text": "cả hai đều chỉ có tính acid, không có tính oxi hóa nào khác biệt."
+        },
+        {
+          "id": "b",
+          "text": "$H_2SO_4$ loãng chỉ thể hiện tính acid (do $H^+$ oxi hóa yếu); $H_2SO_4$ đặc vừa có tính acid mạnh, vừa có tính oxi hóa mạnh (do $S^{+6}$ trong gốc $SO_4^{2-}$)."
+        },
+        {
+          "id": "c",
+          "text": "$H_2SO_4$ loãng có tính oxi hóa mạnh hơn $H_2SO_4$ đặc."
+        },
+        { "id": "d", "text": "cả hai đều không có tính acid." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q85",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ắc quy chì – acid (phổ biến trong xe máy, ô tô) sử dụng dung dịch $H_2SO_4$ loãng làm chất điện li giữa hai điện cực chì (Pb) và chì(IV) oxide ($PbO_2$). Trong quá trình phóng điện (xe hoạt động), nồng độ $H_2SO_4$ trong ắc quy sẽ",
+      "options": [
+        { "id": "a", "text": "tăng dần vì $H_2SO_4$ được sinh ra thêm." },
+        {
+          "id": "b",
+          "text": "giảm dần vì $H_2SO_4$ bị tiêu hao trong phản ứng điện hóa tạo $PbSO_4$ và nước."
+        },
+        {
+          "id": "c",
+          "text": "không đổi vì $H_2SO_4$ chỉ đóng vai trò dung môi."
+        },
+        { "id": "d", "text": "chuyển hoàn toàn thành khí $SO_2$ bay ra ngoài." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q86",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong công nghiệp phân bón, quặng apatite (chứa calcium phosphate) được xử lí với sulfuric acid đặc để sản xuất phân superphosphate (chứa $Ca(H_2PO_4)_2$ dễ tan mà cây hấp thụ được) cùng với $CaSO_4$. Vai trò chính của $H_2SO_4$ trong quá trình này là",
+      "options": [
+        {
+          "id": "a",
+          "text": "chuyển hóa calcium phosphate khó tan trong quặng thành dạng phosphate dễ tan, cây trồng có thể hấp thụ được."
+        },
+        {
+          "id": "b",
+          "text": "làm chất xúc tác, không tham gia phản ứng hóa học."
+        },
+        { "id": "c", "text": "chỉ có vai trò làm sạch quặng, không phản ứng." },
+        {
+          "id": "d",
+          "text": "cung cấp trực tiếp nguyên tố sulfur cho cây trồng, đây là mục đích duy nhất."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q87",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi pha loãng $H_2SO_4$ đặc, quy tắc an toàn bắt buộc phải tuân thủ là",
+      "options": [
+        {
+          "id": "a",
+          "text": "đổ từ từ nước vào acid đặc để pha loãng nhanh hơn."
+        },
+        {
+          "id": "b",
+          "text": "đổ từ từ acid đặc vào nước, khuấy đều, tuyệt đối không làm ngược lại vì phản ứng hòa tan $H_2SO_4$ đặc vào nước tỏa nhiệt rất mạnh, có thể làm nước sôi đột ngột và bắn acid gây bỏng."
+        },
+        {
+          "id": "c",
+          "text": "đổ nhanh cả acid và nước cùng lúc vào bình chứa."
+        },
+        {
+          "id": "d",
+          "text": "không cần lưu ý gì đặc biệt khi pha loãng $H_2SO_4$."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q88",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho 5,6 gam Fe tác dụng hoàn toàn với dung dịch $H_2SO_4$ loãng dư, thu được khí $H_2$ theo phương trình $Fe + H_2SO_4 \\rightarrow FeSO_4 + H_2$. Tính thể tích khí $H_2$ sinh ra, đo ở điều kiện chuẩn (1 mol khí chiếm 24,79 lít).",
+      "options": [
+        { "id": "a", "text": "2,479 lít" },
+        { "id": "b", "text": "4,958 lít" },
+        { "id": "c", "text": "1,2395 lít" },
+        { "id": "d", "text": "24,79 lít" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$n_{Fe} = 0,1$ mol $\\Rightarrow n_{H_2} = 0,1$ mol $\\Rightarrow V = 2,479$ lít."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q89",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho 12,8 gam Cu tác dụng hoàn toàn với dung dịch $H_2SO_4$ đặc, nóng, dư, thu được khí $SO_2$ (sản phẩm khử duy nhất) theo phương trình $Cu + 2H_2SO_4\\ đặc \\xrightarrow{t^\\circ} CuSO_4 + SO_2 + 2H_2O$. Tính thể tích khí $SO_2$ sinh ra, đo ở điều kiện chuẩn (1 mol khí chiếm 24,79 lít).",
+      "options": [
+        { "id": "a", "text": "4,958 lít" },
+        { "id": "b", "text": "2,479 lít" },
+        { "id": "c", "text": "9,916 lít" },
+        { "id": "d", "text": "24,79 lít" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$n_{Cu} = \\frac{12,8}{64} = 0,2$ mol $\\Rightarrow n_{SO_2} = 0,2$ mol $\\Rightarrow V = 4,958$ lít."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q90",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho dung dịch chứa 0,1 mol $BaCl_2$ tác dụng hoàn toàn với dung dịch chứa 0,15 mol $Na_2SO_4$, thu được kết tủa $BaSO_4$. Tính khối lượng kết tủa thu được.",
+      "options": [
+        { "id": "a", "text": "23,3 gam" },
+        { "id": "b", "text": "34,95 gam" },
+        { "id": "c", "text": "11,65 gam" },
+        { "id": "d", "text": "46,6 gam" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$Ba^{2+}$ (0,1 mol) thiếu so với $SO_4^{2-}$ (0,15 mol) nên $n_{BaSO_4} = 0,1$ mol $\\Rightarrow m = 0,1 \\times 233 = 23,3$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q91",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cấu hình electron của nguyên tử nitrogen ($Z = 7$) có bao nhiêu electron độc thân ở trạng thái cơ bản?",
+      "options": [
+        { "id": "a", "text": "1" },
+        { "id": "b", "text": "2" },
+        { "id": "c", "text": "3" },
+        { "id": "d", "text": "5" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q92",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong dãy các hợp chất: $NH_3$, $NO$, $NO_2$, $HNO_3$, số oxi hóa của nitrogen lần lượt là",
+      "options": [
+        { "id": "a", "text": "$-3$, $+2$, $+4$, $+5$" },
+        { "id": "b", "text": "$-3$, $+1$, $+3$, $+5$" },
+        { "id": "c", "text": "$+3$, $+2$, $+4$, $+5$" },
+        { "id": "d", "text": "$-3$, $+2$, $+4$, $+4$" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q93",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Chất nào sau đây là oxide acid?",
+      "options": [
+        { "id": "a", "text": "$NH_3$" },
+        { "id": "b", "text": "$SO_2$" },
+        { "id": "c", "text": "$NaOH$" },
+        { "id": "d", "text": "$CaO$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q94",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong các chất: $HCl$, $H_2SO_4$, $HNO_3$, $NaOH$, chất nào <b>không</b> phải là acid?",
+      "options": [
+        { "id": "a", "text": "$HCl$" },
+        { "id": "b", "text": "$H_2SO_4$" },
+        { "id": "c", "text": "$HNO_3$" },
+        { "id": "d", "text": "$NaOH$" }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q95",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Muối nào sau đây khi tan trong nước điện li cho ion $NH_4^+$?",
+      "options": [
+        { "id": "a", "text": "$NaCl$" },
+        { "id": "b", "text": "$NH_4Cl$" },
+        { "id": "c", "text": "$CaCO_3$" },
+        { "id": "d", "text": "$KNO_3$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q96",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Kết tủa trắng, không tan trong acid mạnh, dùng để nhận biết ion $SO_4^{2-}$ là",
+      "options": [
+        { "id": "a", "text": "$AgCl$" },
+        { "id": "b", "text": "$BaSO_4$" },
+        { "id": "c", "text": "$CaCO_3$" },
+        { "id": "d", "text": "$Fe(OH)_3$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q97",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khí nào sau đây có mùi khai đặc trưng?",
+      "options": [
+        { "id": "a", "text": "$NH_3$" },
+        { "id": "b", "text": "$SO_2$" },
+        { "id": "c", "text": "$NO_2$" },
+        { "id": "d", "text": "$N_2$" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q98",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong phản ứng $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$, chất đóng vai trò chất oxi hóa là",
+      "options": [
+        { "id": "a", "text": "$N_2$, vì số oxi hóa N giảm từ 0 xuống $-3$." },
+        { "id": "b", "text": "$H_2$, vì số oxi hóa H tăng." },
+        { "id": "c", "text": "cả hai đều là chất oxi hóa." },
+        {
+          "id": "d",
+          "text": "không có chất nào bị oxi hóa hoặc khử trong phản ứng này."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q99",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho các chất: $NO$, $NO_2$, $N_2$, $NH_3$. Chất nào có khả năng làm quỳ tím ẩm chuyển sang màu xanh?",
+      "options": [
+        { "id": "a", "text": "$NO$" },
+        { "id": "b", "text": "$NO_2$" },
+        { "id": "c", "text": "$N_2$" },
+        { "id": "d", "text": "$NH_3$" }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q100",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong phản ứng $SO_2 + Br_2 + 2H_2O \\rightarrow H_2SO_4 + 2HBr$, số oxi hóa của S thay đổi như thế nào?",
+      "options": [
+        { "id": "a", "text": "Tăng từ $+4$ lên $+6$" },
+        { "id": "b", "text": "Giảm từ $+4$ xuống 0" },
+        { "id": "c", "text": "Không thay đổi" },
+        { "id": "d", "text": "Tăng từ $+6$ lên $+8$" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q101",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Kim loại nào sau đây bị thụ động hóa trong dung dịch $HNO_3$ đặc, nguội và $H_2SO_4$ đặc, nguội?",
+      "options": [
+        { "id": "a", "text": "Cu" },
+        { "id": "b", "text": "Al, Fe, Cr" },
+        { "id": "c", "text": "Ag" },
+        { "id": "d", "text": "Zn" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q102",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Để phân biệt hai dung dịch $NH_4Cl$ và $NaCl$ (đều không màu), có thể dùng thuốc thử nào sau đây?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dung dịch $NaOH$, đun nhẹ ($NH_4Cl$ cho khí mùi khai, $NaCl$ không có hiện tượng gì)."
+        },
+        { "id": "b", "text": "Dung dịch $BaCl_2$." },
+        { "id": "c", "text": "Quỳ tím." },
+        { "id": "d", "text": "Nước cất." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q103",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ammonia ($NH_3$) là nguyên liệu quan trọng để sản xuất nitric acid ($HNO_3$), còn lưu huỳnh (S) là nguyên liệu quan trọng để sản xuất sulfuric acid ($H_2SO_4$). Cả hai acid này đều được ứng dụng phổ biến trong sản xuất",
+      "options": [
+        { "id": "a", "text": "thực phẩm chức năng." },
+        {
+          "id": "b",
+          "text": "phân bón hóa học (như ammonium nitrate, ammonium sulfate, superphosphate)."
+        },
+        { "id": "c", "text": "nhiên liệu sinh học." },
+        { "id": "d", "text": "sơn trang trí nội thất." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q104",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong khí quyển, cả khí $SO_2$ (từ đốt nhiên liệu chứa lưu huỳnh) và khí $NO_x$ (từ khí thải giao thông, nhà máy nhiệt điện) đều có thể chuyển hóa thành các acid tương ứng khi gặp hơi nước và oxygen, cùng góp phần gây ra hiện tượng",
+      "options": [
+        { "id": "a", "text": "hiệu ứng nhà kính." },
+        {
+          "id": "b",
+          "text": "mưa acid, gây hại cho cây trồng, công trình xây dựng và hệ sinh thái."
+        },
+        { "id": "c", "text": "suy giảm tầng ozone." },
+        { "id": "d", "text": "hiện tượng đảo nhiệt đô thị." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q105",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong phòng thí nghiệm, để phân biệt hai lọ khí mất nhãn chứa $NH_3$ và $SO_2$ (đều không màu), có thể dùng cách nào sau đây?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Đưa đũa thủy tinh đã nhúng dung dịch $HCl$ đặc lại gần miệng lọ: nếu xuất hiện khói trắng thì đó là lọ chứa $NH_3$; lọ còn lại là $SO_2$."
+        },
+        {
+          "id": "b",
+          "text": "Không thể phân biệt được vì cả hai khí giống hệt nhau."
+        },
+        { "id": "c", "text": "Đốt cháy trực tiếp cả hai khí." },
+        {
+          "id": "d",
+          "text": "Chỉ có thể phân biệt bằng máy quang phổ hiện đại."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q106",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hòa tan hoàn toàn 8,4 gam Fe trong dung dịch $H_2SO_4$ loãng dư, thu được khí $H_2$ theo phương trình $Fe + H_2SO_4 \\rightarrow FeSO_4 + H_2$. Tính thể tích khí $H_2$ sinh ra, đo ở điều kiện chuẩn (1 mol khí chiếm 24,79 lít).",
+      "options": [
+        { "id": "a", "text": "3,7185 lít" },
+        { "id": "b", "text": "2,479 lít" },
+        { "id": "c", "text": "7,437 lít" },
+        { "id": "d", "text": "24,79 lít" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$n_{Fe} = \\frac{8,4}{56} = 0,15$ mol $\\Rightarrow n_{H_2} = 0,15$ mol $\\Rightarrow V = 0,15 \\times 24,79 = 3,7185$ lít."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q107",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hỗn hợp X gồm Fe và Cu có tổng khối lượng 8 gam được cho tác dụng với dung dịch $H_2SO_4$ loãng dư, thu được 2,479 lít khí $H_2$ (đkc, 1 mol khí chiếm 24,79 lít) và một phần chất rắn không tan (Cu không phản ứng với $H_2SO_4$ loãng). Tính phần trăm khối lượng Fe trong hỗn hợp X.",
+      "options": [
+        { "id": "a", "text": "70%" },
+        { "id": "b", "text": "46,7%" },
+        { "id": "c", "text": "30%" },
+        { "id": "d", "text": "56%" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$n_{H_2} = 0,1$ mol $\\Rightarrow n_{Fe} = 0,1$ mol $\\Rightarrow m_{Fe} = 5,6$ gam. $\\%m_{Fe} = \\frac{5,6}{8} \\times 100\\% = 70\\%$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q108",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đốt cháy hoàn toàn hỗn hợp gồm 0,1 mol S và 0,1 mol $N_2$ trong khí oxygen dư, xảy ra hoàn toàn các phản ứng $S + O_2 \\rightarrow SO_2$ và $N_2(g) + O_2(g) \\rightleftharpoons 2NO(g)$. Tính tổng thể tích khí $SO_2$ và NO thu được, đo ở điều kiện chuẩn (1 mol khí chiếm 24,79 lít).",
+      "options": [
+        { "id": "a", "text": "7,437 lít" },
+        { "id": "b", "text": "4,958 lít" },
+        { "id": "c", "text": "2,479 lít" },
+        { "id": "d", "text": "9,916 lít" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$n_{SO_2} = 0,1$ mol; $n_{NO} = 2 \\times 0,1 = 0,2$ mol. Tổng $0,3$ mol $\\Rightarrow V = 0,3 \\times 24,79 = 7,437$ lít."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q109",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong tự nhiên, nitrogen tồn tại chủ yếu ở dạng",
+      "options": [
+        {
+          "id": "a",
+          "text": "đơn chất $N_2$ chiếm khoảng 78% thể tích không khí."
+        },
+        { "id": "b", "text": "muối nitrate trong nước biển." },
+        { "id": "c", "text": "hợp chất ammonia trong khí quyển." },
+        { "id": "d", "text": "khoáng vật nitride trong lòng đất." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Khí quyển chứa khoảng 78% thể tích là $N_2$; nitrogen còn có trong protein của sinh vật và một số mỏ nitrate như diêm tiêu Chile."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q110",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ở nhiệt độ thường, đơn chất nitrogen khá trơ về mặt hoá học là do",
+      "options": [
+        { "id": "a", "text": "phân tử $N_2$ không phân cực." },
+        {
+          "id": "b",
+          "text": "liên kết ba $N \\equiv N$ có năng lượng liên kết rất lớn."
+        },
+        { "id": "c", "text": "nitrogen có độ âm điện nhỏ." },
+        { "id": "d", "text": "phân tử $N_2$ có khối lượng nhỏ." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Năng lượng liên kết $N \\equiv N$ khoảng 945 kJ/mol, rất bền nên ở nhiệt độ thường $N_2$ hầu như không phản ứng."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q111",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phân tử ammonia có dạng hình học",
+      "options": [
+        { "id": "a", "text": "thẳng." },
+        { "id": "b", "text": "tam giác phẳng." },
+        { "id": "c", "text": "chóp tam giác." },
+        { "id": "d", "text": "tứ diện đều." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "Nguyên tử N còn một cặp electron hoá trị riêng, đẩy ba liên kết N–H xuống nên $NH_3$ có dạng chóp tam giác với góc liên kết khoảng $107^\\circ$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q112",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ứng dụng nào sau đây <b>không</b> phải của ammonia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Làm chất làm lạnh trong hệ thống lạnh công nghiệp."
+        },
+        { "id": "b", "text": "Sản xuất phân đạm và nitric acid." },
+        { "id": "c", "text": "Làm dung môi trong một số quá trình hoá học." },
+        { "id": "d", "text": "Làm chất chống đông cho động cơ ô tô." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25,
+      "explanation": "Chất chống đông cho động cơ thường là ethylene glycol, không phải ammonia."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q113",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nitric acid đặc thể hiện tính oxi hoá mạnh khi tác dụng với kim loại đồng, sản phẩm khí sinh ra chủ yếu là",
+      "options": [
+        { "id": "a", "text": "$H_2$." },
+        { "id": "b", "text": "$NO_2$." },
+        { "id": "c", "text": "$N_2$." },
+        { "id": "d", "text": "$NH_3$." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "$Cu + 4HNO_3\\ (đặc) \\rightarrow Cu(NO_3)_2 + 2NO_2 + 2H_2O$; khí $NO_2$ có màu nâu đỏ."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q114",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong tự nhiên, sulfur tồn tại ở dạng đơn chất tại",
+      "options": [
+        { "id": "a", "text": "các mỏ muối ở đáy biển." },
+        { "id": "b", "text": "các vùng gần miệng núi lửa và suối nước nóng." },
+        { "id": "c", "text": "tầng khí quyển phía trên." },
+        { "id": "d", "text": "các mỏ than đá." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Sulfur đơn chất có nhiều ở vùng núi lửa; ngoài ra sulfur còn nằm trong các quặng sulfide và sulfate."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q115",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ở điều kiện thường, đơn chất sulfur là",
+      "options": [
+        { "id": "a", "text": "chất rắn màu vàng, không tan trong nước." },
+        { "id": "b", "text": "chất lỏng màu vàng nhạt, tan tốt trong nước." },
+        { "id": "c", "text": "chất khí không màu, mùi hắc." },
+        { "id": "d", "text": "chất rắn màu đen, tan trong nước." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Sulfur là chất rắn màu vàng, không tan trong nước, tan trong một số dung môi hữu cơ; phân tử ở dạng vòng $S_8$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q116",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Biện pháp nào sau đây góp phần làm giảm lượng sulfur dioxide thải vào không khí?",
+      "options": [
+        { "id": "a", "text": "Tăng cường đốt than có hàm lượng sulfur cao." },
+        {
+          "id": "b",
+          "text": "Xử lí khí thải nhà máy bằng cách hấp thụ với dung dịch kiềm hoặc sữa vôi."
+        },
+        { "id": "c", "text": "Xây ống khói cao hơn để khuếch tán khí thải." },
+        { "id": "d", "text": "Chuyển toàn bộ nhiên liệu sang dầu mazut." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Hấp thụ $SO_2$ bằng dung dịch kiềm hoặc huyền phù $Ca(OH)_2$ giữ lại sulfur dưới dạng muối, giảm phát thải; xây ống khói cao chỉ phát tán chứ không giảm lượng thải."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q117",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi bị bỏng sulfuric acid đặc, thao tác sơ cứu đầu tiên đúng là",
+      "options": [
+        { "id": "a", "text": "bôi ngay dung dịch $NaOH$ loãng lên vết bỏng." },
+        {
+          "id": "b",
+          "text": "rửa vết bỏng dưới vòi nước sạch chảy chậm trong nhiều phút."
+        },
+        { "id": "c", "text": "băng kín vết bỏng rồi đưa đi bệnh viện." },
+        { "id": "d", "text": "xoa kem đánh răng lên vết bỏng." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Phải rửa ngay bằng nhiều nước sạch để pha loãng và cuốn trôi acid, sau đó rửa bằng dung dịch $NaHCO_3$ loãng rồi đưa đến cơ sở y tế; không dùng kiềm mạnh vì phản ứng trung hoà toả nhiệt gây bỏng thêm."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q118",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sulfuric acid loãng tác dụng được với chất nào sau đây?",
+      "options": [
+        { "id": "a", "text": "Cu." },
+        { "id": "b", "text": "Ag." },
+        { "id": "c", "text": "Fe." },
+        { "id": "d", "text": "Au." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "Sulfuric acid loãng chỉ tác dụng với kim loại đứng trước hydrogen trong dãy hoạt động hoá học: $Fe + H_2SO_4 \\rightarrow FeSO_4 + H_2$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-mc-q119",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Thuốc thử dùng để nhận biết ion sulfate trong dung dịch là",
+      "options": [
+        { "id": "a", "text": "dung dịch $BaCl_2$." },
+        { "id": "b", "text": "dung dịch $AgNO_3$." },
+        { "id": "c", "text": "dung dịch $NaOH$." },
+        { "id": "d", "text": "quỳ tím." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Ion $Ba^{2+}$ tạo với ion sulfate kết tủa trắng $BaSO_4$ không tan trong acid mạnh."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q1",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét phân tử $N_2$ và các phản ứng hóa học của nitrogen.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Phân tử $N_2$ có liên kết ba giữa hai nguyên tử N, gồm 1 liên kết $\\sigma$ và 2 liên kết $\\pi$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Do liên kết ba rất bền nên ở điều kiện thường $N_2$ hầu như không phản ứng với hầu hết các chất, trừ một số kim loại hoạt động rất mạnh như Li.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Trong phản ứng với $H_2$ tạo $NH_3$, nitrogen thể hiện tính khử.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Trong phản ứng với $O_2$ tạo NO, nitrogen thể hiện tính khử vì số oxi hóa tăng từ 0 lên $+2$.",
+          "correct": true
+        }
+      ],
+      "score": 1,
+      "explanation": "c) Số oxi hóa của N giảm từ 0 xuống $-3$ nên nitrogen thể hiện tính oxi hóa."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q2",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét vai trò và ứng dụng của nitrogen trong tự nhiên và đời sống.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Nitrogen chiếm khoảng 78% thể tích không khí, là thành phần chính của khí quyển Trái Đất.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Khí nitrogen duy trì sự cháy và sự hô hấp của sinh vật.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Nitrogen lỏng có nhiệt độ sôi khoảng $-196^\\circ C$, được dùng để bảo quản mẫu vật sinh học ở nhiệt độ cực thấp.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Khí nitrogen được dùng để tạo môi trường trơ, hạn chế phản ứng oxi hóa trong bảo quản thực phẩm và linh kiện điện tử.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q3",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét quá trình cố định đạm trong tự nhiên và trong công nghiệp.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Trong công nghiệp, $N_2$ và $H_2$ phản ứng ở điều kiện nhiệt độ, áp suất cao, xúc tác Fe để tổng hợp ammonia.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Vi khuẩn cố định đạm có khả năng phá vỡ liên kết ba trong phân tử $O_2$ để tạo hợp chất chứa nitrogen cho cây trồng.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Sấm sét trong tự nhiên không có khả năng làm $N_2$ phản ứng với $O_2$ vì liên kết ba trong $N_2$ quá bền, không thể bị phá vỡ.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Phản ứng $N_2$ với $O_2$ tạo NO chỉ xảy ra đáng kể ở nhiệt độ rất cao (như tia lửa điện, sấm sét).",
+          "correct": true
+        }
+      ],
+      "score": 1,
+      "explanation": "b) Vi khuẩn phá vỡ liên kết ba trong phân tử $N_2$ (không phải $O_2$). c) Sấm sét cung cấp đủ năng lượng để phá vỡ liên kết ba của $N_2$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q4",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét tính oxi hóa – khử của nitrogen trong một số phản ứng hóa học.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Trong phản ứng $3Mg + N_2 \\rightarrow Mg_3N_2$, nitrogen thể hiện tính oxi hóa vì số oxi hóa giảm từ 0 xuống $-3$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Trong phản ứng $N_2(g) + O_2(g) \\rightleftharpoons 2NO(g)$, nitrogen thể hiện tính oxi hóa vì số oxi hóa tăng.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Ở nhiệt độ thường, $N_2$ có thể phản ứng trực tiếp với hầu hết kim loại kiềm và kiềm thổ mà không cần đun nóng.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Nitrogen ($N_2$) có thể vừa đóng vai trò chất oxi hóa, vừa đóng vai trò chất khử tùy vào chất phản ứng cùng.",
+          "correct": true
+        }
+      ],
+      "score": 1,
+      "explanation": "b) Số oxi hóa tăng thì nitrogen là chất khử. c) Ở nhiệt độ thường, $N_2$ chỉ phản ứng với Li."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q5",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét phân tử $NH_3$ và tính chất hóa học cơ bản.",
+      "image": "./src/subjects/hoa-hoc/assets/images/hoa-hoc-chuong2-cau5-ds.jpg",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Phân tử $NH_3$ có dạng hình chóp tam giác do nguyên tử N còn một cặp electron hóa trị chưa tham gia liên kết.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Trong nước, $NH_3$ điện li hoàn toàn thành $NH_4^+$ và $OH^-$ nên $NH_3$ là một base mạnh.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "$NH_3$ tác dụng với dung dịch acid (như $HCl$) tạo muối ammonium.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Trong phản ứng đốt cháy $NH_3$ với xúc tác Pt tạo NO, nitrogen trong $NH_3$ bị oxi hóa (số oxi hóa tăng từ $-3$ lên $+2$).",
+          "correct": true
+        }
+      ],
+      "score": 1,
+      "explanation": "b) $NH_3$ là base yếu, chỉ điện li một phần."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q6",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét các muối ammonium: $NH_4Cl$, $(NH_4)_2SO_4$, $NH_4HCO_3$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Cả ba muối trên đều tan tốt trong nước và điện li hoàn toàn thành ion.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Khi đun nóng, cả ba muối trên đều bị phân hủy (kém bền nhiệt).",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Cho dung dịch $NaOH$ vào muối $NH_4HCO_3$ rồi đun nhẹ sẽ không thấy hiện tượng gì vì $NH_4HCO_3$ không chứa ion $NH_4^+$.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Cả ba muối trên đều có màu sắc đặc trưng riêng, dễ phân biệt bằng mắt thường.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "c) $NH_4HCO_3$ chứa ion $NH_4^+$ nên khi đun với kiềm sẽ thoát khí $NH_3$ mùi khai. d) Các muối này đều là chất rắn màu trắng."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q7",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Trong công nghiệp chế biến thực phẩm, ammonia lỏng được dùng làm chất sinh hàn trong các kho lạnh lớn.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "$NH_3$ được lựa chọn làm chất sinh hàn vì có nhiệt bay hơi lớn, hiệu suất làm lạnh cao.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "$NH_3$ hoàn toàn không độc nên có thể tiếp xúc trực tiếp mà không cần biện pháp an toàn nào.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "So với các chất làm lạnh CFC cũ, $NH_3$ thân thiện với môi trường hơn vì không phá hủy tầng ozone.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Khi rò rỉ, có thể nhận biết $NH_3$ nhờ mùi khai đặc trưng và hiện tượng tạo khói trắng khi gặp khí $HCl$.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q8",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Nhiệt phân muối ammonium nitrate ($NH_4NO_3$) ở nhiệt độ vừa phải tạo khí $N_2O$ (\"khí cười\") theo phương trình $NH_4NO_3 \\xrightarrow{t^\\circ} N_2O + 2H_2O$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Trong phản ứng trên, nitrogen trong ion $NH_4^+$ (số oxi hóa $-3$) và nitrogen trong ion $NO_3^-$ (số oxi hóa $+5$) đều chuyển thành nitrogen có số oxi hóa $+1$ trong $N_2O$; đây là phản ứng oxi hóa – khử nội phân tử.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "$NH_4NO_3$ là hợp chất rất bền, hoàn toàn không có nguy cơ cháy nổ dù ở nhiệt độ cao.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Khí $N_2O$ sinh ra có tính chất hóa học giống hệt khí $N_2$ vì đều chứa nguyên tố nitrogen.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Phản ứng nhiệt phân $NH_4NO_3$ tạo $N_2O$ là phản ứng thu nhiệt nên cần cung cấp nhiệt liên tục mới duy trì được phản ứng.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q9",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét các oxide của nitrogen NO và $NO_2$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "NO là khí không màu, khi tiếp xúc với không khí nhanh chóng hóa nâu do tạo thành $NO_2$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "$NO_2$ là khí không màu, không độc, không mùi.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Cả NO và $NO_2$ đều là những chất gây ô nhiễm không khí, góp phần gây mưa acid và sương mù quang hóa.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "$NO_x$ chỉ sinh ra từ hoạt động công nghiệp, hoàn toàn không có nguồn gốc tự nhiên.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q10",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét tính chất hóa học của nitric acid ($HNO_3$).",
+      "image": "./src/subjects/hoa-hoc/assets/images/hoa-hoc-chuong2-cau10-ds.jpg",
+      "statements": [
+        {
+          "id": "a",
+          "text": "$HNO_3$ là một acid mạnh, điện li hoàn toàn trong nước.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "$HNO_3$ chỉ thể hiện tính acid, hoàn toàn không có tính oxi hóa.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Khi phản ứng với kim loại, $HNO_3$ thường không giải phóng khí $H_2$ mà tạo ra các sản phẩm khử khác nhau của nitrogen (như NO, $NO_2$).",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "$HNO_3$ đặc, nguội phản ứng mạnh với các kim loại Al, Fe, Cr ở nhiệt độ thường, hòa tan hoàn toàn các kim loại này.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "d) $HNO_3$ đặc, nguội làm thụ động hóa Al, Fe, Cr (không phản ứng)."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q11",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét vấn đề ô nhiễm không khí đô thị do khí thải giao thông chứa $NO_x$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "$NO_x$ trong khí quyển có thể phản ứng với hơi nước và oxygen tạo thành nitric acid, góp phần gây mưa acid.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Dưới tác dụng ánh sáng mặt trời, $NO_x$ và hydrocarbon trong khí thải có thể tạo ra sương mù quang hóa, gây hại cho hệ hô hấp.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Mưa acid do $NO_x$ hoàn toàn không gây hại vì nitric acid tạo thành sẽ tự phân hủy ngay trong không khí.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Bộ chuyển đổi xúc tác (catalytic converter) trên ô tô nhằm chuyển hóa $NO_x$ trong khí thải thành $N_2$ và các khí ít độc hại hơn trước khi thải ra môi trường.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q12",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét sự nhiệt phân của các muối nitrate khác nhau.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Nhiệt phân muối nitrate của kim loại hoạt động trung bình (như $Cu(NO_3)_2$) tạo oxide kim loại, khí $NO_2$ và khí $O_2$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Nhiệt phân $AgNO_3$ tạo ra Ag kim loại, khí $NO_2$ và khí $O_2$ vì Ag là kim loại kém hoạt động, đứng sau Cu trong dãy hoạt động hóa học.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Tất cả các muối nitrate khi nhiệt phân đều cho cùng một loại sản phẩm, không phụ thuộc vào độ hoạt động của kim loại.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Muối nitrate của các kim loại hoạt động mạnh (như $KNO_3$, $NaNO_3$, đứng trước Mg) khi nhiệt phân tạo muối nitrite và khí $O_2$.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q13",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét tính chất hóa học của sulfur (S) trong các phản ứng khác nhau.",
+      "image": "./src/subjects/hoa-hoc/assets/images/hoa-hoc-chuong2-cau13.jpg",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Trong phản ứng $S + H_2 \\rightarrow H_2S$, sulfur thể hiện tính oxi hóa vì số oxi hóa giảm từ 0 xuống $-2$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Trong phản ứng $S + O_2 \\rightarrow SO_2$, sulfur thể hiện tính oxi hóa vì số oxi hóa S giảm.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Sulfur có thể vừa thể hiện tính oxi hóa, vừa thể hiện tính khử tùy vào chất phản ứng cùng.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Ở điều kiện thường, sulfur là chất khí không màu.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "b) Số oxi hóa của S tăng từ 0 lên $+4$ nên sulfur là chất khử. d) Sulfur là chất rắn màu vàng."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q14",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét tính chất hóa học của khí $SO_2$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "$SO_2$ là một oxide acid, tan trong nước tạo dung dịch acid yếu $H_2SO_3$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "$SO_2$ chỉ có tính khử, hoàn toàn không có tính oxi hóa.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "$SO_2$ làm mất màu dung dịch bromine (nước bromine) do $SO_2$ thể hiện tính khử.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "$SO_2$ có thể phản ứng với $H_2S$ tạo ra sulfur đơn chất; trong phản ứng này $SO_2$ thể hiện tính oxi hóa.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q15",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét vai trò của $SO_2$ trong ô nhiễm không khí và trong bảo quản thực phẩm.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "$SO_2$ sinh ra chủ yếu từ đốt nhiên liệu hóa thạch chứa lưu huỳnh (than đá, dầu mỏ).",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "$SO_2$ trong khí quyển có thể bị oxi hóa, kết hợp hơi nước tạo sulfuric acid, góp phần gây mưa acid.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Mưa acid do $SO_2$ hoàn toàn không ảnh hưởng đến các công trình xây dựng bằng đá vôi, kim loại.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "$SO_2$ được dùng làm chất bảo quản một số thực phẩm (như mứt, rượu vang) nhờ khả năng diệt khuẩn, chống oxi hóa, nhưng cần tuân thủ giới hạn cho phép vì có thể gây hại sức khỏe nếu dùng quá liều.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q16",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét quá trình lưu hóa cao su bằng lưu huỳnh.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Lưu hóa cao su là quá trình trộn lưu huỳnh vào cao su tự nhiên rồi nung nóng, tạo các cầu nối giữa các mạch polymer cao su.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Cao su sau khi lưu hóa có độ bền cơ học và độ đàn hồi cao hơn cao su chưa lưu hóa.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Quá trình lưu hóa cao su không sử dụng nguyên tố lưu huỳnh mà chỉ dùng nhiệt độ cao để làm bền cao su.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Cao su lưu hóa mềm hơn và kém bền hơn cao su chưa qua lưu hóa nên ít được ứng dụng trong thực tế.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q17",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét tính chất hóa học của $H_2SO_4$ loãng và đặc.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "$H_2SO_4$ loãng phản ứng với kim loại đứng trước H trong dãy hoạt động, giải phóng khí $H_2$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "$H_2SO_4$ đặc, nóng phản ứng với hầu hết kim loại (kể cả kim loại yếu như Cu) nhưng không giải phóng khí $H_2$ mà tạo sản phẩm khử khác của sulfur (như $SO_2$).",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "$H_2SO_4$ loãng có tính oxi hóa mạnh hơn $H_2SO_4$ đặc vì $H_2SO_4$ loãng có nhiều phân tử nước hơn.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "$H_2SO_4$ đặc có tính háo nước mạnh, có thể than hóa các hợp chất hữu cơ chứa carbohydrate.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q18",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét tính chất và cách nhận biết muối sulfate.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Hầu hết muối sulfate tan tốt trong nước, trừ một số muối ít tan như $BaSO_4$, $PbSO_4$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Ion $SO_4^{2-}$ được nhận biết bằng dung dịch $BaCl_2$, tạo kết tủa trắng $BaSO_4$ không tan trong acid mạnh.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Kết tủa $BaSO_4$ tan dễ dàng trong dung dịch $HCl$ hoặc $HNO_3$ loãng.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "$CaSO_4$ là muối sulfate tan tốt trong nước ở mọi nồng độ.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q19",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Ắc quy chì – acid sử dụng dung dịch $H_2SO_4$ loãng làm chất điện li.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Trong quá trình phóng điện, nồng độ $H_2SO_4$ trong ắc quy giảm dần vì bị tiêu hao trong phản ứng điện hóa.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Ắc quy chì – acid sử dụng $H_2SO_4$ đặc (98%) trực tiếp mà không cần pha loãng.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Khi pha loãng $H_2SO_4$ đặc, phải đổ từ từ acid vào nước, khuấy đều, không được làm ngược lại vì lý do an toàn (tránh sôi bắn gây bỏng).",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "$H_2SO_4$ đặc khi hòa tan vào nước không tỏa nhiệt, có thể pha trộn theo bất kì thứ tự nào.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q20",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Sản xuất phân superphosphate từ quặng phosphate và $H_2SO_4$ trong công nghiệp.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "$H_2SO_4$ được dùng để chuyển hóa calcium phosphate khó tan trong quặng thành dạng phosphate dễ tan mà cây trồng hấp thụ được.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Trong công nghiệp, $H_2SO_4$ được sản xuất chủ yếu từ lưu huỳnh hoặc quặng pyrite ($FeS_2$) qua các giai đoạn tạo $SO_2$, $SO_3$ rồi hấp thụ vào nước.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "$H_2SO_4$ chỉ được dùng trong sản xuất phân bón, không có ứng dụng nào khác trong công nghiệp.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "$H_2SO_4$ là một trong những hóa chất được sản xuất với sản lượng lớn nhất thế giới, phản ánh tầm quan trọng của nó trong công nghiệp hóa chất.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q21",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét các khí $NH_3$, $NO_2$, $SO_2$.",
+      "image": "./src/subjects/hoa-hoc/assets/images/hoa-hoc-chuong2-cau21.jpg",
+      "statements": [
+        {
+          "id": "a",
+          "text": "$NH_3$ làm quỳ tím ẩm chuyển sang màu xanh do có tính base.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "$NO_2$ là khí không màu, không độc.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "$SO_2$ có thể làm mất màu dung dịch nước bromine do có tính khử.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Cả ba khí trên đều là những tác nhân góp phần gây ô nhiễm không khí và ảnh hưởng xấu đến sức khỏe con người nếu vượt ngưỡng cho phép.",
+          "correct": true
+        }
+      ],
+      "score": 1,
+      "explanation": "b) $NO_2$ là khí màu nâu đỏ, mùi hắc, độc."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q22",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét tính oxi hóa – khử của $HNO_3$ và $H_2SO_4$ đặc.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Cả $HNO_3$ và $H_2SO_4$ đặc đều có tính oxi hóa mạnh, có thể phản ứng với kim loại đứng sau H trong dãy hoạt động (như Cu) mà không giải phóng khí $H_2$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "$HNO_3$ đặc, nguội và $H_2SO_4$ đặc, nguội đều thụ động hóa với Al, Fe, Cr.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "$H_2SO_4$ loãng có tính oxi hóa mạnh tương tự $H_2SO_4$ đặc.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Khi phản ứng với kim loại, cả $HNO_3$ và $H_2SO_4$ đặc, nóng đều có thể tạo ra các sản phẩm khử khác nhau tùy vào nồng độ acid và độ hoạt động của kim loại.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q23",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét vấn đề ô nhiễm không khí do các khí $NO_x$ và $SO_2$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "$NO_x$ và $SO_2$ đều có thể chuyển hóa thành acid tương ứng trong khí quyển, góp phần gây mưa acid.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Chỉ có $NO_x$ mới gây mưa acid, $SO_2$ hoàn toàn không liên quan đến hiện tượng này.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Mưa acid có thể gây hại cho cây trồng, ăn mòn công trình xây dựng và ảnh hưởng đến hệ sinh thái nước ngọt.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Việc kiểm soát khí thải công nghiệp và giao thông không có tác dụng làm giảm phát thải $NO_x$ và $SO_2$ vì các khí này sinh ra tự nhiên là chủ yếu.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q24",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Xét các phản ứng nhận biết ion trong dung dịch.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Ion $NH_4^+$ được nhận biết bằng dung dịch kiềm, đun nhẹ, có khí mùi khai thoát ra làm xanh quỳ tím ẩm.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Ion $SO_4^{2-}$ được nhận biết bằng dung dịch $BaCl_2$, tạo kết tủa trắng không tan trong acid mạnh.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Ion $NO_3^-$ được nhận biết bằng dung dịch $BaCl_2$, tạo kết tủa trắng.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Cả ba ion $NH_4^+$, $SO_4^{2-}$, $NO_3^-$ đều có thể phân biệt chính xác chỉ bằng một thuốc thử duy nhất là quỳ tím.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q25",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Cho các nhận định về đơn chất nitrogen, ammonia và muối ammonium.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Ở nhiệt độ cao hoặc khi có tia lửa điện, nitrogen phản ứng với oxygen tạo NO; đây là một trong những con đường tự nhiên cung cấp nitrate cho đất qua nước mưa.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Nitrogen lỏng được dùng để bảo quản mẫu sinh học vì có nhiệt độ sôi rất thấp và trơ về mặt hoá học.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Ammonia vừa thể hiện tính base khi tác dụng với acid, vừa thể hiện tính khử khi tác dụng với oxygen ở nhiệt độ cao.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Muối ammonium khó tan trong nước và bền với nhiệt.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "d) Hầu hết muối ammonium tan tốt trong nước và kém bền nhiệt, khi đun nóng bị phân huỷ, ví dụ $NH_4Cl \\rightarrow NH_3 + HCl$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q26",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Cho các nhận định về hợp chất của nitrogen và sulfur trong môi trường.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Có thể nhận biết ion ammonium trong phân đạm bằng cách đun nóng mẫu với dung dịch kiềm, khí thoát ra làm quỳ tím ẩm hoá xanh.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Các oxide của nitrogen sinh ra từ khí thải động cơ và tia sét là một trong những nguyên nhân gây mưa acid.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Hiện tượng phú dưỡng xảy ra khi nguồn nước bị dư thừa nitrogen và phosphorus, làm tảo phát triển mạnh và gây thiếu oxygen cho thuỷ sinh vật.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Sulfur dioxide chỉ thể hiện tính khử, không thể hiện tính oxi hoá.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "d) Trong $SO_2$ sulfur có số oxi hoá trung gian $+4$ nên vừa có tính khử (tác dụng với bromine, oxygen) vừa có tính oxi hoá (tác dụng với hydrogen sulfide tạo sulfur)."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-tf-q27",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Cho các thí nghiệm và quá trình sản xuất liên quan đến sulfur và nitrogen.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Đun nóng hỗn hợp bột sắt và bột sulfur thấy hỗn hợp nóng đỏ và tạo chất rắn màu đen, chứng tỏ sulfur có tính oxi hoá.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Nhỏ sulfuric acid đặc vào đường saccharose thấy đường hoá đen và trào lên, thể hiện tính háo nước của sulfuric acid đặc.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Trong sản xuất sulfuric acid theo phương pháp tiếp xúc, giai đoạn oxi hoá $SO_2$ thành $SO_3$ được thực hiện ở nhiệt độ rất cao khoảng $900^\\circ C$ để tăng hiệu suất.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Trong quá trình Haber, người ta dùng áp suất cao, xúc tác sắt và tuần hoàn khí chưa phản ứng nhằm nâng cao hiệu suất tổng hợp ammonia.",
+          "correct": true
+        }
+      ],
+      "score": 1,
+      "explanation": "c) Phản ứng $2SO_2 + O_2 \\rightleftharpoons 2SO_3$ toả nhiệt, nhiệt độ quá cao làm cân bằng chuyển dịch theo chiều nghịch; trong thực tế chỉ tiến hành ở khoảng $450 - 500^\\circ C$ với xúc tác $V_2O_5$ để dung hoà giữa tốc độ và hiệu suất."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q1",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Giả sử một tia sét cung cấp đủ năng lượng để 0,1 mol khí $N_2$ phản ứng hoàn toàn với $O_2$ dư trong không khí, tạo thành khí NO theo phương trình $N_2(g) + O_2(g) \\rightleftharpoons 2NO(g)$. Tính số mol khí NO sinh ra.",
+      "answer": "0,2 mol",
+      "acceptedAnswers": ["0,2", "0.2", "0,2 mol", "0.2 mol"],
+      "score": 0.5,
+      "explanation": "$n_{NO} = 2 \\times n_{N_2} = 0,2$ mol."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q2",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trong công nghiệp, để sản xuất 34 gam $NH_3$ (giả sử hiệu suất phản ứng đạt 100%), tính khối lượng $N_2$ đã phản ứng.",
+      "answer": "28 gam",
+      "acceptedAnswers": ["28", "28 gam", "28,0", "28.0"],
+      "score": 0.5,
+      "explanation": "$n_{NH_3} = \\frac{34}{17} = 2$ mol $\\Rightarrow n_{N_2} = 1$ mol $\\Rightarrow m = 28$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q3",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Đốt cháy hoàn toàn 3,6 gam magnesium trong khí $N_2$ dư, thu được magnesium nitride ($Mg_3N_2$) theo phương trình $3Mg + N_2 \\rightarrow Mg_3N_2$. Tính khối lượng $Mg_3N_2$ thu được.",
+      "answer": "5 gam",
+      "acceptedAnswers": ["5", "5 gam", "5,0", "5.0"],
+      "score": 0.5,
+      "explanation": "$n_{Mg} = \\frac{3,6}{24} = 0,15$ mol $\\Rightarrow n_{Mg_3N_2} = 0,05$ mol $\\Rightarrow m = 0,05 \\times 100 = 5$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q4",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một phòng thí nghiệm có thể tích không khí là $100\\ m^3$. Coi không khí chứa 80% $N_2$ về thể tích (gần đúng). Tính thể tích khí $N_2$ có trong phòng.",
+      "answer": "80 m3",
+      "acceptedAnswers": ["80", "80 m3", "80m3"],
+      "score": 0.5,
+      "explanation": "$V_{N_2} = 100 \\times 80\\% = 80\\ m^3$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q5",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Cho 2 mol $N_2$ tác dụng vừa đủ với Li để tạo lithium nitride theo phương trình $6Li + N_2 \\rightarrow 2Li_3N$. Tính khối lượng Li đã phản ứng.",
+      "answer": "84 gam",
+      "acceptedAnswers": ["84", "84 gam", "84,0", "84.0"],
+      "score": 0.5,
+      "explanation": "$n_{Li} = 6 \\times 2 = 12$ mol $\\Rightarrow m = 12 \\times 7 = 84$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q6",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trong một thí nghiệm tổng hợp ammonia, người ta cho 1 mol $N_2$ phản ứng với $H_2$ dư. Biết hiệu suất phản ứng đạt 50% (tính theo $N_2$). Tính thể tích khí $NH_3$ thu được, đo ở điều kiện chuẩn ($25^\\circ C$, 1 bar, 1 mol khí chiếm thể tích 24,79 lít).",
+      "answer": "24,79 lít",
+      "acceptedAnswers": ["24,79", "24.79", "24,79 lít", "24.79 lít"],
+      "score": 0.5,
+      "explanation": "$n_{NH_3} = 2 \\times 1 \\times 50\\% = 1$ mol $\\Rightarrow V = 24,79$ lít."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q7",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trong phòng thí nghiệm, để điều chế nhanh khí $NH_3$, người ta đun nóng hỗn hợp $NH_4Cl$ và $Ca(OH)_2$: $2NH_4Cl + Ca(OH)_2 \\xrightarrow{t^\\circ} CaCl_2 + 2NH_3 + 2H_2O$. Cho 21,4 gam $NH_4Cl$ phản ứng hết, tính thể tích khí $NH_3$ sinh ra, đo ở điều kiện chuẩn (1 mol khí chiếm 24,79 lít).",
+      "answer": "9,916 lít",
+      "acceptedAnswers": ["9,916", "9.916", "9,916 lít", "9.916 lít"],
+      "score": 0.5,
+      "explanation": "$n_{NH_4Cl} = \\frac{21,4}{53,5} = 0,4$ mol $\\Rightarrow n_{NH_3} = 0,4$ mol $\\Rightarrow V = 0,4 \\times 24,79 = 9,916$ lít."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q8",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trung hòa 100 mL dung dịch $NH_3$ 2 mol/L bằng dung dịch $H_2SO_4$ vừa đủ, thu được muối ammonium sulfate ($(NH_4)_2SO_4$). Tính khối lượng muối thu được.",
+      "answer": "13,2 gam",
+      "acceptedAnswers": ["13,2", "13.2", "13,2 gam", "13.2 gam"],
+      "score": 0.5,
+      "explanation": "$n_{NH_3} = 0,2$ mol $\\Rightarrow n_{(NH_4)_2SO_4} = 0,1$ mol $\\Rightarrow m = 0,1 \\times 132 = 13,2$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q9",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một bao phân đạm chứa 66 kg $(NH_4)_2SO_4$ nguyên chất. Tính khối lượng nguyên tố nitrogen có trong bao phân này.",
+      "answer": "14 kg",
+      "acceptedAnswers": ["14", "14 kg", "14,0", "14.0"],
+      "score": 0.5,
+      "explanation": "$n_{\\text{muối}} = \\frac{66}{132} = 0,5$ kmol $\\Rightarrow n_N = 1$ kmol $\\Rightarrow m_N = 14$ kg."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q10",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Nhiệt phân hoàn toàn 7,9 gam $NH_4HCO_3$ theo phương trình $NH_4HCO_3 \\xrightarrow{t^\\circ} NH_3 + CO_2 + H_2O$. Tính tổng thể tích khí sinh ra ($NH_3$ và $CO_2$), đo ở điều kiện chuẩn (1 mol khí chiếm 24,79 lít).",
+      "answer": "4,958 lít",
+      "acceptedAnswers": ["4,958", "4.958", "4,958 lít", "4.958 lít"],
+      "score": 0.5,
+      "explanation": "$n_{NH_4HCO_3} = \\frac{7,9}{79} = 0,1$ mol $\\Rightarrow n_{\\text{khí}} = 0,2$ mol $\\Rightarrow V = 0,2 \\times 24,79 = 4,958$ lít. (Hơi nước không tính là khí ở điều kiện chuẩn.)"
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q11",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một mẫu phân bón chứa $NH_4Cl$ được hòa tan hoàn toàn vào nước, sau đó cho tác dụng với lượng dư dung dịch $NaOH$ đặc, đun nóng, thu được 2,479 lít khí $NH_3$ thoát ra (đo ở điều kiện chuẩn, 1 mol khí chiếm 24,79 lít). Tính khối lượng $NH_4Cl$ có trong mẫu phân bón này.",
+      "answer": "5,35 gam",
+      "acceptedAnswers": ["5,35", "5.35", "5,35 gam", "5.35 gam"],
+      "score": 0.5,
+      "explanation": "$n_{NH_3} = \\frac{2,479}{24,79} = 0,1$ mol $\\Rightarrow n_{NH_4Cl} = 0,1$ mol $\\Rightarrow m = 5,35$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q12",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trong công nghiệp sản xuất nitric acid, cho 10 mol $NH_3$ phản ứng với oxygen dư (xúc tác Pt) theo phương trình $4NH_3 + 5O_2 \\xrightarrow{xt, t^\\circ} 4NO + 6H_2O$, thu được 7,5 mol NO. Tính hiệu suất phản ứng theo $NH_3$.",
+      "answer": "75%",
+      "acceptedAnswers": ["75%", "75", "75,0%", "75.0%"],
+      "score": 0.5,
+      "explanation": "$H = \\frac{7,5}{10} \\times 100\\% = 75\\%$."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q13",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Cho 12,8 gam Cu tác dụng hoàn toàn với dung dịch $HNO_3$ đặc, nóng, dư, thu được khí $NO_2$ (sản phẩm khử duy nhất) theo phương trình $Cu + 4HNO_3 \\rightarrow Cu(NO_3)_2 + 2NO_2 + 2H_2O$. Tính thể tích khí $NO_2$ sinh ra, đo ở điều kiện chuẩn (1 mol khí chiếm 24,79 lít).",
+      "answer": "9,916 lít",
+      "acceptedAnswers": ["9,916", "9.916", "9,916 lít", "9.916 lít"],
+      "score": 0.5,
+      "explanation": "$n_{Cu} = 0,2$ mol $\\Rightarrow n_{NO_2} = 0,4$ mol $\\Rightarrow V = 9,916$ lít."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q14",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Trong công nghiệp sản xuất nitric acid, giai đoạn cuối là hấp thụ khí $NO_2$ vào nước có oxygen: $4NO_2 + O_2 + 2H_2O \\rightarrow 4HNO_3$. Cho 4 mol khí $NO_2$ phản ứng hoàn toàn với oxygen dư và nước. Tính khối lượng $HNO_3$ thu được.",
+      "answer": "252 gam",
+      "acceptedAnswers": ["252", "252 gam", "252,0", "252.0"],
+      "score": 0.5,
+      "explanation": "Bảo toàn N: $n_{HNO_3} = n_{NO_2} = 4$ mol $\\Rightarrow m = 4 \\times 63 = 252$ gam."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q15",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Nhiệt phân hoàn toàn 37,6 gam $Cu(NO_3)_2$ theo phương trình $2Cu(NO_3)_2 \\xrightarrow{t^\\circ} 2CuO + 4NO_2 + O_2$. Tính thể tích hỗn hợp khí ($NO_2$ và $O_2$) thu được, đo ở điều kiện chuẩn (1 mol khí chiếm 24,79 lít).",
+      "answer": "12,395 lít",
+      "acceptedAnswers": ["12,395", "12.395", "12,395 lít", "12.395 lít"],
+      "score": 0.5,
+      "explanation": "$n_{Cu(NO_3)_2} = \\frac{37,6}{188} = 0,2$ mol $\\Rightarrow n_{NO_2} = 0,4$ mol; $n_{O_2} = 0,1$ mol $\\Rightarrow n_{\\text{khí}} = 0,5$ mol $\\Rightarrow V = 0,5 \\times 24,79 = 12,395$ lít."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q16",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một mẫu nước mưa tại khu vực gần khu công nghiệp có chứa $HNO_3$ do $NO_x$ hòa tan. Trung hòa 500 mL mẫu nước mưa này cần vừa đủ 10 mL dung dịch $NaOH$ 0,01 mol/L. Tính nồng độ mol của $HNO_3$ trong mẫu nước mưa.",
+      "answer": "2.10^-4 mol/L",
+      "acceptedAnswers": [
+        "2.10^-4",
+        "2.10^-4 mol/L",
+        "0,0002",
+        "0.0002",
+        "2x10^-4"
+      ],
+      "score": 0.5,
+      "explanation": "$n_{NaOH} = 0,01 \\times 0,01 = 10^{-4}$ mol $= n_{HNO_3}$ $\\Rightarrow C_M = \\frac{10^{-4}}{0,5} = 2 \\times 10^{-4}$ mol/L."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q17",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Hòa tan hoàn toàn 2,7 gam Al bằng dung dịch $HNO_3$ loãng dư, thu được khí NO (sản phẩm khử duy nhất) theo phương trình $Al + 4HNO_3 \\rightarrow Al(NO_3)_3 + NO + 2H_2O$. Tính thể tích khí NO sinh ra, đo ở điều kiện chuẩn (1 mol khí chiếm 24,79 lít).",
+      "answer": "2,479 lít",
+      "acceptedAnswers": ["2,479", "2.479", "2,479 lít", "2.479 lít"],
+      "score": 0.5,
+      "explanation": "$n_{Al} = 0,1$ mol $\\Rightarrow n_{NO} = 0,1$ mol $\\Rightarrow V = 2,479$ lít."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q18",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Để xác định hàm lượng ion $NO_3^-$ trong một mẫu phân bón, người ta hòa tan mẫu vào nước, sau đó cho tác dụng với Cu dư và $H_2SO_4$ loãng, đun nóng, thu được 0,2479 lít khí NO (đkc, 1 mol khí chiếm 24,79 lít) theo phương trình $3Cu + 8H^+ + 2NO_3^- \\rightarrow 3Cu^{2+} + 2NO + 4H_2O$. Tính số mol ion $NO_3^-$ có trong mẫu phân bón.",
+      "answer": "0,01 mol",
+      "acceptedAnswers": ["0,01", "0.01", "0,01 mol", "0.01 mol"],
+      "score": 0.5,
+      "explanation": "$n_{NO} = \\frac{0,2479}{24,79} = 0,01$ mol. Theo phương trình, $n_{NO_3^-} = n_{NO} = 0,01$ mol."
+    },
+    {
+      "id": "hoa-hoc-on-tap-chuong-2-sa-q19",
+      "section": "Phần III: Trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Đốt cháy hoàn toàn 3,2 gam lưu huỳnh trong khí oxygen dư: $S + O_2 \\xrightarrow{t^\\circ} SO_2$. Tính thể tích khí $SO_2$ sinh ra, đo ở điều kiện chuẩn (1 mol khí chiếm 24,79 lít).",
+      "answer": "2,479 lít",
+      "acceptedAnswers": ["2,479", "2.479", "2,479 lít", "2.479 lít"],
+      "score": 0.5,
+      "explanation": "$n_S = 0,1$ mol $\\Rightarrow n_{SO_2} = 0,1$ mol $\\Rightarrow V = 2,479$ lít."
+    }
+  ]
+}

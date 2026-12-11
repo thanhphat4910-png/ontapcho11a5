@@ -1,0 +1,857 @@
+{
+  "id": "lich-su-giua-ky-1-bai-1",
+  "title": "Đề cương ôn tập giữa kì I môn Lịch sử lớp 11 (Bài 1)",
+  "duration": 45,
+  "questions": [
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q1",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Nội dung nào sau đây là mục tiêu chung của các cuộc cách mạng tư sản?",
+      "options": [
+        { "id": "a", "text": "Thiết lập chế độ quân chủ chuyên chế." },
+        {
+          "id": "b",
+          "text": "Xoá bỏ những rào cản kìm hãm sự phát triển của chủ nghĩa tư bản."
+        },
+        { "id": "c", "text": "Duy trì nền kinh tế nông nghiệp lạc hậu." },
+        {
+          "id": "d",
+          "text": "Bảo vệ quyền lợi tuyệt đối cho tầng lớp tăng lữ."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q2",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Giai cấp nào sau đây đóng vai trò lãnh đạo trong cuộc Cách mạng tư sản Anh?",
+      "options": [
+        { "id": "a", "text": "Giai cấp tư sản và Quý tộc mới." },
+        { "id": "b", "text": "Giai cấp công nhân và nông dân." },
+        { "id": "c", "text": "Tầng lớp chủ nô và nô lệ." },
+        { "id": "d", "text": "Tầng lớp tăng lữ và quý tộc phong kiến." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q3",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Một trong những tiền đề về tư tưởng của Cách mạng tư sản Pháp là gì?",
+      "options": [
+        { "id": "a", "text": "Triết học Ánh sáng." },
+        { "id": "b", "text": "Thanh giáo." },
+        { "id": "c", "text": "Đạo Tin Lành." },
+        { "id": "d", "text": "Nho giáo." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q4",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Nhiệm vụ dân chủ của các cuộc cách mạng tư sản nhằm hướng tới việc gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Giải phóng dân tộc khỏi ách thống trị của thực dân."
+        },
+        {
+          "id": "b",
+          "text": "Xoá bỏ chế độ phong kiến chuyên chế, xác lập nền dân chủ tư sản."
+        },
+        { "id": "c", "text": "Thống nhất thị trường dân tộc." },
+        { "id": "d", "text": "Thiết lập chế độ cai trị độc đoán của nhà vua." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q5",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Động lực của các cuộc cách mạng tư sản bao gồm những lực lượng nào?",
+      "options": [
+        { "id": "a", "text": "Chỉ có giai cấp tư sản." },
+        { "id": "b", "text": "Chỉ có tầng lớp quý tộc." },
+        { "id": "c", "text": "Giai cấp lãnh đạo và quần chúng nhân dân." },
+        { "id": "d", "text": "Các thế lực phản động từ bên ngoài." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q6",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Nhân vật nào sau đây là đại diện tiêu biểu của Triết học Ánh sáng Pháp?",
+      "options": [
+        { "id": "a", "text": "S. Mông-te-xki-ơ." },
+        { "id": "b", "text": "Ô-li-vơ Crôm-oen." },
+        { "id": "c", "text": "Gióoc-giơ Oa-sinh-tơn." },
+        { "id": "d", "text": "Lu-i XVI." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q7",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Trong cuộc Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ, lực lượng lãnh đạo là liên minh giữa",
+      "options": [
+        { "id": "a", "text": "tư sản và quý tộc mới." },
+        { "id": "b", "text": "tư sản và chủ nô." },
+        { "id": "c", "text": "nông dân và thợ thủ công." },
+        { "id": "d", "text": "quý tộc cũ và tăng lữ." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q8",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Kết quả chung của các cuộc cách mạng tư sản là gì?",
+      "options": [
+        { "id": "a", "text": "Duy trì tình trạng phong kiến cát cứ." },
+        { "id": "b", "text": "Lật đổ chế độ cũ, thiết lập nhà nước tư sản." },
+        { "id": "c", "text": "Chế độ quân chủ chuyên chế được củng cố." },
+        {
+          "id": "d",
+          "text": "Chủ nghĩa xã hội được xác lập trên toàn thế giới."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q9",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Nội dung nào sau đây phản ánh tiền đề chính trị của các cuộc cách mạng tư sản?",
+      "options": [
+        { "id": "a", "text": "Sự xuất hiện của các công trường thủ công." },
+        {
+          "id": "b",
+          "text": "Chính sách cai trị độc đoán của nhà nước phong kiến hoặc thực dân."
+        },
+        {
+          "id": "c",
+          "text": "Mâu thuẫn giữa nông dân và quý tộc về ruộng đất."
+        },
+        { "id": "d", "text": "Sự ra đời của Triết học Ánh sáng." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q10",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Cuộc cách mạng tư sản nào được đánh giá là \"cuộc cách mạng vĩ đại\", triệt để nhất?",
+      "options": [
+        { "id": "a", "text": "Cách mạng tư sản Anh." },
+        { "id": "b", "text": "Cách mạng tư sản Pháp." },
+        { "id": "c", "text": "Chiến tranh giành độc lập ở Bắc Mỹ." },
+        { "id": "d", "text": "Thống nhất nước Đức." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q11",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Trước khi cách mạng bùng nổ, nền nông nghiệp ở Pháp có đặc điểm gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Phát triển theo hướng sản xuất hàng hoá mạnh mẽ."
+        },
+        {
+          "id": "b",
+          "text": "Rất lạc hậu, năng suất thấp, đất đai bỏ hoang nhiều."
+        },
+        {
+          "id": "c",
+          "text": "Đã hoàn toàn xoá bỏ quan hệ sản xuất phong kiến."
+        },
+        {
+          "id": "d",
+          "text": "Là nguồn cung cấp nguyên liệu chính cho toàn thế giới."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q12",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "G. G. Rút-xô, đại diện Triết học Ánh sáng Pháp, chủ trương thành lập chế độ nào?",
+      "options": [
+        { "id": "a", "text": "Chế độ quân chủ lập hiến." },
+        { "id": "b", "text": "Chế độ cộng hoà." },
+        { "id": "c", "text": "Chế độ quân chủ chuyên chế." },
+        { "id": "d", "text": "Chế độ độc tài quân sự." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q13",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Cuối thế kỉ XVIII, giai cấp tư sản Pháp cần có hệ tư tưởng mới khi làm cách mạng để",
+      "options": [
+        { "id": "a", "text": "bảo vệ quyền lợi của giai cấp phong kiến." },
+        {
+          "id": "b",
+          "text": "tập hợp quần chúng nhân dân và chống lại hệ tư tưởng phong kiến bảo thủ."
+        },
+        {
+          "id": "c",
+          "text": "duy trì niềm tin vào quyền lực tuyệt đối của nhà vua."
+        },
+        { "id": "d", "text": "ngăn cản sự phát triển của công thương nghiệp." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q14",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Sự khác biệt giữa nhiệm vụ dân tộc và nhiệm vụ dân chủ trong cách mạng tư sản là gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nhiệm vụ dân tộc tập trung vào việc lật đổ vua, nhiệm vụ dân chủ tập trung vào đánh đuổi ngoại xâm."
+        },
+        {
+          "id": "b",
+          "text": "Nhiệm vụ dân tộc hướng tới thống nhất thị trường hoặc giải phóng dân tộc; nhiệm vụ dân chủ hướng tới xoá bỏ chuyên chế."
+        },
+        {
+          "id": "c",
+          "text": "Hai nhiệm vụ này hoàn toàn khác nhau về mục tiêu cuối cùng."
+        },
+        {
+          "id": "d",
+          "text": "Nhiệm vụ dân tộc chỉ dành cho tầng lớp quý tộc, nhiệm vụ dân chủ dành cho tư sản."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q15",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Trong Cách mạng tư sản Pháp, quần chúng nhân dân được coi là động lực của cách mạng tư sản vì",
+      "options": [
+        {
+          "id": "a",
+          "text": "họ là lực lượng trực tiếp tham gia đấu tranh, quyết định thắng lợi của cách mạng."
+        },
+        {
+          "id": "b",
+          "text": "họ là những người đề ra hệ tư tưởng cho giai cấp tư sản."
+        },
+        {
+          "id": "c",
+          "text": "họ nắm quyền lãnh đạo tối cao sau khi cách mạng thành công."
+        },
+        {
+          "id": "d",
+          "text": "họ có quyền lợi hoàn toàn thống nhất với giai cấp tư sản trong mọi giai đoạn."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q16",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Đặc điểm nổi bật của tiền đề kinh tế dẫn đến cách mạng tư sản là gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kinh tế tư bản chủ nghĩa phát triển trong lòng chế độ phong kiến hoặc thuộc địa."
+        },
+        {
+          "id": "b",
+          "text": "Chế độ phong kiến tạo mọi điều kiện thuận lợi cho công thương nghiệp phát triển."
+        },
+        {
+          "id": "c",
+          "text": "Kinh tế nông nghiệp lạc hậu là động lực chính thức thúc đẩy tư sản làm cách mạng."
+        },
+        {
+          "id": "d",
+          "text": "Sự biến mất hoàn toàn của các rào cản thuế quan phong kiến."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q17",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Quý tộc mới ở Anh khác với quý tộc phong kiến cũ ở điểm nào?",
+      "options": [
+        { "id": "a", "text": "Họ có quyền lực chính trị cao hơn nhà vua." },
+        {
+          "id": "b",
+          "text": "Họ kinh doanh theo phương thức tư bản chủ nghĩa."
+        },
+        { "id": "c", "text": "Họ kiên quyết bảo vệ giáo hội Anh giáo." },
+        { "id": "d", "text": "Họ không có mâu thuẫn gì với chế độ quân chủ." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q18",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Ý nghĩa quan trọng nhất của cuộc Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ là gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thiết lập chế độ quân chủ lập hiến đầu tiên trên thế giới."
+        },
+        {
+          "id": "b",
+          "text": "Giải phóng dân tộc và lập nên nhà nước tư sản đầu tiên ngoài châu Âu."
+        },
+        {
+          "id": "c",
+          "text": "Xoá bỏ hoàn toàn chế độ nô lệ ở miền Nam nước Mỹ."
+        },
+        {
+          "id": "d",
+          "text": "Biến Mỹ thành trung tâm công nghiệp lớn nhất châu Âu."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q19",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Triết học Ánh sáng Pháp có vai trò gì đối với Cách mạng tư sản Pháp?",
+      "options": [
+        { "id": "a", "text": "Là \"ngọn cờ\" tôn giáo để tập hợp quần chúng." },
+        {
+          "id": "b",
+          "text": "Là nền tảng lý luận và vũ khí tư tưởng chuẩn bị cho cuộc cách mạng."
+        },
+        {
+          "id": "c",
+          "text": "Là công cụ để nhà vua xoa dịu sự phẫn nộ của dân nghèo."
+        },
+        { "id": "d", "text": "Là phương tiện để duy trì trật tự xã hội cũ." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q20",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Cách mạng tư sản Anh thế kỉ XVII mượn ngọn cờ \"Thanh giáo\" vì",
+      "options": [
+        {
+          "id": "a",
+          "text": "giai cấp tư sản chưa có hệ tư tưởng riêng để tập hợp quần chúng."
+        },
+        {
+          "id": "b",
+          "text": "Thanh giáo ủng hộ quyền lực tuyệt đối của nhà vua."
+        },
+        {
+          "id": "c",
+          "text": "Thanh giáo là tôn giáo chính thống của nhà nước Anh."
+        },
+        {
+          "id": "d",
+          "text": "Thanh giáo giúp duy trì các đặc quyền của quý tộc cũ."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q21",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Mâu thuẫn bao trùm trong xã hội Pháp trước cách mạng là mâu thuẫn giữa",
+      "options": [
+        { "id": "a", "text": "giai cấp tư sản với giai cấp công nhân." },
+        {
+          "id": "b",
+          "text": "Đẳng cấp thứ ba với các đẳng cấp đặc quyền (Tăng lữ, Quý tộc)."
+        },
+        { "id": "c", "text": "các nước đế quốc với nhân dân thuộc địa." },
+        { "id": "d", "text": "thợ thủ công với các chủ xưởng." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q22",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Nhận xét nào sau đây là đúng về tính chất của các cuộc cách mạng tư sản?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Là những cuộc cách mạng triệt để, xoá bỏ mọi sự áp bức trong xã hội."
+        },
+        {
+          "id": "b",
+          "text": "Là những cuộc cách mạng nhằm thay thế hình thức bóc lột này bằng hình thức bóc lột khác."
+        },
+        {
+          "id": "c",
+          "text": "Là những cuộc cách mạng chỉ mang lại lợi ích cho tầng lớp nông dân."
+        },
+        {
+          "id": "d",
+          "text": "Là những cuộc cách mạng không làm thay đổi bản chất của chế độ phong kiến."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q23",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Từ kết quả của các cuộc cách mạng tư sản, có thể rút ra bài học gì về vai trò của lãnh đạo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cách mạng chỉ thành công khi có sự lãnh đạo của các thế lực phong kiến."
+        },
+        {
+          "id": "b",
+          "text": "Giai cấp lãnh đạo phải đại diện cho phương thức sản xuất tiến bộ và biết tập hợp quần chúng."
+        },
+        {
+          "id": "c",
+          "text": "Lãnh đạo không quan trọng bằng sức mạnh vũ khí."
+        },
+        {
+          "id": "d",
+          "text": "Giai cấp tư sản luôn là lãnh đạo duy nhất và tuyệt đối trong mọi cuộc cách mạng."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q24",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Điểm chung về nhiệm vụ giữa Cách mạng tư sản Pháp và Chiến tranh giành độc lập ở Bắc Mỹ là gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Đều nhằm mục tiêu giải phóng dân tộc khỏi ách thống trị thực dân."
+        },
+        {
+          "id": "b",
+          "text": "Đều nhằm lật đổ chế độ quân chủ chuyên chế trong nước."
+        },
+        { "id": "c", "text": "Đều mở đường cho chủ nghĩa tư bản phát triển." },
+        {
+          "id": "d",
+          "text": "Đều thiết lập chế độ cộng hoà ngay sau khi cách mạng bùng nổ."
+        }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q25",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Cách mạng tư sản Pháp cuối thế kỉ XVIII là một cuộc \"cách mạng vĩ đại\" vì",
+      "options": [
+        { "id": "a", "text": "diễn ra trong thời gian dài nhất lịch sử." },
+        {
+          "id": "b",
+          "text": "giải quyết triệt để các nhiệm vụ dân tộc và dân chủ, có ảnh hưởng quốc tế sâu rộng."
+        },
+        {
+          "id": "c",
+          "text": "không gây ra bất kỳ tổn thất nào về người và của."
+        },
+        {
+          "id": "d",
+          "text": "được lãnh đạo bởi liên minh tư sản và quý tộc mới."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q26",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Một trong những hạn chế chung của các cuộc cách mạng tư sản là gì?",
+      "options": [
+        { "id": "a", "text": "Không thiết lập được nhà nước tư sản." },
+        {
+          "id": "b",
+          "text": "Chưa mang lại quyền lợi thực sự cho đa số quần chúng nhân dân lao động."
+        },
+        { "id": "c", "text": "Ngăn cản sự phát triển của lực lượng sản xuất." },
+        {
+          "id": "d",
+          "text": "Làm cho chế độ phong kiến trở nên vững mạnh hơn."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q27",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Nội dung nào sau đây phản ánh đúng mối quan hệ giữa kinh tế và chính trị trong các cuộc cách mạng tư sản?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kinh tế phát triển độc lập, không chịu tác động của chính trị."
+        },
+        {
+          "id": "b",
+          "text": "Sự phát triển kinh tế tư bản chủ nghĩa đòi hỏi phải thay đổi chế độ chính trị phù hợp."
+        },
+        {
+          "id": "c",
+          "text": "Chế độ chính trị phong kiến luôn thúc đẩy kinh tế tư bản chủ nghĩa phát triển."
+        },
+        {
+          "id": "d",
+          "text": "Cách mạng chính trị nổ ra chỉ để giải quyết các vấn đề tôn giáo đơn thuần."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q28",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Nội dung nào sau đây minh chứng cho tính chất giải phóng dân tộc của Cách mạng tư sản Mỹ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lật đổ sự thống trị của thực dân Anh, thành lập quốc gia mới."
+        },
+        { "id": "b", "text": "Xoá bỏ đặc quyền của giáo hội Thiên chúa giáo." },
+        {
+          "id": "c",
+          "text": "Ban hành Hiến pháp xác lập quyền bầu cử cho mọi người dân."
+        },
+        {
+          "id": "d",
+          "text": "Tịch thu toàn bộ ruộng đất của các chủ nô miền Nam."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q29",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Điểm tương đồng giữa tư tưởng của Mông-te-xki-ơ và Vôn-te là gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Đều muốn duy trì nguyên vẹn quyền lực của nhà vua phong kiến."
+        },
+        {
+          "id": "b",
+          "text": "Đều hướng tới việc bảo vệ quyền tự do và tư hữu của công dân."
+        },
+        {
+          "id": "c",
+          "text": "Đều chủ trương xoá bỏ triệt để mọi hình thức nhà nước."
+        },
+        {
+          "id": "d",
+          "text": "Đều coi tôn giáo là nền tảng duy nhất của xã hội."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-mc-q30",
+      "section": "Phần I: Trắc nghiệm",
+      "type": "multiple-choice",
+      "content": "Sự kiện quần chúng Pháp phá ngục Ba-xti mang biểu tượng gì cho các cuộc cách mạng tư sản sau này?",
+      "options": [
+        { "id": "a", "text": "Sức mạnh của quân đội chuyên nghiệp." },
+        {
+          "id": "b",
+          "text": "Tinh thần đoàn kết quốc tế của giai cấp tư sản."
+        },
+        {
+          "id": "c",
+          "text": "Sức mạnh của quần chúng nhân dân trong việc lật đổ chế độ độc tài, áp bức."
+        },
+        { "id": "d", "text": "Sự sụp đổ của nền kinh tế công thương nghiệp." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-tf-q1",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn tư liệu sau đây: Tư liệu 1: “Tất cả mọi người sinh ra có quyền bình đẳng. Tạo hóa cho họ những quyền không ai có thể xâm phạm được; trong những quyền ấy, có quyền được sống, quyền tự do và quyền mưu cầu hạnh phúc”. (Tuyên ngôn Độc lập của Mỹ năm 1776). Tư liệu 2: “Điều 1. Con người sinh ra đều có quyền tự do và bình đẳng. Những sự phân biệt xã hội chỉ có thể dựa trên lợi ích chung. Điều 17. Quyền tư hữu là quyền bất khả xâm phạm và thiêng liêng không ai có thể bị tước bỏ”. (Tuyên ngôn Nhân quyền và Dân quyền (Pháp), năm 1789)",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Bản Tuyên ngôn Nhân quyền và Dân quyền ra đời từ cuộc cách mạng tư sản Pháp cuối thế kỉ XVIII.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Điểm chung của Tuyên ngôn Độc lập của nước Mĩ và Tuyên ngôn Nhân quyền và Dân quyền của nước Pháp là đề cao quyền con người và quyền công dân.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Bản Tuyên ngôn Nhân quyền và Dân quyền của nước Pháp năm 1789 không đề cao quyền tư hữu cá nhân vì đó là biểu hiện cho sự phân biệt giàu - nghèo trong xã hội.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Trong Tuyên ngôn Độc lập của nước Việt Nam Dân chủ Cộng hòa (2/9/1945), Chủ tịch Hồ Chí Minh đã trích dẫn những câu nói nổi tiếng trong bản Tuyên ngôn Độc lập của nước Mĩ và Tuyên ngôn Nhân quyền và Dân quyền của nước Pháp.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-tf-q2",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau đây: “Các cuộc cách mạng tư sản có hai nhiệm vụ cơ bản là dân tộc và dân chủ. Nhiệm vụ dân tộc là xoá bỏ tình trạng phong kiến cát cứ, đánh đuổi thực dân, giải phóng dân tộc, thống nhất thị trường, tạo thành một quốc gia dân tộc gồm đầy đủ bốn yếu tố: lãnh thổ chung, ngôn ngữ chung, nền văn hóa chung và nền kinh tế chung. Nhiệm vụ dân chủ thể hiện thông qua việc xoá bỏ chế độ phong kiến chuyên chế, xác lập nền dân chủ tư sản, mỗi người dân đều có quyền tự do chính trị, tự do kinh doanh và có quyền tư hữu”. (Đỗ Thanh Bình (chủ biên), Sách giáo khoa Lịch sử 11 bộ Cánh diều, NXB Đại học Sư phạm, 2023, tr 9).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Một trong những nhiệm vụ cơ bản của các cuộc cách mạng tư sản là nhiệm vụ dân tộc.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Cách mạng tư sản Pháp đã xoá bỏ chế độ phong kiến chuyên chế, giải quyết vấn đề ruộng đất cho nông dân. Như vậy, cách mạng tư sản Pháp đã thực hiện nhiệm vụ dân chủ.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mĩ cuối thế kỉ XVIII chỉ thực hiện nhiệm vụ dân tộc.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Cách mạng tư sản Pháp cuối thế kỉ XVIII vừa thực hiện nhiệm vụ dân tộc, vừa thực hiện nhiệm vụ dân chủ.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-tf-q3",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau đây: “Các cuộc cách mạng tư sản đều giành thắng lợi, lật đổ chế độ phong kiến, thực dân và thiết lập chế độ tư bản chủ nghĩa. Do điều kiện lịch sử ở mỗi nước khác nhau nên thắng lợi của các cuộc cách mạng tư sản cũng khác nhau. Cách mạng tư sản Anh đã lật đổ chế độ quân chủ chuyên chế, thiết lập chế độ quân chủ lập hiến. Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mĩ đã lật đổ sự thống trị của thực dân Anh, giành được độc lập dân tộc. Cách mạng tư sản Pháp đã lật đổ chế độ quân chủ chuyên chế, thiết lập chế độ cộng hòa” (Đỗ Thanh Bình (chủ biên), Sách giáo khoa Lịch sử 11 bộ Cánh diều, NXB Đại học Sư phạm, 2023, tr 9).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Mức độ thắng lợi của các cuộc cách mạng tư sản phụ thuộc vào điều kiện lịch sử của mỗi nước.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Sau cuộc cách mạng tư sản thế kỉ XVII, nước Anh thiết lập chế độ Cộng hòa.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Điểm chung của các cuộc cách mạng tư sản là thiết lập chế độ tư bản chủ nghĩa, mở đường cho kinh tế hàng hóa phát triển.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Cách mạng tư sản Anh, Pháp, Mĩ thế kỉ XVII - XVIII đều lật đổ chế độ phong kiến, thiết lập chế độ quân chủ lập hiến.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-tf-q4",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau đây: Tình hình chính trị của nước Anh trước cách mạng: “Ở Anh, nhà vua nắm quyền lực tối cao và vô hạn. Vua Anh tôn trọng quyền quyết định của Quốc hội trong xây dựng luật pháp. Vua đứng đầu Giáo hội Anh (Anh giáo), tiền hành đàn áp các tín đồ Thanh giáo (tôn giáo cải cách), lập ra các tòa án để buộc tội những người chống đối” (Vũ Minh Giang (chủ biên), Sách giáo khoa Lịch sử 11 bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2023, tr 7).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Ở nước Anh trước cách mạng, nhà vua nắm quyền lực tối cao và vô hạn.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Vua Anh tôn trọng quyền quyết định của Quốc hội trong xây dựng luật pháp.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Ở nước Anh trước cách mạng, diễn ra cuộc đấu tranh trên lĩnh vực tư tưởng giữa Anh giáo và Thanh giáo.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Anh giáo là ngọn cờ tư tưởng tiến bộ của tư sản và quý tộc mới ở Anh nhằm chống lại chế độ phong kiến.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-tf-q5",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau đây: “Chiến tranh giành độc lập của 13 thuộc địa của Anh ở Bắc Mĩ đã giải phóng nhân dân bản địa khỏi ách thống trị thực dân, đưa đến sự thành lập nhà nước tư sản đầu tiên ngoài châu Âu, thúc đẩy phong trào giải phóng dân tộc ở khu vực Mĩ Latinh phát triển và có ảnh hưởng tích cực đến phong trào giành độc lập ở nhiều nơi trên thế giới vào cuối thế kỉ XVIII – đầu thế kỉ XIX” (Vũ Minh Giang (chủ biên), Sách giáo khoa Lịch sử 11 bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2023, tr 11).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Chiến tranh giành độc lập của 13 thuộc địa của Anh ở Bắc Mĩ đã giải phóng nhân dân bản địa khỏi ách thống trị thực dân, đưa đến sự thành lập nhà nước tư sản đầu tiên ngoài châu Âu.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Chiến tranh giành độc lập của 13 thuộc địa của Anh ở Bắc Mĩ là cuộc cách mạng tư sản vĩ đại và triệt để nhất trong các thế kỉ XVI - XIX.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Chiến tranh giành độc lập của 13 thuộc địa của Anh ở Bắc Mĩ đã lật đổ ách thống trị của thực dân dân, đưa đến sự thành lập nhà nước dân chủ tư sản đầu tiên trên thế giới.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Chiến tranh giành độc lập của 13 thuộc địa của Anh ở Bắc Mĩ thắng lợi đã thúc đẩy phong trào đấu tranh giành độc lập ở nhiều nước trên thế giới.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-tf-q6",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau đây: “Hiện tượng “Cừu ăn thịt người” là câu nói của Tô – mát Mo – rơ miêu tả thảm cảnh của người nông dân Anh trong phong trào “rào đất cướp ruộng” cuối thế kỉ XV đầu thế kỉ XVI. Quý tộc mới (quý tộc tư sản hóa) đã đuổi nông dân ra khỏi những mảnh đất mà họ đã từng canh tác để biến thành đồng cỏ nuôi cừu, kinh doanh thu lợi nhuận, tạo ra sự tích lũy tư bản nguyên thủy” (Hà Minh Hồng (chủ biên), Sách giáo khoa Lịch sử 11 bộ Chân trời sáng tạo, NXB Giáo dục Việt Nam, 2023, tr 5).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Cuối thế kỉ XV – đầu thế kỉ XVI, phương thức sản xuất tư bản chủ nghĩa đã thâm nhập mạnh vào nông nghiệp Anh.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Nguyên nhân chủ yếu dẫn đến phong trào “rào đất cướp ruộng” ở Anh là do sự phát triển mạnh mẽ của ngành công nghiệp len dạ.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Sự phát triển của kinh tế tư bản chủ nghĩa trong nông nghiệp làm xuất hiện tầng lớp quý tộc mới, sau đó đã liên minh với tư sản chống lại chế độ phong kiến Anh.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Phong trào “rào đất cướp ruộng” đã góp phần cải thiện đời sống của nông dân Anh trước cách mạng tư sản.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-tf-q7",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn trích dưới đây và trả lời các ý hỏi: “Vì sao mà Mỹ làm cách mạng? 1. Có bao nhiêu thổ sản, Mỹ phải cung cấp cho Anh hết, không được bán cho nước khác. 2. Dân Mỹ không được lập ra lò máy và hội buôn bán. 3. Các nước không được vào buôn bán với Mỹ, chỉ Anh được buôn bán mà thôi. Vì ba điều ấy, lại thêm thuế má nặng nề, làm cho kinh tế rất khốn đốn...” (Hồ Chí Minh, Toàn tập, Tập 2, NXB Chính trị quốc gia Sự thật, Hà Nội, 2011, tr. 290)",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Đoạn trích trên chỉ ra những tiền đề về chính trị dẫn đến cách mạng Mĩ.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Những chính sách của thực dân Anh nhằm kìm hãm sự phát triển kinh tế của 13 thuộc địa ở Bắc Mĩ.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Theo Hồ Chí Minh, một trong những nguyên nhân khiến dân Mỹ \"tẩy chay\" Anh là do chính sách thuế má nặng nề.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Nội dung đoạn trích cho thấy cách mạng Mỹ nổ ra nhằm mục tiêu giải quyết nhiệm vụ dân chủ là chủ yếu.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-giua-ky-1-bai-1-tf-q8",
+      "section": "Phần II: Trắc nghiệm Đúng/Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn trích dưới đây và trả lời các ý hỏi: “Không phải không có lí do mà cuộc Cách mạng Pháp được gọi là cuộc cách mạng vĩ đại... nó đã phục vụ được nhiều, khiến cho cả thế kỉ XIX, một thế kỉ đã đem lại văn minh và văn hoá cho toàn thể loài người, đã trôi qua dưới dấu hiệu của cuộc Cách mạng Pháp.” (V. I. Lê-nin, Toàn tập, Tập 38, NXB Chính trị quốc gia, Hà Nội, 2006, tr. 444)",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Lê-nin đánh giá cao tầm vóc và ảnh hưởng quốc tế của Cách mạng tư sản Pháp.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Theo đoạn trích, Cách mạng Pháp chỉ có ý nghĩa đối với sự phát triển của riêng nước Pháp trong thế kỉ XIX.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Cách mạng Pháp được gọi là \"vĩ đại\" vì nó đã đặt nền móng cho nền văn minh và văn hoá của nhân loại trong một thời gian dài.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Ý kiến của Lê-nin gián tiếp khẳng định nhiệm vụ dân tộc và dân chủ của Cách mạng Pháp đã được thực hiện một cách triệt để.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    }
+  ]
+}
