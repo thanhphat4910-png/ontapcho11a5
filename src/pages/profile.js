@@ -63,12 +63,34 @@ export function renderProfilePage(app, subjects) {
       app.innerHTML = `<p style="text-align:center; padding: 2rem;">⏳ Đang tải lại bài làm cũ...</p>`;
 
       try {
-        const subject = subjects.find((s) => s.id === record.subjectId);
-        const exam = subject.exams.find((ex) => ex.id === record.examId);
-        const response = await fetch(exam.path);
-        const examData = await response.json();
+        // Tạo subject/exam giả lập để không bị lỗi nếu môn học không tồn tại trong mảng gốc
+        const subject = subjects.find((s) => s.id === record.subjectId) || {
+          id: record.subjectId,
+          name: record.subjectName,
+        };
+        const exam = { id: record.examId, title: record.examTitle };
 
-        // Gọi hàm hiển thị kết quả với chế độ isReview = true
+        let examData;
+        if (record.examSnapshot) {
+          // Ưu tiên dùng dữ liệu đã lưu (dành cho đề random, retry)
+          examData = record.examSnapshot;
+        } else {
+          // Fallback: Đi fetch file JSON nếu là đề thường cũ
+          const originalSubject = subjects.find(
+            (s) => s.id === record.subjectId,
+          );
+          if (originalSubject && originalSubject.exams) {
+            const originalExam = originalSubject.exams.find(
+              (ex) => ex.id === record.examId,
+            );
+            if (originalExam && originalExam.path) {
+              const response = await fetch(originalExam.path);
+              examData = await response.json();
+            }
+          }
+          if (!examData) throw new Error("Không tìm thấy file đề gốc");
+        }
+
         renderResultPage(
           app,
           subject,
@@ -79,7 +101,8 @@ export function renderProfilePage(app, subjects) {
         );
         window.scrollTo(0, 0);
       } catch (error) {
-        alert("Không thể tải lại dữ liệu đề thi này!");
+        console.error(error);
+        alert("Không thể tải lại dữ liệu đề thi này! Lỗi: " + error.message);
         renderProfilePage(app, subjects);
       }
     });

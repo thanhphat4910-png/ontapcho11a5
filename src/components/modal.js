@@ -75,7 +75,7 @@ export function openSettingsModal() {
                     <div class="settings-row">
                         <div class="settings-info">
                             <div class="settings-text">
-                                <div class="settings-label">Xáo trộn đề thi</div>
+                                <div class="settings-label">Xáo trộn</div>
                                 <div class="settings-desc muted">Đảo thứ tự câu hỏi và đáp án</div>
                             </div>
                         </div>

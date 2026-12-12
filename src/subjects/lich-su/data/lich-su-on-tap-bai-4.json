@@ -1,0 +1,818 @@
+{
+  "id": "lich-su-on-tap-bai-4",
+  "title": "Chủ đề 2: Chủ nghĩa xã hội từ năm 1917 đến nay - Bài 4: Chủ nghĩa xã hội từ sau Chiến tranh thế giới thứ hai đến nay",
+  "duration": 45,
+  "questions": [
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q1",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sau Chiến tranh thế giới thứ hai, yếu tố thuận lợi nào giúp nhân dân các nước Đông Âu nổi dậy giành chính quyền?",
+      "options": [
+        { "id": "a", "text": "Sự suy yếu của tất cả các nước tư bản." },
+        {
+          "id": "b",
+          "text": "Thắng lợi của Hồng quân Liên Xô tiêu diệt phát xít."
+        },
+        { "id": "c", "text": "Sự giúp đỡ trực tiếp của quân đội Mỹ." },
+        { "id": "d", "text": "Cuộc cách mạng khoa học kĩ thuật bùng nổ." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q2",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Quốc gia nào sau đây thuộc hệ thống các nước dân chủ nhân dân Đông Âu?",
+      "options": [
+        { "id": "a", "text": "Pháp." },
+        { "id": "b", "text": "Anh." },
+        { "id": "c", "text": "Ba Lan." },
+        { "id": "d", "text": "Hy Lạp." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q3",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ở châu Á, quốc gia nào đã hoàn thành cách mạng dân tộc dân chủ nhân dân và lựa chọn con đường đi lên chủ nghĩa xã hội ngay sau đó?",
+      "options": [
+        { "id": "a", "text": "Nhật Bản." },
+        { "id": "b", "text": "Thái Lan." },
+        { "id": "c", "text": "Trung Quốc." },
+        { "id": "d", "text": "Ấn Độ." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q4",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một trong những nhiệm vụ trọng tâm của các nước Đông Âu trong giai đoạn 1945 - 1949 là",
+      "options": [
+        { "id": "a", "text": "tiến hành cải cách ruộng đất." },
+        { "id": "b", "text": "thực hiện công nghiệp hóa toàn quốc." },
+        { "id": "c", "text": "xây dựng hệ thống định vị vệ tinh." },
+        { "id": "d", "text": "phóng tàu vũ trụ vào không gian." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q5",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Quốc gia nào ở khu vực Mỹ La-tinh kiên định đi theo con đường xã hội chủ nghĩa?",
+      "options": [
+        { "id": "a", "text": "Bra-xin." },
+        { "id": "b", "text": "Cu-ba." },
+        { "id": "c", "text": "Ác-hen-ti-na." },
+        { "id": "d", "text": "Mê-hi-cô." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q6",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sau năm 1945, chủ nghĩa xã hội đã phát triển từ phạm vi một nước trở thành",
+      "options": [
+        { "id": "a", "text": "một tổ chức thương mại quốc tế." },
+        { "id": "b", "text": "một hệ thống thế giới." },
+        { "id": "c", "text": "một liên minh quân sự duy nhất." },
+        { "id": "d", "text": "một tổ chức hòa bình khu vực." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q7",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong giai đoạn 1949 - 1970, các nước Đông Âu trở thành những quốc gia có nền kinh tế như thế nào?",
+      "options": [
+        { "id": "a", "text": "Thuần túy nông nghiệp lạc hậu." },
+        { "id": "b", "text": "Công nghiệp và nông nghiệp phát triển." },
+        { "id": "c", "text": "Chỉ tập trung vào du lịch và dịch vụ." },
+        { "id": "d", "text": "Phụ thuộc hoàn toàn vào viện trợ phương Tây." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q8",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Quốc gia nào ở Đông Nam Á chính thức đi lên con đường xây dựng chủ nghĩa xã hội sau khi hoàn thành cách mạng giải phóng đất nước vào năm 1975?",
+      "options": [
+        { "id": "a", "text": "In-đô-nê-xi-a." },
+        { "id": "b", "text": "Phi-lip-pin." },
+        { "id": "c", "text": "Lào." },
+        { "id": "d", "text": "Ma-lay-xi-a." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q9",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một trong những thành tựu nổi bật về khoa học - công nghệ của Trung Quốc trong giai đoạn cải cách mở cửa là",
+      "options": [
+        { "id": "a", "text": "phát triển công nghệ trí tuệ nhân tạo." },
+        { "id": "b", "text": "duy trì mô hình kinh tế tập trung." },
+        { "id": "c", "text": "tập trung vào nông nghiệp độc canh." },
+        { "id": "d", "text": "xóa bỏ hoàn toàn các đặc khu kinh tế." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q10",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nguyên nhân trực tiếp dẫn đến sự tan rã của chế độ xã hội chủ nghĩa ở Đông Âu là do",
+      "options": [
+        { "id": "a", "text": "sự can thiệp của quân đội các nước láng giềng." },
+        { "id": "b", "text": "cuộc khủng hoảng kinh tế - xã hội trầm trọng." },
+        {
+          "id": "c",
+          "text": "sự phát triển quá nhanh của công nghệ thông tin."
+        },
+        { "id": "d", "text": "sự biến đổi khí hậu toàn cầu." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q11",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đặc điểm chung của các nước Trung Quốc, Việt Nam, Lào từ năm 1991 đến nay là",
+      "options": [
+        {
+          "id": "a",
+          "text": "tiến hành cải cách, đổi mới, kiên định đi lên CNXH."
+        },
+        { "id": "b", "text": "quay trở lại mô hình kinh tế bao cấp." },
+        { "id": "c", "text": "gia nhập các khối quân sự của Mỹ." },
+        { "id": "d", "text": "từ bỏ vai trò lãnh đạo của Đảng Cộng sản." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q12",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Thành phố nào sau đây là đặc khu kinh tế hàng đầu, biểu tượng cho sự phát triển thần tốc của Trung Quốc?",
+      "options": [
+        { "id": "a", "text": "Bắc Kinh." },
+        { "id": "b", "text": "Thượng Hải." },
+        { "id": "c", "text": "Thâm Quyến." },
+        { "id": "d", "text": "Quảng Châu." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q13",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hệ thống giáo dục và y tế miễn phí là thành tựu tiêu biểu của quốc gia xã hội chủ nghĩa nào ở Mỹ La-tinh?",
+      "options": [
+        { "id": "a", "text": "Chi-lê." },
+        { "id": "b", "text": "Cu-ba." },
+        { "id": "c", "text": "Pê-ru." },
+        { "id": "d", "text": "Ha-i-ti." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q14",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sự kiện nào đánh dấu chế độ xã hội chủ nghĩa ở Liên Xô chấm dứt sau hơn 7 thập kỉ tồn tại?",
+      "options": [
+        { "id": "a", "text": "Bức tường Béc-lin sụp đổ." },
+        { "id": "b", "text": "Nhà nước Liên bang Xô viết tan rã." },
+        { "id": "c", "text": "Mỹ ban hành lệnh cấm vận." },
+        { "id": "d", "text": "Chiến tranh lạnh kết thúc." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q15",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nội dung nào sau đây phản ánh đúng tính chất của các nước Đông Âu trong giai đoạn 1945 - 1949?",
+      "options": [
+        { "id": "a", "text": "Là những nước tư bản chủ nghĩa hoàn thiện." },
+        {
+          "id": "b",
+          "text": "Là các nước dân chủ nhân dân tiến tới xây dựng CNXH."
+        },
+        {
+          "id": "c",
+          "text": "Là các nước phụ thuộc hoàn toàn vào phát xít Đức."
+        },
+        { "id": "d", "text": "Là những nước quân chủ chuyên chế." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q16",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sự mở rộng của chủ nghĩa xã hội ở châu Á và Mỹ La-tinh có ý nghĩa như thế nào đối với hệ thống thế giới?",
+      "options": [
+        { "id": "a", "text": "Làm thu hẹp phạm vi ảnh hưởng của CNXH." },
+        {
+          "id": "b",
+          "text": "Đánh dấu sự sụp đổ hoàn toàn của chủ nghĩa thực dân."
+        },
+        {
+          "id": "c",
+          "text": "Tăng cường sức mạnh của CNXH trên phạm vi toàn cầu."
+        },
+        { "id": "d", "text": "Chấm dứt sự đối đầu giữa các cường quốc." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q17",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sự sụp đổ của mô hình chủ nghĩa xã hội ở Đông Âu và Liên Xô chỉ là sự sụp đổ của một mô hình cụ thể vì",
+      "options": [
+        {
+          "id": "a",
+          "text": "lý tưởng CNXH vẫn tồn tại và được các nước khác kế thừa."
+        },
+        {
+          "id": "b",
+          "text": "các nước này vẫn giữ nguyên chế độ kinh tế bao cấp."
+        },
+        {
+          "id": "c",
+          "text": "các thế lực thù địch đã bị tiêu diệt hoàn toàn."
+        },
+        {
+          "id": "d",
+          "text": "đây là bước lùi tất yếu để quay lại chế độ tư bản."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q18",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một trong những sai lầm nghiêm trọng trong quá trình cải tổ ở Liên Xô là",
+      "options": [
+        { "id": "a", "text": "quá tập trung vào phát triển khoa học vũ trụ." },
+        { "id": "b", "text": "xóa bỏ vai trò lãnh đạo của Đảng Cộng sản." },
+        { "id": "c", "text": "áp dụng quá sớm thành tựu cách mạng công nghệ." },
+        { "id": "d", "text": "ưu tiên phát triển nông nghiệp hàng hóa." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q19",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Thành tựu cải cách mở cửa của Trung Quốc về kinh tế cho thấy sự đúng đắn của việc",
+      "options": [
+        {
+          "id": "a",
+          "text": "duy trì triệt để cơ chế quản lý tập trung quan liêu."
+        },
+        {
+          "id": "b",
+          "text": "chuyển đổi sang nền kinh tế thị trường định hướng XHCN."
+        },
+        { "id": "c", "text": "hạn chế tối đa quan hệ thương mại với quốc tế." },
+        {
+          "id": "d",
+          "text": "quốc hữu hóa toàn bộ tư liệu sản xuất nông nghiệp."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q20",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sự kiên trì con đường XHCN của Cu-ba từ sau năm 1991 có tác động như thế nào đến khu vực Mỹ La-tinh?",
+      "options": [
+        { "id": "a", "text": "Làm bùng nổ các cuộc cách mạng bạo động." },
+        {
+          "id": "b",
+          "text": "Cổ vũ phong trào đấu tranh bảo vệ độc lập, chủ quyền."
+        },
+        { "id": "c", "text": "Khiến các nước láng giềng rơi vào khủng hoảng." },
+        { "id": "d", "text": "Buộc Mỹ phải dỡ bỏ hoàn toàn lệnh cấm vận." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q21",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Điểm tương đồng trong công cuộc đổi mới ở Việt Nam và cải cách ở Trung Quốc là",
+      "options": [
+        { "id": "a", "text": "đều lấy phát triển kinh tế làm trọng tâm." },
+        {
+          "id": "b",
+          "text": "đều tiến hành đa nguyên chính trị, đa đảng đối lập."
+        },
+        {
+          "id": "c",
+          "text": "đều ưu tiên phát triển công nghiệp nặng hơn nông nghiệp."
+        },
+        {
+          "id": "d",
+          "text": "đều dựa hoàn toàn vào nguồn vốn vay từ phương Tây."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q22",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Việc áp dụng máy móc mô hình kinh tế tập trung quan liêu lại dẫn đến khủng hoảng ở Liên Xô và Đông Âu vì đã",
+      "options": [
+        {
+          "id": "a",
+          "text": "thúc đẩy sự cạnh tranh quá mức giữa các xí nghiệp."
+        },
+        {
+          "id": "b",
+          "text": "làm triệt tiêu động lực lao động và chậm đổi mới."
+        },
+        {
+          "id": "c",
+          "text": "quá chú trọng vào nhu cầu của thị trường tự do."
+        },
+        { "id": "d", "text": "đòi hỏi trình độ công nghệ thông tin quá cao." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q23",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ý nghĩa quan trọng nhất của những thành tựu chủ nghĩa xã hội từ năm 1991 đến nay là gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chứng minh CNXH có sức sống và triển vọng thực sự."
+        },
+        {
+          "id": "b",
+          "text": "Xóa bỏ hoàn toàn khoảng cách giàu nghèo trên thế giới."
+        },
+        {
+          "id": "c",
+          "text": "Giúp các nước XHCN trở thành cường quốc quân sự số một."
+        },
+        {
+          "id": "d",
+          "text": "Khiến chủ nghĩa tư bản không còn tồn tại trên thực tế."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q24",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nội dung nào sau đây giải thích đúng về vai trò của khoa học - công nghệ đối với sự phát triển của CNXH?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Là yếu tố quyết định dẫn đến sự sụp đổ của hệ thống XHCN."
+        },
+        {
+          "id": "b",
+          "text": "Là động lực then chốt để nâng cao năng suất và sinh tồn."
+        },
+        {
+          "id": "c",
+          "text": "Chỉ có tác dụng trong lĩnh vực quốc phòng và an ninh."
+        },
+        {
+          "id": "d",
+          "text": "Là rào cản khiến người dân không tin vào chế độ."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q25",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Bài học kinh nghiệm lớn nhất rút ra cho Việt Nam từ sự sụp đổ của CNXH ở Liên Xô và Đông Âu là",
+      "options": [
+        {
+          "id": "a",
+          "text": "phải kiên định con đường XHCN nhưng cần linh hoạt, đổi mới phù hợp thực tiễn."
+        },
+        {
+          "id": "b",
+          "text": "phải thực hiện đa nguyên chính trị để tranh thủ sự giúp đỡ của quốc tế."
+        },
+        {
+          "id": "c",
+          "text": "phải tập trung toàn bộ nguồn lực vào chạy đua vũ trang với các nước lớn."
+        },
+        {
+          "id": "d",
+          "text": "không nên mở cửa hội nhập để tránh sự chống phá của các lực lượng thù địch."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q26",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sự thành công của Trung Quốc trong việc phát triển hệ thống đường sắt cao tốc và định vị Bắc Đẩu chứng tỏ điều gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trung Quốc đã vượt xa mức phát triển của tất cả các nước tư bản."
+        },
+        {
+          "id": "b",
+          "text": "CNXH hoàn toàn có khả năng dẫn đầu trong các lĩnh vực công nghệ cao."
+        },
+        {
+          "id": "c",
+          "text": "Nguồn nhân lực chất lượng cao chỉ có ở các nước xã hội chủ nghĩa."
+        },
+        {
+          "id": "d",
+          "text": "Sự phát triển khoa học chỉ nhằm mục đích phục vụ xuất khẩu."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q27",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Điểm khác biệt cơ bản giữa cuộc cải cách của Trung Quốc từ năm 1978 với cuộc cải tổ của Liên Xô từ năm 1985 là gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trung Quốc cải cách kinh tế trước, Liên Xô tập trung vào chính trị."
+        },
+        {
+          "id": "b",
+          "text": "Trung Quốc giữ vững vai trò lãnh đạo của Đảng, Liên Xô thì không."
+        },
+        {
+          "id": "c",
+          "text": "Liên Xô nhận được sự ủng hộ của nhân dân, Trung Quốc thì không."
+        },
+        {
+          "id": "d",
+          "text": "Trung Quốc chú trọng công nghiệp nặng, Liên Xô tập trung nông nghiệp."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q28",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hành động nào sau đây của thanh niên Việt Nam hiện nay thể hiện tinh thần tham gia đóng góp vào công cuộc xây dựng CNXH?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chỉ quan tâm đến lợi ích cá nhân và sự phát triển của bản thân."
+        },
+        {
+          "id": "b",
+          "text": "Tích cực học tập, nghiên cứu khoa học và rèn luyện đạo đức."
+        },
+        {
+          "id": "c",
+          "text": "Tuyệt đối không sử dụng các sản phẩm công nghệ của nước ngoài."
+        },
+        {
+          "id": "d",
+          "text": "Tìm cách ra nước ngoài định cư để có đời sống vật chất tốt hơn."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q29",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Việc Việt Nam trở thành nước đang phát triển có thu nhập trung bình sau đổi mới đã khẳng định",
+      "options": [
+        {
+          "id": "a",
+          "text": "CNXH không còn phù hợp với xu thế phát triển của thời đại."
+        },
+        {
+          "id": "b",
+          "text": "con đường đi lên CNXH là hoàn toàn phù hợp với thực tiễn Việt Nam."
+        },
+        {
+          "id": "c",
+          "text": "Việt Nam đã hoàn thành mục tiêu trở thành nước công nghiệp hiện đại."
+        },
+        {
+          "id": "d",
+          "text": "sự giúp đỡ của các nước Đông Âu là yếu tố quyết định thành công."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-mc-q30",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nhận định nào dưới đây là đúng về triển vọng của chủ nghĩa xã hội trên thế giới hiện nay?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CNXH đang trên đà sụp đổ hoàn toàn và không còn sức sống."
+        },
+        {
+          "id": "b",
+          "text": "CNXH vẫn là một lực lượng quan trọng, đóng góp vào hòa bình và phát triển."
+        },
+        {
+          "id": "c",
+          "text": "Các nước XHCN đang dần chuyển sang chế độ quân chủ chuyên chế."
+        },
+        {
+          "id": "d",
+          "text": "Hệ thống XHCN thế giới sẽ phục hồi nguyên trạng như trước năm 1991."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-tf-q1",
+      "section": "Phần II: Trắc nghiệm Đúng / Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau: \"Thắng lợi của Hồng quân Liên Xô trong việc tiêu diệt chủ nghĩa phát xít ở châu Âu đã tạo điều kiện thuận lợi cho nhân dân các nước Đông Âu nổi dậy giành chính quyền. Dưới sự lãnh đạo của các đảng cộng sản và công nhân, hàng loạt nhà nước dân chủ nhân dân đã được thành lập ở Đông Âu. Các quốc gia này bao gồm Ba Lan, Ru-ma-ni, Hung-ga-ri, Tiệp Khắc, Nam Tư, An-ba-ni, Bun-ga-ri và sau đó là Cộng hoà Dân chủ Đức. Trong giai đoạn đầu, các nước này tập trung thực hiện những nhiệm vụ của cách mạng dân chủ nhân dân như cải cách ruộng đất và quốc hữu hóa tài sản của tư bản phát xít. Đây là bước đệm quan trọng để các nước Đông Âu tiến lên con đường xây dựng chủ nghĩa xã hội.\" (Vũ Minh Giang (chủ biên), Sách giáo khoa Lịch sử 11 bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2023, tr 23).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Hồng quân Liên Xô đóng vai trò quyết định tạo điều kiện khách quan cho cách mạng Đông Âu thắng lợi.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Trong giai đoạn 1945-1949, tất cả các nước Đông Âu đã hoàn thành việc xây dựng chủ nghĩa xã hội.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Việc thành lập nhà nước dân chủ nhân dân ở Đông Âu đã làm thay đổi bản đồ chính trị châu Âu sau chiến tranh.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Sự ra đời của các nước Đông Âu là minh chứng cho sự thắng lợi của phong trào giải phóng dân tộc theo con đường XHCN.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-tf-q2",
+      "section": "Phần II: Trắc nghiệm Đúng / Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau: \"Từ tháng 12 năm 1978, Trung Quốc bắt đầu thực hiện công cuộc cải cách và mở cửa dưới sự lãnh đạo của Đảng Cộng sản. Mục tiêu cốt lõi là chuyển đổi từ nền kinh tế tập trung sang nền kinh tế thị trường xã hội chủ nghĩa để giải phóng sức sản xuất. Sau hơn bốn thập kỉ, Trung Quốc đã đạt được những thành tựu 'thần kỳ' về kinh tế với tốc độ tăng trưởng GDP bình quân hàng năm đạt 9,5%. Từ một quốc gia nghèo nàn, Trung Quốc đã vươn lên trở thành nền kinh tế lớn thứ hai thế giới từ năm 2010. Những thành tựu này không chỉ nâng cao đời sống nhân dân mà còn khẳng định vị thế cường quốc của Trung Quốc trên trường quốc tế.\" (Đỗ Thanh Bình (chủ biên), Sách giáo khoa Lịch sử 11 bộ Cánh diều, NXB Đại học Sư phạm, 2023, tr 27).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Công cuộc cải cách mở cửa ở Trung Quốc bắt đầu thực hiện từ nửa sau thập kỷ 70 của thế kỷ XX.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Trung Quốc vẫn duy trì mô hình kinh tế kế hoạch hóa tập trung tuyệt đối sau cải cách.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Thành tựu của Trung Quốc chứng minh tính ưu việt của mô hình kinh tế thị trường định hướng xã hội chủ nghĩa.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Sự phát triển kinh tế của Trung Quốc đã xóa bỏ hoàn toàn sự cạnh tranh từ các nước tư bản chủ nghĩa.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-tf-q3",
+      "section": "Phần II: Trắc nghiệm Đúng / Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau: \"Mặc dù phải đối mặt với chính sách bao vây, cấm vận khắc nghiệt của Mỹ trong nhiều thập kỷ, Cu-ba vẫn kiên định con đường xã hội chủ nghĩa. Chính phủ cách mạng Cu-ba đã thực hiện những chính sách xã hội tiến bộ, ưu tiên hàng đầu cho y tế và giáo dục. Hiện nay, Cu-ba là một trong những quốc gia có hệ thống y tế công cộng và tỷ lệ biết chữ cao nhất thế giới. Từ năm 1991, Cu-ba tiến hành cải cách kinh tế từng bước, đa dạng hóa các ngành nghề như du lịch, công nghệ sinh học và khai thác dầu khí. Sự tồn tại và phát triển của Cu-ba là nguồn cảm hứng lớn cho các phong trào cánh tả và độc lập dân tộc ở khu vực Mỹ La-tinh.\" (Hà Minh Hồng (chủ biên), Sách giáo khoa Lịch sử 11 bộ Chân trời sáng tạo, NXB Giáo dục Việt Nam, 2023, tr 28).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Mỹ luôn thực hiện chính sách hữu nghị và hỗ trợ kinh tế đối với quốc đảo Cu-ba.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Y tế và giáo dục là hai lĩnh vực thành tựu rực rỡ nhất thể hiện bản chất tốt đẹp của chế độ XHCN ở Cu-ba.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Việc Cu-ba đa dạng hóa kinh tế sau năm 1991 là sự thay đổi về mục tiêu chính trị của đất nước.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Cu-ba là 'ngọn hải đăng' cổ vũ tinh thần chống chủ nghĩa đế quốc cho các dân tộc ở khu vực Mỹ La-tinh.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-tf-q4",
+      "section": "Phần II: Trắc nghiệm Đúng / Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau: \"Nguyên nhân dẫn đến sự sụp đổ của chủ nghĩa xã hội ở Đông Âu và Liên Xô là tổng hợp của nhiều yếu tố chủ quan và khách quan. Thứ nhất là do đường lối lãnh đạo mang tính chủ quan, duy ý chí, chậm đổi mới cơ chế quản lý kinh tế kéo dài. Thứ hai, những thành tựu của cách mạng khoa học - công nghệ không được áp dụng kịp thời làm năng suất lao động giảm sút. Thứ ba là những sai lầm nghiêm trọng trong quá trình cải tổ, đặc biệt là việc xóa bỏ vai trò lãnh đạo của Đảng Cộng sản. Cuối cùng là sự chống phá điên cuồng của các thế lực thù địch thông qua chiến lược 'diễn biến hòa bình'. Sự sụp đổ này là một tổn thất lớn nhưng cũng để lại nhiều bài học đắt giá cho công cuộc xây dựng chủ nghĩa xã hội hiện nay.\" (Vũ Minh Giang (chủ biên), Sách giáo khoa Lịch sử 11 bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2023, tr 25).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Sự chống phá của các thế lực thù địch là nguyên nhân duy nhất dẫn đến sự tan rã của Liên Xô.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Việc duy trì quá lâu mô hình kinh tế tập trung quan liêu bao cấp là một nguyên nhân gốc rễ gây trì trệ.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Sai lầm về đường lối chính trị trong quá trình cải tổ đã đẩy cuộc khủng hoảng lên mức không thể cứu vãn.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Sự sụp đổ của Liên Xô là bằng chứng cho thấy học thuyết Mác - Lênin đã hoàn toàn lỗi thời.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-tf-q5",
+      "section": "Phần II: Trắc nghiệm Đúng / Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn tư liệu sau: \"Việt Nam bắt đầu công cuộc Đổi mới từ năm 1986 trong bối cảnh đất nước khủng hoảng kinh tế - xã hội trầm trọng. Qua hơn 35 năm, Việt Nam đã đạt được những thành tựu to lớn có ý nghĩa lịch sử, đưa đất nước ra khỏi tình trạng kém phát triển. Đời sống vật chất và tinh thần của nhân dân được cải thiện rõ rệt, tỷ lệ hộ nghèo giảm mạnh, quy mô kinh tế tăng nhanh. Việt Nam đã thiết lập quan hệ ngoại giao với hầu hết các nước trên thế giới và tham gia tích cực vào các tổ chức quốc tế. Những kết quả đó khẳng định con đường đi lên chủ nghĩa xã hội mà Đảng và nhân dân ta lựa chọn là hoàn toàn đúng đắn.\" (Vũ Minh Giang (chủ biên), Sách giáo khoa Lịch sử 11 bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2023, tr 25).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Công cuộc Đổi mới ở Việt Nam diễn ra trong điều kiện kinh tế đất nước đang phát triển ổn định.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Một trong những thành tựu quan trọng của Đổi mới là nâng cao đời sống người dân và hội nhập quốc tế.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Việt Nam thực hiện đổi mới nhưng vẫn kiên định mục tiêu độc lập dân tộc và chủ nghĩa xã hội.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Thành tựu của Việt Nam cho thấy mô hình xã hội chủ nghĩa hiện nay hoàn toàn giống với mô hình trước năm 1986.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-tf-q6",
+      "section": "Phần II: Trắc nghiệm Đúng / Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn tư liệu sau: \"Từ sau năm 1991, mặc dù hệ thống xã hội chủ nghĩa thế giới không còn tồn tại theo nghĩa cũ, nhưng các nước XHCN còn lại vẫn tiếp tục phát triển. Trung Quốc, Việt Nam, Lào, Cu-ba và cả Bắc Triều Tiên vẫn kiên định con đường đã chọn dù gặp nhiều khó khăn. Các nước này đã chủ động thích ứng, tiến hành cải cách để sinh tồn và phát triển trong bối cảnh toàn cầu hóa. Những thành tựu về kinh tế của Trung Quốc và Việt Nam đã khiến cộng đồng quốc tế phải nhìn nhận lại về tiềm năng của CNXH. Điều này cho thấy chủ nghĩa xã hội không hề biến mất mà đang chuyển mình mạnh mẽ để phù hợp với thời đại mới.\" (Đỗ Thanh Bình (chủ biên), Sách giáo khoa Lịch sử 11 bộ Cánh diều, NXB Đại học Sư phạm, 2023, tr 29-30).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Sau năm 1991, trên thế giới không còn quốc gia nào theo chế độ xã hội chủ nghĩa.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Toàn cầu hóa là một thách thức nhưng cũng là cơ hội để các nước XHCN hiện nay thích ứng và phát triển.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Sự phát triển của các nước XHCN hiện nay góp phần duy trì tính đa dạng của các mô hình phát triển trên thế giới.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Các nước XHCN hiện nay đều thực hiện đa nguyên chính trị giống như các nước phương Tây để thành công.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-tf-q7",
+      "section": "Phần II: Trắc nghiệm Đúng / Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn tư liệu sau: \"Thâm Quyến – một làng chài nhỏ bé vào năm 1980, nay đã trở thành trung tâm công nghệ cao hàng đầu của Trung Quốc và thế giới. Đây là một trong năm đặc khu kinh tế đầu tiên được xây dựng nhằm thí điểm các chính sách ưu đãi, thu hút đầu tư nước ngoài. Thâm Quyến là biểu tượng cho sự thành công của chính sách mở cửa, nơi hội tụ các tập đoàn công nghệ lớn như Huawei, Tencent. Sự phát triển thần tốc của thành phố này cho thấy sức mạnh của sự sáng tạo và đổi mới trong mô hình XHCN đặc sắc Trung Quốc. Hiện nay, Thâm Quyến đóng vai trò đầu tàu dẫn dắt sự phát triển của vùng vịnh lớn Quảng Đông - Hồng Kông - Ma-cao.\" (Hà Minh Hồng (chủ biên), Sách giáo khoa Lịch sử 11 bộ Chân trời sáng tạo, NXB Giáo dục Việt Nam, 2023, tr 27).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Thâm Quyến là một thành phố cổ kính có truyền thống công nghiệp lâu đời của Trung Quốc.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Sự thành công của Thâm Quyến là kết quả của chính sách xây dựng các đặc khu kinh tế thí điểm.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Thành phố này hiện nay chỉ tập trung phát triển các ngành công nghiệp nặng như thép và khai khoáng.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Mô hình Thâm Quyến là bài học quý báu về việc kết hợp sức mạnh dân tộc với thu hút nguồn lực bên ngoài.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-on-tap-bai-4-tf-q8",
+      "section": "Phần II: Trắc nghiệm Đúng / Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn tư liệu sau: \"Cộng hòa Dân chủ Nhân dân Lào tiến lên con đường xây dựng chủ nghĩa xã hội sau chiến thắng vang dội năm 1975. Từ năm 1986, dưới sự lãnh đạo của Đảng Nhân dân Cách mạng Lào, đất nước tiến hành công cuộc đổi mới toàn diện. Lào tập trung vào hai nhiệm vụ chiến lược là xây dựng, bảo vệ đất nước và hội nhập quốc tế sâu rộng. Sau hơn 35 năm, Lào đã thoát khỏi tình trạng nước nghèo, đạt tốc độ tăng trưởng kinh tế ổn định và đời sống nhân dân không ngừng nâng cao. Vị thế của Lào trong khối ASEAN và trên trường quốc tế ngày càng được khẳng định thông qua các hoạt động ngoại giao tích cực.\" (Vũ Minh Giang (chủ biên), Sách giáo khoa Lịch sử 11 bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2023, tr 26).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Lào và Việt Nam có điểm tương đồng là cùng bắt đầu đổi mới vào nửa sau thập kỷ 80 của thế kỷ XX.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Nhiệm vụ trọng tâm duy nhất của Lào hiện nay là phát triển quân đội để bảo vệ biên giới.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Những thành quả của Lào đã góp phần khẳng định sức sống của CNXH ở khu vực Đông Nam Á.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Lào đã từ bỏ định hướng xã hội chủ nghĩa để hội nhập hoàn toàn vào kinh tế khu vực.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    }
+  ]
+}

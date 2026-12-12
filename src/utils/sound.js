@@ -2,6 +2,7 @@
 // Âm thanh được chuyển thể 1:1 từ dự án cũ của bạn
 
 let audioCtx;
+let isSoundOn = true;
 
 function initAudio() {
   if (audioCtx) return;
@@ -42,8 +43,20 @@ function tone(freq, duration, type = "sine", volume = 0.15, delay = 0) {
     // Bỏ qua lỗi nếu trình duyệt chặn autoplay
   }
 }
+export function setSoundStatus(status) {
+  isSoundOn = status;
+}
 
 export function playSound(type = "click") {
+  // Nếu đang tắt âm thanh thì không phát gì cả
+  if (!isSoundOn) return;
+
+  if (!audioCtx) {
+    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  }
+  if (audioCtx.state === "suspended") audioCtx.resume();
+
+  const now = audioCtx.currentTime;
   if (type === "click") {
     // Từ dự án cũ: 600Hz (0.05s)
     tone(600, 0.05, "sine", 0.08, 0);

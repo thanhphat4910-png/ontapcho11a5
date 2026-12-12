@@ -10,7 +10,7 @@ export default {
       title: "Đề thi Tiếng Anh",
       path: "./src/subjects/tieng-anh/data/de-1.json",
       duration: 30,
-      description: "Cre: Đẳng cấp nhất 11A5",
+      description: "Cre: Trần Nguyên Tấn Lộc",
     },
     {
       id: "tieng-anh-giua-ky-1",

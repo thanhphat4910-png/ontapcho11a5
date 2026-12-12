@@ -1,0 +1,861 @@
+{
+  "id": "lich-su-on-tap-bai-3",
+  "title": "Bài 3: Sự hình thành Liên bang Cộng hoà xã hội chủ nghĩa Xô viết",
+  "duration": 45,
+  "questions": [
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q1",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sau thắng lợi của Cách mạng tháng Mười Nga, nhiệm vụ hàng đầu của Chính quyền Xô viết là gì?",
+      "options": [
+        { "id": "a", "text": "Tiến hành chiến tranh mở rộng lãnh thổ." },
+        {
+          "id": "b",
+          "text": "Đập tan bộ máy nhà nước cũ, xây dựng nhà nước mới."
+        },
+        {
+          "id": "c",
+          "text": "Thiết lập quan hệ ngoại giao với các nước tư bản."
+        },
+        { "id": "d", "text": "Khôi phục nền kinh tế thời phong kiến." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q2",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cơ quan nào đã ra tuyên bố thành lập Chính quyền Xô viết do Lê-nin đứng đầu?",
+      "options": [
+        { "id": "a", "text": "Đại hội Xô viết toàn Nga lần thứ hai." },
+        { "id": "b", "text": "Ban Chấp hành Trung ương Đảng Bôn-sê-vích." },
+        { "id": "c", "text": "Hội đồng Ủy viên nhân dân." },
+        { "id": "d", "text": "Đại hội Đảng Cộng sản Liên Xô." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q3",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Mục tiêu cốt lõi của việc xây dựng nhà nước mới sau Cách mạng tháng Mười là gì?",
+      "options": [
+        { "id": "a", "text": "Phục vụ quyền lợi của giai cấp tư sản." },
+        { "id": "b", "text": "Xây dựng nhà nước của những người lao động." },
+        { "id": "c", "text": "Duy trì đặc quyền của tầng lớp quý tộc." },
+        { "id": "d", "text": "Thiết lập chế độ quân chủ lập hiến." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q4",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong cuộc chiến đấu chống thù trong giặc ngoài, các nước Cộng hoà xã hội chủ nghĩa trên đất nước Xô viết đã thực hiện điều gì để giữ vững chính quyền?",
+      "options": [
+        { "id": "a", "text": "Kí kết các hiệp ước thương mại với phương Tây." },
+        { "id": "b", "text": "Đoàn kết, giúp đỡ lẫn nhau." },
+        { "id": "c", "text": "Tuyên bố độc lập và tách rời hoàn toàn." },
+        { "id": "d", "text": "Chấp nhận sự bảo hộ của các nước tư bản." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q5",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Theo tư tưởng chỉ đạo của Lê-nin, việc thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết dựa trên nguyên tắc nào sau đây?",
+      "options": [
+        { "id": "a", "text": "Sự áp đặt của nước lớn đối với nước nhỏ." },
+        { "id": "b", "text": "Sự bình đẳng về mọi mặt giữa các dân tộc." },
+        { "id": "c", "text": "Quyền tự quyết thuộc về giai cấp tư sản." },
+        { "id": "d", "text": "Phân chia quyền lợi theo quy mô dân số." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q6",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Văn kiện nào sau đây đã được Đại hội lần thứ nhất các Xô viết toàn Liên bang thông qua?",
+      "options": [
+        { "id": "a", "text": "Tuyên ngôn độc lập của các nước Đông Âu." },
+        {
+          "id": "b",
+          "text": "Tuyên ngôn thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết."
+        },
+        { "id": "c", "text": "Hiến pháp của các nước tư bản chủ nghĩa." },
+        { "id": "d", "text": "Nghị định về ruộng đất và hoà bình." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q7",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một trong những văn kiện quan trọng được thông qua cùng với Tuyên ngôn thành lập Liên Xô là",
+      "options": [
+        { "id": "a", "text": "Hiệp ước Liên bang." },
+        { "id": "b", "text": "Hiệp ước hoà bình Brest-Litovsk." },
+        { "id": "c", "text": "Hiệp ước phòng thủ Vác-sa-va." },
+        { "id": "d", "text": "Hiệp định đình chiến quốc tế." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q8",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Biểu tượng búa liềm trên Quốc huy đầu tiên của Liên Xô đại diện cho điều gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sự liên minh giữa giai cấp công nhân và nông dân."
+        },
+        { "id": "b", "text": "Sức mạnh quân sự của nhà nước Xô viết." },
+        { "id": "c", "text": "Các ngành công nghiệp nặng và thủ công nghiệp." },
+        { "id": "d", "text": "Sự phát triển của khoa học và công nghệ." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q9",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hình ảnh tia nắng mặt trời trên Quốc huy Liên Xô mang ý nghĩa gì?",
+      "options": [
+        { "id": "a", "text": "Sự giàu có về tài nguyên thiên nhiên." },
+        { "id": "b", "text": "Tương lai tươi sáng của Cách mạng thế giới." },
+        {
+          "id": "c",
+          "text": "Quyền lực tuyệt đối của người đứng đầu nhà nước."
+        },
+        { "id": "d", "text": "Sự toả sáng của các tôn giáo khác nhau." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q10",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hiến pháp đầu tiên của Liên Xô ghi nhận sự hợp tác của các nước Cộng hoà Xô viết dựa trên cơ sở nào?",
+      "options": [
+        { "id": "a", "text": "Cưỡng ép chính trị." },
+        { "id": "b", "text": "Tự nguyện." },
+        { "id": "c", "text": "Chỉ định từ trung ương." },
+        { "id": "d", "text": "Thoả thuận kinh tế đơn thuần." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q11",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sau khi Lê-nin qua đời, ai là người tiếp tục lãnh đạo công cuộc xây dựng chủ nghĩa xã hội ở Liên Xô?",
+      "options": [
+        { "id": "a", "text": "Trốt-ky." },
+        { "id": "b", "text": "Xta-lin." },
+        { "id": "c", "text": "Khrushchev." },
+        { "id": "d", "text": "Gorbachev." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q12",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một trong những ý nghĩa trong nước của việc thành lập Liên Xô là gì?",
+      "options": [
+        { "id": "a", "text": "Làm sụp đổ hệ thống tư bản chủ nghĩa thế giới." },
+        {
+          "id": "b",
+          "text": "Phù hợp với lợi ích chung của các dân tộc trên đất nước Xô viết."
+        },
+        {
+          "id": "c",
+          "text": "Kết thúc hoàn toàn phong trào giải phóng dân tộc toàn cầu."
+        },
+        { "id": "d", "text": "Xoá bỏ sự tồn tại của các quốc gia láng giềng." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q13",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Biểu tượng \"Tượng Liên minh công nông\" ở ngoại ô Mát-xcơ-va tượng trưng cho điều gì?",
+      "options": [
+        { "id": "a", "text": "Cuộc chiến tranh vệ quốc vĩ đại." },
+        { "id": "b", "text": "Nhà nước của những người lao động." },
+        { "id": "c", "text": "Sự phát triển của nghệ thuật điêu khắc." },
+        { "id": "d", "text": "Phong trào văn hoá mới ở Nga." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q14",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hệ thống chính trị của Liên Xô sau khi thành lập được xác định là nhà nước",
+      "options": [
+        { "id": "a", "text": "Liên bang." },
+        { "id": "b", "text": "Đơn nhất." },
+        { "id": "c", "text": "Quân chủ." },
+        { "id": "d", "text": "Cộng hoà đại nghị." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q15",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nội dung nào sau đây là lí do các nước Cộng hoà Xô viết lại đòi hỏi sự liên minh chặt chẽ hơn nữa sau khi kết thúc chiến tranh?",
+      "options": [
+        { "id": "a", "text": "Để chuẩn bị cho cuộc chiến tranh xâm lược mới." },
+        {
+          "id": "b",
+          "text": "Do yêu cầu khôi phục kinh tế và xây dựng chủ nghĩa xã hội."
+        },
+        {
+          "id": "c",
+          "text": "Để cạnh tranh quyền lực giữa các nước cộng hoà."
+        },
+        { "id": "d", "text": "Do áp lực từ các cường quốc tư bản phương Tây." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q16",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nội dung nào sau đây phản ánh đúng bản chất của Liên bang Cộng hoà xã hội chủ nghĩa Xô viết?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Một khối liên minh quân sự tạm thời để chống ngoại xâm."
+        },
+        {
+          "id": "b",
+          "text": "Một quốc gia đa dân tộc dựa trên sự bình đẳng và hữu nghị."
+        },
+        {
+          "id": "c",
+          "text": "Một tập hợp các quốc gia phụ thuộc vào nước Nga."
+        },
+        { "id": "d", "text": "Một tổ chức kinh tế mở của các nước Đông Âu." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q17",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hiến pháp Liên Xô năm 1924 có vai trò như thế nào trong quá trình thành lập nhà nước?",
+      "options": [
+        { "id": "a", "text": "Đánh dấu sự bắt đầu của Cách mạng tháng Mười." },
+        {
+          "id": "b",
+          "text": "Hoàn thành quá trình thành lập Nhà nước Liên bang đầu tiên trên thế giới."
+        },
+        { "id": "c", "text": "Là bước đệm để quay lại chế độ quân chủ." },
+        { "id": "d", "text": "Chỉ có giá trị về mặt hình thức ngoại giao." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q18",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Việc giải quyết vấn đề dân tộc trong Hiến pháp Liên Xô 1924 dựa trên nguyên tắc nào?",
+      "options": [
+        { "id": "a", "text": "Ưu tiên quyền lợi của dân tộc chiếm đa số." },
+        { "id": "b", "text": "Bình đẳng và tình hữu nghị giữa các dân tộc." },
+        {
+          "id": "c",
+          "text": "Hạn chế quyền tự quyết của các dân tộc thiểu số."
+        },
+        { "id": "d", "text": "Đồng hoá các dân tộc khác vào văn hoá Nga." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q19",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ý nghĩa quốc tế lớn nhất của sự ra đời Liên bang Xô viết là gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trở thành chỗ dựa tinh thần và vật chất cho phong trào cách mạng thế giới."
+        },
+        {
+          "id": "b",
+          "text": "Làm cho chủ nghĩa tư bản không còn tồn tại trên thế giới."
+        },
+        {
+          "id": "c",
+          "text": "Tạo ra một thị trường chung rộng lớn cho toàn châu Âu."
+        },
+        {
+          "id": "d",
+          "text": "Thúc đẩy sự phát triển của công nghệ quân sự hạt nhân."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q20",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sức mạnh của tình đoàn kết giữa các dân tộc trong Liên bang Xô viết đã dẫn đến kết quả gì?",
+      "options": [
+        { "id": "a", "text": "Làm suy yếu khả năng phòng thủ của đất nước." },
+        {
+          "id": "b",
+          "text": "Tạo điều kiện cho sự phát triển nhanh chóng về kinh tế, xã hội."
+        },
+        {
+          "id": "c",
+          "text": "Gây ra các cuộc xung đột nội bộ giữa các nước cộng hoà."
+        },
+        {
+          "id": "d",
+          "text": "Khiến Liên Xô bị cô lập hoàn toàn trên trường quốc tế."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q21",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sự ra đời của Liên Xô tạo tiền đề cho sự ra đời của hệ thống xã hội chủ nghĩa vì đã",
+      "options": [
+        {
+          "id": "a",
+          "text": "chứng minh sự sụp đổ tất yếu của mọi nước tư bản."
+        },
+        {
+          "id": "b",
+          "text": "cung cấp một mô hình nhà nước mới cho các nước khác noi theo."
+        },
+        {
+          "id": "c",
+          "text": "dùng vũ lực để ép các nước khác theo chủ nghĩa xã hội."
+        },
+        {
+          "id": "d",
+          "text": "xoá bỏ hoàn toàn biên giới giữa các quốc gia ở châu Âu."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q22",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Điểm khác biệt giữa Nhà nước Liên bang Xô viết với các liên minh nhà nước tư bản cùng thời là gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dựa trên sự áp bức của dân tộc này đối với dân tộc khác."
+        },
+        {
+          "id": "b",
+          "text": "Dựa trên sự bình đẳng và tự nguyện của các dân tộc."
+        },
+        {
+          "id": "c",
+          "text": "Chỉ tập trung vào phát triển quân sự thay vì kinh tế."
+        },
+        {
+          "id": "d",
+          "text": "Không có hiến pháp và pháp luật điều hành chung."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q23",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Việc thành lập Liên Xô đã có tác động như thế nào đến phong trào giải phóng dân tộc ở châu Á và châu Phi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Làm suy yếu các phong trào này do sự can thiệp của Nga."
+        },
+        {
+          "id": "b",
+          "text": "Cổ vũ, lôi cuốn mạnh mẽ các dân tộc bị áp bức đứng lên đấu tranh."
+        },
+        {
+          "id": "c",
+          "text": "Khiến các nước thuộc địa mất đi mục tiêu giành độc lập."
+        },
+        {
+          "id": "d",
+          "text": "Buộc các nước thuộc địa phải đi theo con đường tư bản chủ nghĩa."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q24",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Vai trò của Lê-nin trong việc thành lập Liên Xô được thể hiện qua điểm nào?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Là người trực tiếp chỉ đạo và đề ra tư tưởng chỉ đạo thành lập."
+        },
+        {
+          "id": "b",
+          "text": "Là người duy nhất kí tên vào bản Hiệp ước Liên bang."
+        },
+        {
+          "id": "c",
+          "text": "Là người đã thống nhất toàn bộ châu Âu dưới bóng cờ Xô viết."
+        },
+        {
+          "id": "d",
+          "text": "Là người soạn thảo toàn bộ Hiến pháp của các nước cộng hoà thành viên."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q25",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Bài học kinh nghiệm quý báu nhất từ sự ra đời của Liên Xô đối với việc giải quyết vấn đề dân tộc ở các quốc gia đa dân tộc hiện nay là gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sử dụng sức mạnh quân sự để duy trì sự thống nhất."
+        },
+        {
+          "id": "b",
+          "text": "Đề cao sự bình đẳng, đoàn kết và tôn trọng quyền tự quyết của các dân tộc."
+        },
+        {
+          "id": "c",
+          "text": "Tập trung quyền lực tuyệt đối vào một dân tộc trung tâm."
+        },
+        {
+          "id": "d",
+          "text": "Hạn chế sự giao lưu văn hoá giữa các dân tộc để tránh xung đột."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q26",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sự ra đời của Liên Xô phản ánh xu thế nào của lịch sử nhân loại trong thế kỉ XX?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Xu thế toàn cầu hoá và tự do thương mại tư bản."
+        },
+        {
+          "id": "b",
+          "text": "Xu thế giải phóng dân tộc và đi lên chủ nghĩa xã hội."
+        },
+        {
+          "id": "c",
+          "text": "Xu thế hình thành các khối liên minh quân sự xâm lược."
+        },
+        { "id": "d", "text": "Xu thế quay trở lại thời kì cát cứ phong kiến." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q27",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Liên Xô được đánh giá là \"chỗ dựa tinh thần và vật chất\" cho phong trào cách mạng thế giới vì",
+      "options": [
+        {
+          "id": "a",
+          "text": "Liên Xô sở hữu vũ khí mạnh nhất thế giới thời điểm đó."
+        },
+        {
+          "id": "b",
+          "text": "Liên Xô sẵn sàng chia sẻ thành tựu và kinh nghiệm xây dựng nhà nước mới."
+        },
+        {
+          "id": "c",
+          "text": "Liên Xô đại diện cho quyền lợi của mọi tầng lớp tinh hoa thế giới."
+        },
+        {
+          "id": "d",
+          "text": "Liên Xô kiểm soát toàn bộ các tổ chức quốc tế lúc bấy giờ."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q28",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Việc các nước Cộng hoà Xô viết tự nguyện liên minh lại với nhau sau chiến tranh cho thấy điều gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sự thất bại của chính sách dân tộc của Đảng Bôn-sê-vích."
+        },
+        {
+          "id": "b",
+          "text": "Tầm nhìn chiến lược về sự phát triển bền vững dựa trên sức mạnh tập thể."
+        },
+        {
+          "id": "c",
+          "text": "Sự yếu kém của từng nước cộng hoà khi xây dựng nhà nước độc lập."
+        },
+        {
+          "id": "d",
+          "text": "Mong muốn xâm lược các quốc gia tư bản láng giềng."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q29",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Từ quá trình hình thành Liên Xô, có thể thấy yếu tố nào đóng vai trò quyết định đến sự bền vững của một khối liên bang?",
+      "options": [
+        { "id": "a", "text": "Sự đồng nhất tuyệt đối về tôn giáo." },
+        {
+          "id": "b",
+          "text": "Sự bình đẳng về quyền lợi và nghĩa vụ của các thành viên."
+        },
+        { "id": "c", "text": "Sự hiện diện của quân đội nước ngoài." },
+        {
+          "id": "d",
+          "text": "Việc cấm sử dụng ngôn ngữ riêng của các dân tộc thiểu số."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q30",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Những thành tựu của Liên Xô sau khi thành lập đã chứng minh điều gì về tính ưu việt của chủ nghĩa xã hội?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Khả năng huy động sức mạnh toàn dân để phát triển đất nước nhanh chóng."
+        },
+        {
+          "id": "b",
+          "text": "Khả năng kiểm soát tư tưởng tuyệt đối của nhà nước."
+        },
+        {
+          "id": "c",
+          "text": "Sự giàu có vượt trội của giai cấp thống trị mới."
+        },
+        {
+          "id": "d",
+          "text": "Tính hiệu quả trong việc duy trì sự bất bình đẳng dân tộc."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q31",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Quốc gia nào sau đây tham gia thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết vào năm 1922?",
+      "options": [
+        { "id": "a", "text": "Anh." },
+        { "id": "b", "text": "Lào." },
+        { "id": "c", "text": "Nga." },
+        { "id": "d", "text": "Bồ Đào Nha." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-mc-q32",
+      "section": "Phần I: Trắc nghiệm 4 lựa chọn",
+      "type": "multiple-choice",
+      "content": "Thắng lợi của Cách mạng tháng Mười Nga (1917) là một trong những yếu tố dẫn đến sự thành lập quốc gia nào sau đây vào năm 1922?",
+      "options": [
+        { "id": "a", "text": "Ai Cập." },
+        { "id": "b", "text": "Phần Lan." },
+        { "id": "c", "text": "Tây Ban Nha." },
+        { "id": "d", "text": "Liên Xô." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-tf-q1",
+      "section": "Phần II: Trắc nghiệm Đúng / Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau đây: \"Trong cuộc chiến đấu chống thù trong, giặc ngoài, các nước Cộng hoà xã hội chủ nghĩa trên đất nước Xô viết đã đoàn kết, giúp đỡ lẫn nhau để giữ vững chính quyền Xô viết. Chiến tranh kết thúc, nhiệm vụ khôi phục kinh tế, xây dựng chủ nghĩa xã hội và bảo vệ đất nước đòi hỏi sự liên minh chặt chẽ hơn nữa, nhất là sự thống nhất trên cơ sở nhà nước của các nước Cộng hoà Xô viết. Tư tưởng chỉ đạo của Lê-nin trong việc thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết là sự bình đẳng về mọi mặt, quyền dân tộc tự quyết và xây dựng một cộng đồng anh em giữa các dân tộc.\" (Vũ Minh Giang (chủ biên), Sách giáo khoa Lịch sử 11 bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2023, tr 20).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Sau Cách mạng tháng Mười, các nước Cộng hòa Xô viết đã có sự đoàn kết để bảo vệ chính quyền.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Nhiệm vụ hàng đầu của các nước cộng hòa sau chiến tranh là tiếp tục mở rộng chiến tranh ra bên ngoài.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Sự liên minh chặt chẽ giữa các nước cộng hòa xuất phát từ nhu cầu thực tiễn về kinh tế và quốc phòng.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Nguyên tắc \"quyền dân tộc tự quyết\" trong tư tưởng Lê-nin thực chất là sự chia rẽ các dân tộc để dễ quản lý.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-tf-q2",
+      "section": "Phần II: Trắc nghiệm Đúng / Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau đây: \"Ngày 30-12-1922, tại Mát-xcơ-va, dưới sự chỉ đạo trực tiếp của Lê-nin, Đại hội lần thứ nhất các Xô viết toàn Liên bang đã thông qua bản Tuyên ngôn thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (gọi tắt là Liên Xô) và bản Hiệp ước Liên bang. Khi mới thành lập, Liên Xô gồm 4 nước Cộng hoà Xô viết là Nga, U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ. Đến năm 1940, Liên Xô gồm 15 nước cộng hoà.\" (Đỗ Thanh Bình (chủ biên), Sách giáo khoa Lịch sử 11 bộ Cánh diều, NXB Đại học Sư phạm, 2023, tr 22).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Liên Xô được chính thức thành lập vào cuối năm 1922 tại thủ đô Mát-xcơ-va.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Khi mới thành lập, Liên Xô có 15 nước cộng hòa tham gia.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Sự ra đời của Liên Xô là kết quả trực tiếp của sự thống nhất ý chí giữa các nước cộng hòa Xô viết.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Việc số lượng các nước cộng hòa tăng lên sau này chứng tỏ sức hút của mô hình nhà nước Liên bang Xô viết.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-tf-q3",
+      "section": "Phần II: Trắc nghiệm Đúng / Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau đây: \"Tháng 1-1924, bản Hiến pháp đầu tiên của Liên Xô được thông qua, hoàn thành quá trình thành lập Nhà nước Liên bang Cộng hoà xã hội chủ nghĩa đầu tiên trên thế giới. Hiến pháp Liên Xô năm 1924 ghi nhận việc hợp tác trên cơ sở tự nguyện của các nước Cộng hoà Xô viết thành một nhà nước Liên bang, phân định các quyền của Liên bang và của các nước Cộng hoà, quy định cơ cấu tổ chức cơ quan Nhà nước tối cao Liên bang và các nước Cộng hoà.\" (Vũ Minh Giang (chủ biên), Sách giáo khoa Lịch sử 11 bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2023, tr 20).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Hiến pháp 1924 là văn kiện pháp lý hoàn thiện quá trình thành lập Liên Xô.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Nhà nước Liên bang đầu tiên trên thế giới theo con đường xã hội chủ nghĩa là Liên Xô.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Bản Hiến pháp này chỉ tập trung vào quyền lực của nước cộng hòa lớn nhất là Nga.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Việc \"phân định các quyền\" giữa Liên bang và các nước Cộng hòa thể hiện tính dân chủ trong tổ chức bộ máy.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-tf-q4",
+      "section": "Phần II: Trắc nghiệm Đúng / Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau đây: \"Quá trình thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết phù hợp với lợi ích chung của các dân tộc trên đất nước Xô viết. Sức mạnh của tình đoàn kết và sự hợp tác, giúp đỡ giữa các dân tộc tạo điều kiện cho sự phát triển nhanh chóng về kinh tế, xã hội của tất cả các nước Cộng hoà, đồng thời tăng cường vị thế của Liên Xô trên trường quốc tế. Việc thành lập Liên Xô dưới sự chỉ đạo của V. I. Lê-nin đã mở ra con đường giải quyết đúng đắn vấn đề dân tộc trên đất nước Xô viết.\" (Hà Minh Hồng (chủ biên), Sách giáo khoa Lịch sử 11 bộ Chân trời sáng tạo, NXB Giáo dục Việt Nam, 2023, tr 23).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Việc thành lập Liên Xô mâu thuẫn với lợi ích của các dân tộc thiểu số trên đất nước Xô viết.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Lê-nin là người có công lao lớn nhất trong việc mở đường giải quyết vấn đề dân tộc tại Liên Xô.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Tình đoàn kết giữa các dân tộc chỉ có ý nghĩa về mặt chính trị chứ không thúc đẩy kinh tế.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Mô hình Liên bang Xô viết là một giải pháp hữu hiệu để tăng cường sức mạnh tổng hợp của quốc gia.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-tf-q5",
+      "section": "Phần II: Trắc nghiệm Đúng / Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau đây: \"Liên Xô trở thành biểu tượng và là chỗ dựa tinh thần, vật chất to lớn cho phong trào cách mạng thế giới. Những thành tựu của Liên Xô đã cổ vũ, lôi cuốn mạnh mẽ phong trào giải phóng dân tộc ở những nước thuộc địa ở châu Á, châu Phi và khu vực Mỹ La-tinh, đồng thời tạo tiền đề cho sự ra đời của hệ thống xã hội chủ nghĩa.\" (Vũ Minh Giang (chủ biên), Sách giáo khoa Lịch sử 11 bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2023, tr 21).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Liên Xô đóng vai trò là một biểu tượng của phe xã hội chủ nghĩa sau khi thành lập.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Phong trào giải phóng dân tộc ở châu Á và châu Phi không chịu ảnh hưởng gì từ Liên Xô.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Liên Xô cung cấp cả nguồn lực tinh thần lẫn vật chất cho sự phát triển của cách mạng thế giới.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Nếu không có sự ra đời của Liên Xô, phong trào giải phóng dân tộc thế giới sẽ không bao giờ thành công.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-tf-q6",
+      "section": "Phần II: Trắc nghiệm Đúng / Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau đây: \"Quốc huy Liên Xô là biểu tượng quốc gia, bao gồm hình ảnh búa liềm trên quả địa cầu được vẽ trên nền những tia nắng Mặt Trời, xung quanh là những bông lúa mì, với dòng chữ 'Giai cấp vô sản thế giới đoàn kết lại'. Hình ảnh búa liềm tượng trưng cho sự liên minh công nông, những bông lúa mì tượng trưng cho sự no ấm và phát triển nông nghiệp của một nhà nước vô sản.\" (Đỗ Thanh Bình (chủ biên), Sách giáo khoa Lịch sử 11 bộ Cánh diều, NXB Đại học Sư phạm, 2023, tr 23).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Quốc huy Liên Xô bao gồm biểu tượng búa liềm đại diện cho liên minh công nhân và nông dân.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Dòng chữ trên Quốc huy kêu gọi sự đoàn kết của tất cả các giai cấp trên toàn thế giới.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Hình ảnh quả địa cầu trên Quốc huy thể hiện mục tiêu cách mạng mang tính toàn cầu của chủ nghĩa cộng sản.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Việc đưa hình ảnh bông lúa mì vào Quốc huy cho thấy nhà nước Xô viết rất coi trọng nông nghiệp.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-tf-q7",
+      "section": "Phần II: Trắc nghiệm Đúng / Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau đây: \"Cách mạng tháng Mười Nga năm 1917 là một trong những sự kiện vĩ đại nhất của lịch sử, mở đường cho sự ra đời Liên bang Cộng hoà xã hội chủ nghĩa Xô viết. Nhà báo Mỹ John Reed trong tác phẩm 'Mười ngày rung chuyển thế giới' đã khẳng định sức mạnh và tầm ảnh hưởng sâu rộng của cuộc cách mạng này đối với nhân loại và sự hình thành của một thể chế chính trị hoàn toàn mới.\" (Vũ Minh Giang (chủ biên), Sách giáo khoa Lịch sử 11 bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2023, tr 19).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "John Reed là tác giả của tác phẩm nổi tiếng \"Mười ngày rung chuyển thế giới\".",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Cách mạng tháng Mười Nga chỉ có ý nghĩa trong phạm vi nước Nga.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Mối quan hệ giữa Cách mạng tháng Mười và sự ra đời của Liên Xô là mối quan hệ nhân - quả.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Tầm ảnh hưởng của Cách mạng tháng Mười đã làm thay đổi cấu trúc chính trị thế giới trong thế kỉ XX.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "lich-su-on-tap-bai-3-tf-q8",
+      "section": "Phần II: Trắc nghiệm Đúng / Sai",
+      "type": "true-false",
+      "content": "Đọc đoạn thông tin sau đây: \"Sự hình thành Liên Xô không chỉ là sự hợp nhất về mặt địa lí mà là sự thống nhất về tư tưởng và mục tiêu chính trị. Các nước cộng hoà gia nhập Liên bang dựa trên nguyên tắc tự nguyện và được quyền duy trì bản sắc văn hóa riêng nhưng phải tuân thủ Hiến pháp chung. Đây là lần đầu tiên trong lịch sử, một nhà nước đa dân tộc được xây dựng không bằng con đường xâm lược mà bằng sự đồng thuận để cùng phát triển.\" (Hà Minh Hồng (chủ biên), Sách giáo khoa Lịch sử 11 bộ Chân trời sáng tạo, NXB Giáo dục Việt Nam, 2023, tr 22-23).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Việc gia nhập Liên Xô là sự áp đặt từ các sắc lệnh quân sự của nước Nga.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Các nước cộng hòa tham gia Liên bang không được quyền duy trì bản sắc văn hóa dân tộc.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Nguyên tắc tự nguyện là đặc điểm ưu việt của nhà nước Liên bang Xô viết so với các đế quốc cũ.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Sự đồng thuận là yếu tố sống còn để duy trì một khối liên bang đa sắc tộc bền vững.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    }
+  ]
+}

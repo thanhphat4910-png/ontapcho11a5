@@ -12,5 +12,12 @@ export default {
       duration: 45,
       description: "Cre: Nguyễn Thành Phát",
     },
+    {
+      id: "toan-on-cuoi-ky-thay-hai-2",
+      title: "Đề thi Cuối kì I môn Toán 11",
+      path: "./src/subjects/toan/data/toan-on-cuoi-ky-thay-hai-2.json",
+      duration: 45,
+      description: "Cre: Nguyễn Thành Phát",
+    },
   ],
 };

@@ -1,0 +1,534 @@
+{
+  "id": "vat-ly-cuoi-ky-1-de-test",
+  "title": "Vật lí - Cuối kì 1 - Đề test",
+  "duration": 45,
+  "questions": [
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-mc-q1",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một chất điểm dao động điều hoà với tần số $4$ Hz và biên độ dao động $10$ cm. Độ lớn gia tốc cực đại của chất điểm bằng bao nhiêu? (lấy $\\pi = 3{,}14$)",
+      "options": [
+        { "id": "a", "text": "$6{,}31$ m/s$^2$." },
+        { "id": "b", "text": "$63{,}1$ m/s$^2$." },
+        { "id": "c", "text": "$25$ m/s$^2$." },
+        { "id": "d", "text": "$2{,}5$ m/s$^2$." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "$a_{\\max} = \\omega^2 A = (2\\pi f)^2 A = (2 \\cdot 3{,}14 \\cdot 4)^2 \\cdot 0{,}1 \\approx 63{,}1$ m/s$^2$."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-mc-q2",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một sóng dọc truyền trong môi trường thì phương dao động của các phần tử môi trường",
+      "options": [
+        { "id": "a", "text": "trùng với phương truyền sóng." },
+        { "id": "b", "text": "là phương ngang." },
+        { "id": "c", "text": "là phương thẳng đứng." },
+        { "id": "d", "text": "vuông góc với phương truyền sóng." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Sóng dọc là sóng có phương dao động của các phần tử môi trường trùng với phương truyền sóng."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-mc-q3",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cơ năng của một vật dao động điều hoà",
+      "options": [
+        {
+          "id": "a",
+          "text": "Biến thiên tuần hoàn theo thời gian với chu kì bằng một nửa chu kì dao động của vật."
+        },
+        {
+          "id": "b",
+          "text": "Bằng động năng của vật khi vật tới vị trí cân bằng."
+        },
+        {
+          "id": "c",
+          "text": "Tăng gấp đôi khi biên độ dao động của vật tăng gấp đôi."
+        },
+        {
+          "id": "d",
+          "text": "Biến thiên tuần hoàn theo thời gian với chu kì bằng chu kì dao động của vật."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Cơ năng $W = \\dfrac{1}{2}kA^2$ không đổi theo thời gian (loại A, D); khi $A$ tăng gấp đôi thì $W$ tăng gấp bốn (loại C). Tại vị trí cân bằng thế năng bằng $0$ nên $W = W_{\\text{đ}}$."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-mc-q4",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Chọn phát biểu sai. Quá trình truyền sóng cơ học",
+      "options": [
+        {
+          "id": "a",
+          "text": "là quá trình lan truyền các phần tử vật chất trong không gian theo thời gian."
+        },
+        { "id": "b", "text": "là quá trình truyền pha dao động." },
+        {
+          "id": "c",
+          "text": "là quá trình truyền dao động trong môi trường vật chất theo thời gian."
+        },
+        { "id": "d", "text": "là quá trình truyền năng lượng." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Khi truyền sóng, các phần tử vật chất chỉ dao động quanh vị trí cân bằng, không lan truyền theo sóng; sóng truyền pha dao động, dao động và năng lượng."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-mc-q5",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sóng cơ là",
+      "options": [
+        {
+          "id": "a",
+          "text": "những dao động cơ học lan truyền trong môi trường vật chất đàn hồi."
+        },
+        { "id": "b", "text": "sự truyền chuyển động cơ trong không khí." },
+        {
+          "id": "c",
+          "text": "chuyển động tương đối của vật này so với vật khác."
+        },
+        {
+          "id": "d",
+          "text": "sự co dãn tuần hoàn giữa các phần tử môi trường."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Đây là định nghĩa của sóng cơ."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-mc-q6",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Động năng của vật dao động điều hòa biến đổi theo thời gian:",
+      "options": [
+        { "id": "a", "text": "Như một hàm bậc hai." },
+        { "id": "b", "text": "Tuần hoàn với chu kì bằng chu kì của li độ." },
+        { "id": "c", "text": "Không đổi." },
+        {
+          "id": "d",
+          "text": "Tuần hoàn với chu kì bằng một nửa chu kì của li độ."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25,
+      "explanation": "$W_{\\text{đ}} = \\dfrac{1}{2}m\\omega^2A^2\\sin^2(\\omega t + \\varphi) = \\dfrac{1}{4}m\\omega^2A^2\\left[1 - \\cos(2\\omega t + 2\\varphi)\\right]$, biến thiên tuần hoàn với tần số góc $2\\omega$ nên chu kì bằng $\\dfrac{T}{2}$."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-mc-q7",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một vật có khối lượng $50$ g, dao động điều hoà với biên độ $4$ cm và tần số góc $3$ rad/s. Động năng cực đại của vật là",
+      "options": [
+        { "id": "a", "text": "$3{,}6$ J." },
+        { "id": "b", "text": "$7{,}2$ J." },
+        { "id": "c", "text": "$3{,}6 \\cdot 10^{-4}$ J." },
+        { "id": "d", "text": "$7{,}2 \\cdot 10^{-4}$ J." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "$W_{\\text{đ max}} = \\dfrac{1}{2}m\\omega^2A^2 = \\dfrac{1}{2} \\cdot 0{,}05 \\cdot 3^2 \\cdot (0{,}04)^2 = 3{,}6 \\cdot 10^{-4}$ J."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-mc-q8",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một sóng có tần số $120$ Hz truyền trong một môi trường với tốc độ $60$ m/s. Bước sóng của nó là",
+      "options": [
+        { "id": "a", "text": "$0{,}25$ m." },
+        { "id": "b", "text": "$2{,}0$ m." },
+        { "id": "c", "text": "$0{,}5$ m." },
+        { "id": "d", "text": "$1{,}0$ m." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "$\\lambda = \\dfrac{v}{f} = \\dfrac{60}{120} = 0{,}5$ m."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-mc-q9",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phát biểu nào sau đây là sai khi nói về dao động điều hoà?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vận tốc luôn trễ pha $\\dfrac{\\pi}{2}$ rad so với gia tốc."
+        },
+        { "id": "b", "text": "Vận tốc và gia tốc luôn ngược pha nhau." },
+        {
+          "id": "c",
+          "text": "Vận tốc luôn sớm pha $\\dfrac{\\pi}{2}$ rad so với li độ."
+        },
+        { "id": "d", "text": "Gia tốc sớm pha $\\pi$ rad so với li độ." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Vận tốc sớm pha $\\dfrac{\\pi}{2}$ so với li độ, gia tốc sớm pha $\\pi$ so với li độ, nên gia tốc sớm pha $\\dfrac{\\pi}{2}$ so với vận tốc. Vậy vận tốc và gia tốc vuông pha, không ngược pha; phát biểu B sai."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-mc-q10",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi một chất điểm dao động điều hòa thì li độ của chất điểm là:",
+      "options": [
+        { "id": "a", "text": "một hàm bậc hai của thời gian." },
+        { "id": "b", "text": "một hàm bậc nhất của thời gian." },
+        { "id": "c", "text": "một hàm sin hoặc cos của thời gian." },
+        { "id": "d", "text": "một hàm tan của thời gian." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "Li độ có dạng $x = A\\cos(\\omega t + \\varphi)$."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-mc-q11",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một vật dao động điều hoà với biên độ $6$ cm. Mốc thế năng ở vị trí cân bằng. Khi vật có động năng bằng $\\dfrac{3}{4}$ lần cơ năng thì vật cách vị trí cân bằng",
+      "options": [
+        { "id": "a", "text": "$6$ cm." },
+        { "id": "b", "text": "$4$ cm." },
+        { "id": "c", "text": "$3$ cm." },
+        { "id": "d", "text": "$4{,}5$ cm." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "$W_{\\text{đ}} = \\dfrac{3}{4}W \\Rightarrow W_{\\text{t}} = \\dfrac{1}{4}W \\Rightarrow x = \\pm\\dfrac{A}{2} \\Rightarrow |x| = \\dfrac{A}{2} = 3$ cm."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-mc-q12",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Chu kì dao động của con lắc đơn không phụ thuộc vào",
+      "options": [
+        { "id": "a", "text": "Chiều dài dây treo." },
+        { "id": "b", "text": "Gia tốc trọng trường." },
+        { "id": "c", "text": "Vĩ độ địa lí nơi treo con lắc trên Trái Đất." },
+        { "id": "d", "text": "Khối lượng quả nặng." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25,
+      "explanation": "$T = 2\\pi\\sqrt{\\dfrac{\\ell}{g}}$, không phụ thuộc khối lượng quả nặng."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-mc-q13",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong sự truyền sóng cơ, khoảng cách giữa hai đỉnh sóng liên tiếp trên cùng một phương truyền sóng là",
+      "options": [
+        { "id": "a", "text": "một phần tư bước sóng." },
+        { "id": "b", "text": "một nửa bước sóng." },
+        { "id": "c", "text": "một bước sóng." },
+        { "id": "d", "text": "một phần ba bước sóng." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "Khoảng cách giữa hai đỉnh sóng liên tiếp bằng một bước sóng $\\lambda$."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-mc-q14",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phát biểu nào sau đây về tính chất của sóng điện từ là không đúng?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sóng điện từ không truyền được trong chân không."
+        },
+        {
+          "id": "b",
+          "text": "Sóng điện từ có thể phản xạ, khúc xạ, giao thoa."
+        },
+        { "id": "c", "text": "Sóng điện từ mang năng lượng." },
+        { "id": "d", "text": "Sóng điện từ là sóng ngang." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Sóng điện từ truyền được trong chân không (và cả trong các môi trường vật chất), nên phát biểu A không đúng."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-mc-q15",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nhận xét nào sau đây là không đúng?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dao động cưỡng bức có chu kì bằng chu kì dao động riêng của con lắc."
+        },
+        {
+          "id": "b",
+          "text": "Dao động tắt dần càng nhanh nếu lực cản của môi trường càng lớn."
+        },
+        {
+          "id": "c",
+          "text": "Dao động cưỡng bức có tần số bằng tần số của lực cưỡng bức."
+        },
+        {
+          "id": "d",
+          "text": "Biên độ của dao động cưỡng bức không phụ thuộc vào pha của ngoại lực."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Dao động cưỡng bức có chu kì (tần số) bằng chu kì (tần số) của lực cưỡng bức, không phải của dao động riêng."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-mc-q16",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dao động có biên độ giảm dần theo thời gian gọi là",
+      "options": [
+        { "id": "a", "text": "dao động cưỡng bức." },
+        { "id": "b", "text": "dao động duy trì." },
+        { "id": "c", "text": "dao động tự do." },
+        { "id": "d", "text": "dao động tắt dần." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25,
+      "explanation": "Đây là định nghĩa của dao động tắt dần."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-mc-q17",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sóng điện từ là",
+      "options": [
+        { "id": "a", "text": "sóng dọc, truyền được trong chân không." },
+        { "id": "b", "text": "sóng ngang, truyền được trong chân không." },
+        {
+          "id": "c",
+          "text": "sóng ngang, không truyền được trong chân không."
+        },
+        { "id": "d", "text": "sóng dọc, không truyền được trong chân không." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Sóng điện từ là sóng ngang và truyền được trong chân không."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-mc-q18",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong phương trình dao động điều hoà $x = A\\cos(\\omega t + \\varphi)$, radian là thứ nguyên (đơn vị) của đại lượng:",
+      "options": [
+        { "id": "a", "text": "$\\omega$." },
+        { "id": "b", "text": "$(\\omega t + \\varphi)$." },
+        { "id": "c", "text": "$A$." },
+        { "id": "d", "text": "$T$." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "$(\\omega t + \\varphi)$ là pha dao động, có đơn vị là radian; $\\omega$ có đơn vị rad/s, $A$ có đơn vị độ dài, $T$ có đơn vị giây."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-tf-q1",
+      "section": "Phần II: Trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Một con lắc lò xo gồm một vật nhỏ và lò xo có độ cứng $20$ N/m dao động điều hòa với chu kì $2$ s. Khi pha dao động là $\\dfrac{\\pi}{2}$ thì vận tốc của vật có độ lớn là $2\\pi\\sqrt{30}$ cm/s. Lấy $\\pi^2 = 10$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Cơ năng của con lắc bằng $0{,}12$ J.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Khi vật qua vị trí có li độ $3\\pi$ cm thì động năng của con lắc bằng $0{,}03$ J.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Biên độ dao động của con lắc là $2\\sqrt{30}$ cm.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Khối lượng của vật bằng $1$ kg.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "Tần số góc $\\omega = \\dfrac{2\\pi}{T} = \\pi$ rad/s; khối lượng $m = \\dfrac{k}{\\omega^2} = \\dfrac{20}{\\pi^2} = 2$ kg (ý d sai). a) Pha $\\dfrac{\\pi}{2}$ nên vật qua vị trí cân bằng, $v_{\\max} = 2\\pi\\sqrt{30}$ cm/s; $W = \\dfrac{1}{2}mv_{\\max}^2 = 0{,}12$ J (đúng). b) $W_{\\text{t}} = \\dfrac{1}{2}kx^2 = \\dfrac{1}{2} \\cdot 20 \\cdot (0{,}03\\pi)^2 = 0{,}09$ J nên $W_{\\text{đ}} = 0{,}12 - 0{,}09 = 0{,}03$ J (đúng). c) $A = \\dfrac{v_{\\max}}{\\omega} = 2\\sqrt{30}$ cm (đúng)."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-tf-q2",
+      "section": "Phần II: Trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Một sóng truyền trên một dây rất dài có phương trình $u = 10\\cos(2\\pi t + 0{,}01\\pi x)$. Trong đó $u$ và $x$ được tính bằng cm và $t$ được tính bằng s.",
+      "statements": [
+        { "id": "a", "text": "Chu kì của sóng là $1$ s.", "correct": true },
+        {
+          "id": "b",
+          "text": "Giá trị của li độ $u$ tại điểm có $x = 50$ cm vào thời điểm $t = 4$ s bằng $0$.",
+          "correct": true
+        },
+        { "id": "c", "text": "Bước sóng là $1$ m.", "correct": false },
+        { "id": "d", "text": "Tốc độ truyền sóng là $2$ m/s.", "correct": true }
+      ],
+      "score": 1,
+      "explanation": "a) $\\omega = 2\\pi$ rad/s nên $T = 1$ s (đúng). b) $u = 10\\cos\\left(8\\pi + \\dfrac{\\pi}{2}\\right) = 0$ (đúng). c) $\\dfrac{2\\pi x}{\\lambda} = 0{,}01\\pi x \\Rightarrow \\lambda = 200$ cm $= 2$ m (sai). d) $v = \\dfrac{\\lambda}{T} = 2$ m/s (đúng)."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-tf-q3",
+      "section": "Phần II: Trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Sóng điện từ:",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Tia tử ngoại được dùng để tìm vết nứt trên bề mặt sản phẩm bằng kim loại.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Một máy phát sóng vô tuyến AM đẳng hướng trong không gian. Ở khoảng cách $30$ km từ máy phát này, ta nhận được sóng có cường độ bằng $4{,}42 \\cdot 10^{-6}$ W/m$^2$. Máy phát vô tuyến này có công suất bằng $20$ kW.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Một sóng vô tuyến có tần số $10^8$ Hz được truyền trong không trung với tốc độ $3 \\cdot 10^8$ m/s. Bước sóng của sóng đó là $3$ m.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Cơ thể con người có thân nhiệt $37^\\circ$C là một nguồn phát ra tia tử ngoại.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "a) Đúng. b) $P = 4\\pi r^2 I = 4\\pi \\cdot (3 \\cdot 10^4)^2 \\cdot 4{,}42 \\cdot 10^{-6} \\approx 49\\,989$ W $\\approx 50$ kW, không phải $20$ kW (sai). c) $\\lambda = \\dfrac{c}{f} = 3$ m (đúng). d) Cơ thể người ở $37^\\circ$C phát ra tia hồng ngoại, không phải tia tử ngoại (sai)."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-sa-q1",
+      "section": "Phần III: Trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một vật dao động điều hòa phải mất $0{,}25$ s để đi từ điểm có tốc độ bằng không tới điểm tiếp theo cũng như vậy. Khoảng cách giữa hai điểm này là $36$ cm. Biên độ và tần số của dao động này là bao nhiêu?",
+      "answer": "A = 18 cm; f = 2 Hz",
+      "acceptedAnswers": [
+        "A = 18 cm; f = 2 Hz",
+        "18 cm; 2 Hz",
+        "18; 2",
+        "18 và 2",
+        "18 cm và 2 Hz"
+      ],
+      "score": 0.5,
+      "explanation": "Khoảng thời gian giữa hai lần liên tiếp vật có tốc độ bằng $0$ là $\\dfrac{T}{2} = 0{,}25$ s $\\Rightarrow T = 0{,}5$ s $\\Rightarrow f = \\dfrac{1}{T} = 2$ Hz. Khoảng cách giữa hai biên là $2A = 36$ cm $\\Rightarrow A = 18$ cm."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-sa-q2",
+      "section": "Phần III: Trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một dao động điều hòa với tần số góc $\\omega = 10$ rad/s. Tại thời điểm $t$, vận tốc và gia tốc của viên bi lần lượt là $20$ cm/s và $-2\\sqrt{3}$ m/s$^2$. Biên độ dao động của vật là bao nhiêu (đơn vị: cm)?",
+      "answer": "4",
+      "acceptedAnswers": ["4", "4 cm", "4,0", "4.0"],
+      "score": 0.5,
+      "explanation": "$v$ và $a$ vuông pha nên $A^2 = \\left(\\dfrac{v}{\\omega}\\right)^2 + \\left(\\dfrac{a}{\\omega^2}\\right)^2 = \\left(\\dfrac{20}{10}\\right)^2 + \\left(\\dfrac{200\\sqrt{3}}{100}\\right)^2 = 4 + 12 = 16 \\Rightarrow A = 4$ cm."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-sa-q3",
+      "section": "Phần III: Trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một vật dao động điều hoà trên một đoạn thẳng dài $10$ cm và thực hiện được $50$ dao động trong thời gian $78{,}5$ s. Vận tốc của vật khi qua vị trí có li độ $3$ cm theo chiều hướng về vị trí cân bằng có giá trị là bao nhiêu (đơn vị: cm/s)?",
+      "answer": "-16",
+      "acceptedAnswers": ["-16", "−16", "-16 cm/s", "−16 cm/s", "- 16"],
+      "score": 0.5,
+      "explanation": "$A = 5$ cm; $T = \\dfrac{78{,}5}{50} = 1{,}57$ s $\\Rightarrow \\omega = \\dfrac{2\\pi}{T} = 4$ rad/s. $|v| = \\omega\\sqrt{A^2 - x^2} = 4\\sqrt{5^2 - 3^2} = 16$ cm/s. Vật ở $x = 3$ cm và chuyển động về vị trí cân bằng nên $v = -16$ cm/s."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-sa-q4",
+      "section": "Phần III: Trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một vật khối lượng $100$ gam dao động điều hòa theo phương trình $x = A\\cos(\\omega t + \\varphi)$ trong đó $x$ tính bằng cm và $t$ tính bằng giây (s). Lấy $\\pi^2 = 10$, gốc thế năng tại vị trí cân bằng. Khi vật có li độ $3$ cm thì thế năng của vật là bao nhiêu?",
+      "answer": "4,5.10^-5 ω^2",
+      "acceptedAnswers": ["4,5.10^-5 ω^2", "4,5.10^-5.ω^2"],
+      "score": 0.5,
+      "explanation": "Đề gốc thiếu phương trình dao động cụ thể nên chưa có giá trị $\\omega$. Công thức: $W_{\\text{t}} = \\dfrac{1}{2}m\\omega^2x^2 = \\dfrac{1}{2} \\cdot 0{,}1 \\cdot \\omega^2 \\cdot (0{,}03)^2 = 4{,}5 \\cdot 10^{-5}\\,\\omega^2$ J."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-sa-q5",
+      "section": "Phần III: Trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một vật khối lượng $100$ gam dao động điều hòa theo phương trình $x = A\\cos(\\omega t + \\varphi)$, trong đó $x$ tính bằng cm và $t$ tính bằng giây (s). Lấy $\\pi^2 = 10$, gốc thế năng tại vị trí cân bằng. Khi vật có li độ $1$ cm thì động năng của vật là bao nhiêu?",
+      "answer": "0,05.ω^2.(A^2 - 10^-4)",
+      "acceptedAnswers": ["0,05.ω^2.(A^2 - 10^-4)"],
+      "score": 0.5,
+      "explanation": "Đề gốc thiếu phương trình dao động cụ thể nên chưa có $A$ và $\\omega$. Công thức: $W_{\\text{đ}} = \\dfrac{1}{2}m\\omega^2(A^2 - x^2) = \\dfrac{1}{2} \\cdot 0{,}1 \\cdot \\omega^2\\left(A^2 - (0{,}01)^2\\right)$ J, với $A$ tính bằng mét."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-sa-q6",
+      "section": "Phần III: Trả lời ngắn",
+      "type": "short-answer",
+      "content": "Biết phương trình li độ của một vật có khối lượng $0{,}2$ kg dao động điều hòa là $x = 5\\cos(20t)$ cm. Tính cơ năng trong quá trình dao động (đơn vị: J).",
+      "answer": "0,1",
+      "acceptedAnswers": ["0,1", "0.1", "0,10", "0.10", "0,1 J", "0.1 J"],
+      "score": 0.5,
+      "explanation": "$A = 0{,}05$ m, $\\omega = 20$ rad/s. $W = \\dfrac{1}{2}m\\omega^2A^2 = \\dfrac{1}{2} \\cdot 0{,}2 \\cdot 20^2 \\cdot (0{,}05)^2 = 0{,}1$ J."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-sa-q7",
+      "section": "Phần III: Trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một con lắc lò xo gồm lò xo có độ cứng $100$ N/m và vật nhỏ có khối lượng $m$. Tác dụng lên vật ngoại lực $F = 20\\cos 10\\pi t$ (N) ($t$ tính bằng s) dọc theo trục lò xo thì xảy ra hiện tượng cộng hưởng. Lấy $\\pi^2 = 10$. Tính khối lượng $m$ (đơn vị: kg).",
+      "answer": "0,1",
+      "acceptedAnswers": ["0,1", "0.1", "0,10", "0.10", "0,1 kg", "0.1 kg"],
+      "score": 0.5,
+      "explanation": "Khi cộng hưởng, $\\omega = \\sqrt{\\dfrac{k}{m}} = 10\\pi$ rad/s nên $m = \\dfrac{k}{\\omega^2} = \\dfrac{100}{(10\\pi)^2} = \\dfrac{1}{\\pi^2} = 0{,}1$ kg."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-sa-q8",
+      "section": "Phần III: Trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một bạn học sinh đang câu cá trên hồ nước. Khi có sóng đi qua, bạn quan sát thấy phao câu cá nhô lên cao $6$ lần trong $4$ s. Biết tốc độ truyền sóng là $0{,}5$ m/s. Tính khoảng cách giữa hai đỉnh sóng liên tiếp (đơn vị: m).",
+      "answer": "0,4",
+      "acceptedAnswers": ["0,4", "0.4", "0,40", "0.40", "0,4 m", "0.4 m"],
+      "score": 0.5,
+      "explanation": "Phao nhô lên cao $6$ lần ứng với $5$ chu kì: $4 = 5T \\Rightarrow T = 0{,}8$ s. Khoảng cách giữa hai đỉnh sóng liên tiếp là $\\lambda = vT = 0{,}5 \\cdot 0{,}8 = 0{,}4$ m."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-sa-q9",
+      "section": "Phần III: Trả lời ngắn",
+      "type": "short-answer",
+      "content": "$P$ và $Q$ là hai điểm trên mặt nước cách nhau $20$ cm. Tại một điểm $O$ trên đường thẳng $PQ$ và nằm ngoài đoạn $PQ$, người ta đặt nguồn dao động điều hòa theo phương vuông góc với mặt nước với phương trình $u = 5\\cos\\omega t$ (cm), tạo ra sóng trên mặt nước với bước sóng $\\lambda = 15$ cm. Tính khoảng cách xa nhất giữa hai phần tử môi trường tại $P$ và $Q$ khi có sóng truyền qua (đơn vị: cm, làm tròn đến hàng phần chục).",
+      "answer": "21,8",
+      "acceptedAnswers": [
+        "21,8",
+        "21.8",
+        "21,79",
+        "21.79",
+        "5√19",
+        "21,8 cm",
+        "21.8 cm"
+      ],
+      "score": 0.5,
+      "explanation": "Khoảng cách giữa hai phần tử: $d = \\sqrt{PQ^2 + (\\Delta u)^2}$. Độ lệch pha $\\Delta\\varphi = \\dfrac{2\\pi \\cdot 20}{15} = \\dfrac{8\\pi}{3}$ nên $\\Delta u_{\\max} = 2 \\cdot 5\\left|\\sin\\dfrac{4\\pi}{3}\\right| = 5\\sqrt{3}$ cm. Vậy $d_{\\max} = \\sqrt{20^2 + 75} = \\sqrt{475} = 5\\sqrt{19} \\approx 21{,}8$ cm."
+    },
+    {
+      "id": "vat-ly-cuoi-ky-1-de-test-sa-q10",
+      "section": "Phần III: Trả lời ngắn",
+      "type": "short-answer",
+      "content": "Hệ thống định vị toàn cầu gồm $24$ vệ tinh nhân tạo. Mỗi vệ tinh thực hiện hai vòng quay quanh Trái Đất trong một ngày ở độ cao $2{,}02 \\cdot 10^7$ m đối với mặt đất và phát tín hiệu điện từ đẳng hướng có công suất $25$ W về phía mặt đất. Tính cường độ tín hiệu điện từ nhận được ở trạm thu sóng tại một vị trí trên mặt đất ngay ở phía dưới một vệ tinh (đơn vị: W/m$^2$).",
+      "answer": "4,88.10^-15",
+      "acceptedAnswers": [
+        "4,88.10^-15",
+        "4,88.10^(-15)",
+        "4,88·10^-15",
+        "4,88e-15",
+        "4.88e-15",
+        "4.88.10^-15",
+        "4,88.10^−15"
+      ],
+      "score": 0.5,
+      "explanation": "Trạm thu nằm ngay phía dưới vệ tinh nên $r = 2{,}02 \\cdot 10^7$ m. $I = \\dfrac{P}{4\\pi r^2} = \\dfrac{25}{4\\pi\\left(2{,}02 \\cdot 10^7\\right)^2} \\approx 4{,}88 \\cdot 10^{-15}$ W/m$^2$."
+    }
+  ]
+}

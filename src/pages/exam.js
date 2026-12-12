@@ -5,6 +5,7 @@ import { playSound } from "../utils/sound.js";
 import { showConfirmModal } from "../components/modal.js";
 import { getSettings } from "../core/storage.js";
 import { checkAnswer } from "../core/scoring.js";
+import { injectIcons } from "../utils/icons.js";
 
 let currentIndex = 0;
 let blocks = [];
@@ -15,10 +16,8 @@ let bookmarks = {};
 let mode = "test";
 let currentSubject, currentExam, currentApp;
 let timerInterval = null;
+let globalKeydownHandler = null;
 
-// ==========================================
-// HÀM HỖ TRỢ XÁO TRỘN
-// ==========================================
 function shuffleArray(array) {
   const newArr = [...array];
   for (let i = newArr.length - 1; i > 0; i--) {
@@ -31,19 +30,16 @@ function shuffleArray(array) {
 function shuffleQuestions(questions, subjectId) {
   let processedQs = questions.map((q) => {
     let newQ = { ...q };
-    if (newQ.type === "multiple-choice" && newQ.options) {
+    if (newQ.type === "multiple-choice" && newQ.options)
       newQ.options = shuffleArray(newQ.options);
-    }
-    if (newQ.type === "true-false" && newQ.statements) {
+    if (newQ.type === "true-false" && newQ.statements)
       newQ.statements = shuffleArray(newQ.statements);
-    }
     return newQ;
   });
 
   if (subjectId === "tieng-anh") {
     const listeningQs = [];
     const otherChunks = [];
-
     const tempGroups = {};
     const independentQs = [];
 
@@ -57,26 +53,19 @@ function shuffleQuestions(questions, subjectId) {
     });
 
     for (const [gid, qs] of Object.entries(tempGroups)) {
-      if (qs[0].group_type === "audio") {
-        listeningQs.push(...qs);
-      } else {
-        otherChunks.push(qs);
-      }
+      if (qs[0].group_type === "audio") listeningQs.push(...qs);
+      else otherChunks.push(qs);
     }
-
     independentQs.forEach((q) => otherChunks.push([q]));
 
     const shuffledChunks = shuffleArray(otherChunks);
-
     let finalQuestions = [...listeningQs];
     shuffledChunks.forEach((chunk) => finalQuestions.push(...chunk));
-
     return finalQuestions;
   }
 
   const groupedBySection = {};
   const sectionOrder = [];
-
   processedQs.forEach((q) => {
     const sec = q.section || "Mặc định";
     if (!groupedBySection[sec]) {
@@ -91,10 +80,8 @@ function shuffleQuestions(questions, subjectId) {
     const shuffledSection = shuffleArray(groupedBySection[sec]);
     finalQuestions.push(...shuffledSection);
   });
-
   return finalQuestions;
 }
-// ==========================================
 
 function processBlocks(questions) {
   const result = [];
@@ -114,16 +101,19 @@ function processBlocks(questions) {
       }
       block.questions.push(q);
     } else {
-      result.push({
-        group_id: null,
-        questions: [q],
-      });
+      result.push({ group_id: null, questions: [q] });
     }
   });
   return result;
 }
 
 export async function renderExamPage(app, subject, exam, examMode) {
+  // DỌN DẸP SỰ KIỆN BÀN PHÍM CŨ NẾU CÓ (Tránh bị dính phím khi đổi trang)
+  if (globalKeydownHandler) {
+    document.removeEventListener("keydown", globalKeydownHandler);
+    globalKeydownHandler = null;
+  }
+
   app.innerHTML = `<p style="text-align:center; padding: 2rem;">⏳ Đang tải đề thi...</p>`;
 
   currentIndex = 0;
@@ -136,36 +126,55 @@ export async function renderExamPage(app, subject, exam, examMode) {
   currentApp = app;
 
   try {
-    const response = await fetch(exam.path);
-    if (!response.ok) throw new Error(`Lỗi tải file JSON`);
-    let rawExamData = await response.json();
+    let rawExamData;
 
-    // --- KIỂM TRA XEM CÓ PHẢI ĐANG LUYỆN LẠI CÂU SAI KHÔNG ---
-    const retryJson = sessionStorage.getItem("retry_questions");
-    if (retryJson) {
-      try {
-        const retryQs = JSON.parse(retryJson);
-        if (retryQs && retryQs.length > 0) {
-          rawExamData.questions = retryQs;
-          rawExamData.title = `[Luyện câu sai] ${rawExamData.title || exam.title}`;
-        }
-      } catch (e) {
-        console.error("Lỗi đọc dữ liệu câu sai", e);
+    // 1. XỬ LÝ ĐỀ RANDOM VÀ RETRY (TỪ SESSION STORAGE)
+    if (subject.id === "random") {
+      const randomDataStr = sessionStorage.getItem("random_exam_data");
+      const randomSubStr = sessionStorage.getItem("random_exam_subject");
+      if (randomDataStr && randomSubStr) {
+        rawExamData = JSON.parse(randomDataStr);
+        currentSubject = JSON.parse(randomSubStr);
+        currentExam.title = rawExamData.title;
+        sessionStorage.removeItem("random_exam_data");
+        sessionStorage.removeItem("random_exam_subject");
+      } else {
+        throw new Error("Không tìm thấy dữ liệu đề ngẫu nhiên");
       }
-      sessionStorage.removeItem("retry_questions");
+    } else if (subject.id === "retry") {
+      const retryDataStr = sessionStorage.getItem("retry_exam_data");
+      if (retryDataStr) {
+        rawExamData = JSON.parse(retryDataStr);
+        currentExam.title = rawExamData.title;
+        if (rawExamData.originalSubjectId) {
+          currentSubject = {
+            id: rawExamData.originalSubjectId,
+            name: "Luyện tập",
+          };
+        }
+        sessionStorage.removeItem("retry_exam_data");
+      } else {
+        throw new Error("Không tìm thấy dữ liệu luyện tập");
+      }
     }
-    // --------------------------------------
+    // 2. XỬ LÝ ĐỀ BÌNH THƯỜNG
+    else {
+      const response = await fetch(exam.path);
+      if (!response.ok) throw new Error(`Lỗi tải file JSON`);
+      rawExamData = await response.json();
+    }
 
     examData = rawExamData;
-
     const settings = getSettings();
     if (settings.shuffleQuestions) {
-      examData.questions = shuffleQuestions(examData.questions, subject.id);
+      examData.questions = shuffleQuestions(
+        examData.questions,
+        currentSubject.id,
+      );
     }
 
     blocks = processBlocks(examData.questions);
 
-    // ĐÃ BỔ SUNG LẠI TOÀN BỘ HTML BỊ THIẾU
     let html = `
             <div class="exam-view">
                 <div class="exam-sticky-header">
@@ -193,22 +202,17 @@ export async function renderExamPage(app, subject, exam, examMode) {
                     <div class="palette-body" id="palette-body"></div>
                 </div>
 
-                <div class="exam-question-list" id="exam-questions" style="min-height: 50vh;">
-                    <!-- Nội dung sẽ được render ở đây -->
-                </div>
+                <div class="exam-question-list" id="exam-questions" style="min-height: 50vh;"></div>
 
                 <div class="exam-bottom-actions" id="exam-bottom-actions">
                     <button class="btn btn-ghost" id="btn-prev" style="flex: 0.5;">&larr; Câu trước</button>
-                    ${
-                      mode === "practice"
-                        ? `<button class="btn btn-primary" id="btn-action" style="flex: 1;">Kiểm tra</button>`
-                        : `<button class="btn btn-primary" id="btn-action" style="flex: 1;">Câu tiếp &rarr;</button>`
-                    }
+                    ${mode === "practice" ? `<button class="btn btn-primary" id="btn-action" style="flex: 1;">Kiểm tra</button>` : `<button class="btn btn-primary" id="btn-action" style="flex: 1;">Câu tiếp &rarr;</button>`}
                 </div>
             </div>
         `;
 
     app.innerHTML = html;
+    injectIcons();
 
     startTimer(examData.duration || exam.duration);
     attachEvents();
@@ -219,7 +223,7 @@ export async function renderExamPage(app, subject, exam, examMode) {
     }
   } catch (error) {
     console.error(error);
-    app.innerHTML = `<h2 style="color: red; text-align:center;">❌ Lỗi tải đề thi!</h2>`;
+    app.innerHTML = `<h2 style="color: red; text-align:center;">❌ Lỗi: ${error.message}</h2>`;
   }
 }
 
@@ -228,9 +232,6 @@ function renderCurrentBlock() {
   const block = blocks[currentIndex];
   const isLast = currentIndex === blocks.length - 1;
 
-  // ====================================================
-  // 1. LƯU TRẠNG THÁI ÂM THANH TRƯỚC KHI VẼ LẠI
-  // ====================================================
   const existingAudios = container.querySelectorAll("audio");
   const audioStates = Array.from(existingAudios).map((a) => ({
     src: a.getAttribute("src"),
@@ -242,20 +243,12 @@ function renderCurrentBlock() {
 
   if (block.group_id) {
     html += `<div class="group-header" style="background: var(--surface); padding: 1rem; border-radius: 8px; margin-bottom: 1rem; border-left: 4px solid var(--primary); box-shadow: var(--shadow);">`;
-    if (block.group_instruction) {
+    if (block.group_instruction)
       html += `<div style="font-weight: 600; margin-bottom: 10px; color: var(--primary);">${block.group_instruction}</div>`;
-    }
-
-    if (block.group_type === "audio" && block.group_audio) {
+    if (block.group_type === "audio" && block.group_audio)
       html += `<audio controls src="${block.group_audio}" style="width: 100%; max-width: 400px; margin-bottom: 10px;"></audio>`;
-    }
-
-    if (block.group_type === "passage" && block.group_passage) {
-      html += `<div class="passage-box" style="margin-bottom: 0;">
-                        <div class="passage-title">${block.group_passage.title || "Đọc đoạn văn sau:"}</div>
-                        <div class="passage-content">${block.group_passage.content}</div>
-                     </div>`;
-    }
+    if (block.group_type === "passage" && block.group_passage)
+      html += `<div class="passage-box" style="margin-bottom: 0;"><div class="passage-title">${block.group_passage.title || "Đọc đoạn văn sau:"}</div><div class="passage-content">${block.group_passage.content}</div></div>`;
     html += `</div>`;
   }
 
@@ -273,25 +266,18 @@ function renderCurrentBlock() {
       bookmarks,
     );
     container.innerHTML += qHtml;
-
     if (q.chart || q.charts) renderChart(q);
   });
 
-  // ====================================================
-  // 2. KHÔI PHỤC LẠI TRẠNG THÁI ÂM THANH SAU KHI VẼ
-  // ====================================================
   const newAudios = container.querySelectorAll("audio");
   newAudios.forEach((newAudio) => {
     const oldState = audioStates.find(
       (s) => s.src === newAudio.getAttribute("src"),
     );
     if (oldState) {
-      // Trả lại thời gian đang phát
       newAudio.currentTime = oldState.currentTime;
-      // Nếu trước đó đang phát thì tự động phát tiếp
-      if (!oldState.paused) {
+      if (!oldState.paused)
         newAudio.play().catch((e) => console.log("Bị chặn autoplay:", e));
-      }
     }
   });
 
@@ -313,7 +299,6 @@ function renderCurrentBlock() {
     });
 
     const isChecked = checkedAnswers[block.questions[0].id];
-
     if (isChecked) {
       btnAction.textContent = isLast ? "Hoàn thành" : "Tiếp tục →";
       btnAction.classList.replace("btn-primary", "btn-success");
@@ -344,20 +329,15 @@ function updatePaletteStatus() {
       userAnswers[qid] !== undefined &&
       Object.keys(userAnswers[qid] || {}).length > 0 &&
       String(userAnswers[qid]).trim() !== ""
-    ) {
+    )
       btn.classList.add("answered");
-    } else {
-      btn.classList.remove("answered");
-    }
+    else btn.classList.remove("answered");
     if (bookmarks[qid]) btn.classList.add("bookmarked");
     else btn.classList.remove("bookmarked");
-
     const currentBlock = blocks[currentIndex];
-    if (currentBlock.questions.some((q) => q.id === qid)) {
+    if (currentBlock.questions.some((q) => q.id === qid))
       btn.classList.add("active");
-    } else {
-      btn.classList.remove("active");
-    }
+    else btn.classList.remove("active");
   });
 }
 
@@ -388,7 +368,10 @@ function attachEvents() {
       "Thoát bài làm?",
       "Bài làm sẽ không được lưu.",
       () => {
-        window.location.hash = `#/subject/${currentSubject.id}`;
+        window.location.hash =
+          currentSubject.id === "random" || currentSubject.id === "retry"
+            ? "#/"
+            : `#/subject/${currentSubject.id}`;
       },
       "Thoát",
       "Tiếp tục",
@@ -409,7 +392,6 @@ function attachEvents() {
     const isLast = currentIndex === blocks.length - 1;
 
     if (mode === "practice" && !checkedAnswers[block.questions[0].id]) {
-      // KIỂM TRA ĐÚNG/SAI ĐỂ PHÁT ÂM THANH
       let isAllCorrect = true;
       block.questions.forEach((q) => {
         const res = checkAnswer(q, userAnswers[q.id]);
@@ -429,7 +411,7 @@ function attachEvents() {
             "Bạn có chắc chắn muốn nộp bài?",
             () => {
               clearInterval(timerInterval);
-              playSound("submit"); // PHÁT ÂM THANH NỘP BÀI
+              playSound("submit");
               renderResultPage(
                 currentApp,
                 currentSubject,
@@ -443,9 +425,8 @@ function attachEvents() {
             false,
           );
         } else {
-          // Luyện tập xong toàn bộ
           clearInterval(timerInterval);
-          playSound("submit"); // PHÁT ÂM THANH HOÀN THÀNH
+          playSound("submit");
           renderResultPage(
             currentApp,
             currentSubject,
@@ -495,7 +476,6 @@ function attachEvents() {
   container.addEventListener("click", (e) => {
     const block = blocks[currentIndex];
     const isChecked = checkedAnswers[block.questions[0].id];
-
     if (isChecked && mode === "practice") return;
 
     const bookmarkBtn = e.target.closest(".btn-bookmark");
@@ -558,17 +538,14 @@ function attachEvents() {
       const area = keypadBtn.closest(".short-answer-area");
       const input = area.querySelector(".short-answer-input");
       const charCount = area.querySelector(".char-count");
-
       const qid = input.dataset.qid;
       const val = keypadBtn.dataset.val;
       const action = keypadBtn.dataset.action;
       const maxLength = parseInt(input.getAttribute("maxlength")) || 10;
 
-      if (action === "backspace") {
-        input.value = input.value.slice(0, -1);
-      } else if (action === "clear") {
-        input.value = "";
-      } else if (val !== undefined) {
+      if (action === "backspace") input.value = input.value.slice(0, -1);
+      else if (action === "clear") input.value = "";
+      else if (val !== undefined) {
         if (input.value.length < maxLength) input.value += val;
       }
 
@@ -621,6 +598,23 @@ function attachEvents() {
       updatePaletteStatus();
     }
   });
+
+  // ====================================================
+  // XỬ LÝ SỰ KIỆN BÀN PHÍM (PHÍM ENTER) - ĐÃ CHUYỂN ĐẾN ĐÚNG VỊ TRÍ
+  // ====================================================
+  if (globalKeydownHandler) {
+    document.removeEventListener("keydown", globalKeydownHandler);
+  }
+  globalKeydownHandler = (e) => {
+    if (e.key === "Enter") {
+      const btnAction = document.getElementById("btn-action");
+      if (btnAction && !btnAction.disabled) {
+        e.preventDefault(); // Ngăn chặn hành vi mặc định (như xuống dòng trong input)
+        btnAction.click(); // Kích hoạt nút
+      }
+    }
+  };
+  document.addEventListener("keydown", globalKeydownHandler);
 }
 
 function renderChart(q) {
@@ -629,7 +623,7 @@ function renderChart(q) {
 
   if (q.chart) {
     const canvas = document.getElementById(`chart-${q.id}`);
-    if (canvas) {
+    if (canvas)
       new Chart(canvas, {
         type: q.chart.type || "bar",
         data: {
@@ -645,13 +639,12 @@ function renderChart(q) {
           },
         },
       });
-    }
   }
 
   if (q.charts && Array.isArray(q.charts)) {
     q.charts.forEach((c, idx) => {
       const canvas = document.getElementById(`chart-${q.id}-${idx}`);
-      if (canvas) {
+      if (canvas)
         new Chart(canvas, {
           type: c.type || "doughnut",
           data: { labels: c.labels || [], datasets: c.datasets || [] },
@@ -676,7 +669,6 @@ function renderChart(q) {
             },
           },
         });
-      }
     });
     const legendContainer = document.getElementById(`legend-${q.id}`);
     if (legendContainer && q.charts.length > 0) {
@@ -704,11 +696,8 @@ function startTimer(minutes) {
   timerInterval = setInterval(() => {
     if (time <= 0) {
       clearInterval(timerInterval);
-
-      // THÊM ÂM THANH VÀO ĐÂY
       playSound("submit");
       alert("⏰ Đã hết thời gian làm bài! Hệ thống tự động nộp bài.");
-
       renderResultPage(
         currentApp,
         currentSubject,

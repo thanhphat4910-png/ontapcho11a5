@@ -1,0 +1,287 @@
+{
+  "id": "toan-on-cuoi-ky-thay-hai-2",
+  "title": "Đề ôn cuối kỳ",
+  "duration": 90,
+  "questions": [
+    {
+      "id": "toan-on-cuoi-ky-thay-hai-2-mc-q1",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một đường tròn có bán kính $R = 12$ cm. Độ dài của cung tròn có số đo $\\alpha = \\dfrac{2\\pi}{3}$ trên đường tròn đó bằng",
+      "options": [
+        { "id": "a", "text": "$4\\pi$ cm." },
+        { "id": "b", "text": "$6\\pi$ cm." },
+        { "id": "c", "text": "$18\\pi$ cm." },
+        { "id": "d", "text": "$8\\pi$ cm." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "toan-on-cuoi-ky-thay-hai-2-mc-q2",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hàm số nào dưới đây là hàm số chẵn trên tập xác định của nó?",
+      "options": [
+        { "id": "a", "text": "$y = \\sin x$." },
+        { "id": "b", "text": "$y = \\cos x$." },
+        { "id": "c", "text": "$y = \\tan x$." },
+        { "id": "d", "text": "$y = \\cot x$." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "toan-on-cuoi-ky-thay-hai-2-mc-q3",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tất cả các nghiệm của phương trình $\\cos x = 0$ là",
+      "options": [
+        { "id": "a", "text": "$x = k2\\pi$ ($k \\in \\mathbb{Z}$)." },
+        {
+          "id": "b",
+          "text": "$x = \\dfrac{\\pi}{2} + k2\\pi$ ($k \\in \\mathbb{Z}$)."
+        },
+        {
+          "id": "c",
+          "text": "$x = \\dfrac{\\pi}{2} + k\\pi$ ($k \\in \\mathbb{Z}$)."
+        },
+        { "id": "d", "text": "$x = k\\pi$ ($k \\in \\mathbb{Z}$)." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "toan-on-cuoi-ky-thay-hai-2-mc-q4",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho dãy số $(u_n)$ xác định bởi $u_1 = 3$ và $u_{n+1} = 2u_n - 1$ với mọi $n \\ge 1$. Số hạng $u_3$ bằng",
+      "options": [
+        { "id": "a", "text": "$5$." },
+        { "id": "b", "text": "$9$." },
+        { "id": "c", "text": "$17$." },
+        { "id": "d", "text": "$7$." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "toan-on-cuoi-ky-thay-hai-2-mc-q5",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho cấp số cộng $(u_n)$ có số hạng tổng quát $u_n = 7 - 3n$ ($n \\in \\mathbb{N}^*$). Công sai $d$ của cấp số cộng đã cho bằng",
+      "options": [
+        { "id": "a", "text": "$-3$." },
+        { "id": "b", "text": "$7$." },
+        { "id": "c", "text": "$3$." },
+        { "id": "d", "text": "$4$." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "toan-on-cuoi-ky-thay-hai-2-mc-q6",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khảo sát cân nặng (đơn vị: kg) của 40 học sinh lớp 11B thu được mẫu số liệu ghép nhóm sau:<br><br><table border='1'><tr><th>Cân nặng (kg)</th><th>$[40;45)$</th><th>$[45;50)$</th><th>$[50;55)$</th><th>$[55;60)$</th><th>$[60;65)$</th></tr><tr><td>Số học sinh</td><td>4</td><td>10</td><td>15</td><td>7</td><td>4</td></tr></table><br>Độ dài của nhóm $[45;50)$ bằng",
+      "options": [
+        { "id": "a", "text": "$47{,}5$." },
+        { "id": "b", "text": "$5$." },
+        { "id": "c", "text": "$10$." },
+        { "id": "d", "text": "$45$." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "toan-on-cuoi-ky-thay-hai-2-mc-q7",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khảo sát cân nặng (đơn vị: kg) của 40 học sinh lớp 11B thu được mẫu số liệu ghép nhóm sau:<br><br><table border='1'><tr><th>Cân nặng (kg)</th><th>$[40;45)$</th><th>$[45;50)$</th><th>$[50;55)$</th><th>$[55;60)$</th><th>$[60;65)$</th></tr><tr><td>Số học sinh</td><td>4</td><td>10</td><td>15</td><td>7</td><td>4</td></tr></table><br> nhóm chứa trung vị của mẫu số liệu là",
+      "options": [
+        { "id": "a", "text": "$[45;50)$." },
+        { "id": "b", "text": "$[50;55)$." },
+        { "id": "c", "text": "$[55;60)$." },
+        { "id": "d", "text": "$[40;45)$." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "toan-on-cuoi-ky-thay-hai-2-mc-q8",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong không gian, hai đường thẳng chéo nhau là hai đường thẳng",
+      "options": [
+        {
+          "id": "a",
+          "text": "không có điểm chung và cùng nằm trong một mặt phẳng."
+        },
+        {
+          "id": "b",
+          "text": "không có điểm chung và không cùng nằm trong một mặt phẳng."
+        },
+        { "id": "c", "text": "có một điểm chung duy nhất." },
+        { "id": "d", "text": "song song với nhau." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "toan-on-cuoi-ky-thay-hai-2-mc-q9",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $SA$ và $SD$. Mặt phẳng $(OMN)$ song song với mặt phẳng nào sau đây?",
+      "image": "./src/subjects/toan/assets/images/toan-de2-thay-Hai-cau-9-tn.jpg",
+      "options": [
+        { "id": "a", "text": "$(SBC)$." },
+        { "id": "b", "text": "$(SAB)$." },
+        { "id": "c", "text": "$(SCD)$." },
+        { "id": "d", "text": "$(ABCD)$." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "toan-on-cuoi-ky-thay-hai-2-mc-q10",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Giá trị của $\\displaystyle\\lim_{n \\to +\\infty} \\left(\\dfrac{2}{5}\\right)^n$ bằng",
+      "options": [
+        { "id": "a", "text": "$1$." },
+        { "id": "b", "text": "$0$." },
+        { "id": "c", "text": "$+\\infty$." },
+        { "id": "d", "text": "$\\dfrac{2}{5}$." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "toan-on-cuoi-ky-thay-hai-2-mc-q11",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Biết $\\displaystyle\\lim_{x \\to 1} f(x) = 4$. Giá trị của $\\displaystyle\\lim_{x \\to 1} \\left[3f(x) - 2x\\right]$ bằng",
+      "options": [
+        { "id": "a", "text": "$6$." },
+        { "id": "b", "text": "$14$." },
+        { "id": "c", "text": "$8$." },
+        { "id": "d", "text": "$10$." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "toan-on-cuoi-ky-thay-hai-2-mc-q12",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hàm số $y = \\dfrac{2x+1}{x-3}$ gián đoạn tại điểm nào dưới đây?",
+      "options": [
+        { "id": "a", "text": "$x = 3$." },
+        { "id": "b", "text": "$x = -3$." },
+        { "id": "c", "text": "$x = -\\dfrac{1}{2}$." },
+        { "id": "d", "text": "$x = 2$." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "toan-on-cuoi-ky-thay-hai-2-tf-q1",
+      "section": "Phần II: Câu trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Một vật dao động điều hòa quanh vị trí cân bằng, li độ $x$ (tính bằng cm) của vật tại thời điểm $t$ (tính bằng giây, $t \\ge 0$) được mô tả bởi công thức $x(t) = 6\\cos\\left(\\pi t - \\dfrac{\\pi}{3}\\right)$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Khoảng cách lớn nhất từ vật đến vị trí cân bằng là $6$ cm.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Tại thời điểm ban đầu ($t = 0$), vật có li độ bằng $3$ cm.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Chu kì dao động của vật là $T = 1$ giây.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Trong $2$ giây đầu tiên ($0 \\le t \\le 2$), vật đi qua vị trí cân bằng ($x = 0$) đúng $2$ lần.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "toan-on-cuoi-ky-thay-hai-2-tf-q2",
+      "section": "Phần II: Câu trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $SA$ và $SD$.",
+      "image": "./src/subjects/toan/assets/images/toan-de2-thay-Hai-cau-2-ds.jpg",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Giao tuyến của hai mặt phẳng $(SAC)$ và $(SBD)$ là đường thẳng $SO$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Đường thẳng $MN$ song song với đường thẳng $BC$.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Đường thẳng $MN$ cắt mặt phẳng $(SBC)$.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Gọi $P$ là trung điểm của cạnh $CD$. Mặt phẳng $(MNP)$ song song với mặt phẳng $(SBC)$.",
+          "correct": true
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "toan-on-cuoi-ky-thay-hai-2-sa-q1",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một vận động viên đẩy tạ với vận tốc ban đầu $v_0 = 10$ m/s theo góc ném $\\alpha$ so với phương ngang ($0^\\circ < \\alpha < 90^\\circ$). Bỏ qua sức cản không khí, tầm xa của quả tạ được tính theo công thức $L = \\dfrac{v_0^2 \\sin 2\\alpha}{g}$ (với gia tốc trọng trường $g = 10$ m/s$^2$). Biết rằng tại thời điểm ném, $\\sin\\alpha = 0{,}6$. Tính tầm xa $L$ (đơn vị: mét) của quả tạ (viết kết quả dưới dạng số thập phân).",
+      "answer": "9,6",
+      "acceptedAnswers": ["9,6", "9.6"],
+      "score": 0.5,
+      "explanation": "Vì $\\sin\\alpha = 0,6$ và $\\alpha$ nhọn nên $\\cos\\alpha = 0,8$. Khi đó $\\sin 2\\alpha = 2\\sin\\alpha\\cos\\alpha = 2 \\cdot 0,6 \\cdot 0,8 = 0,96$. Suy ra $L = \\dfrac{10^2 \\cdot 0,96}{10} = 9,6$ m."
+    },
+    {
+      "id": "toan-on-cuoi-ky-thay-hai-2-sa-q2",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một đội thi công lắp đặt trụ đèn chiếu sáng dọc theo một tuyến đường dài $1750$ m. Trụ đèn đầu tiên đặt ngay tại điểm đầu tuyến đường, khoảng cách từ trụ thứ nhất đến trụ thứ hai là $40$ m; từ trụ thứ hai trở đi, khoảng cách giữa hai trụ đèn liên tiếp tăng thêm $5$ m so với khoảng cách ngay trước đó. Hỏi trên cả tuyến đường đó, đội thi công đã lắp đặt được tất cả bao nhiêu trụ đèn?",
+      "answer": "21",
+      "acceptedAnswers": ["21", "21 trụ", "21 trụ đèn"],
+      "score": 0.5,
+      "explanation": "Gọi $d_n$ là khoảng cách giữa trụ thứ $n$ và trụ thứ $n+1$, ta có $(d_n)$ là cấp số cộng với $d_1 = 40$, công sai $d = 5$. Tổng chiều dài sau $n$ khoảng cách là $S_n = \\dfrac{n}{2}[2 \\cdot 40 + (n-1) \\cdot 5] = \\dfrac{5n^2 + 75n}{2}$. Cho $S_n \\le 1750 \\Leftrightarrow n^2 + 15n - 700 \\le 0 \\Leftrightarrow n \\le 20$. Như vậy có 20 khoảng cách được lắp đặt, tương ứng với $20 + 1 = 21$ trụ đèn."
+    },
+    {
+      "id": "toan-on-cuoi-ky-thay-hai-2-sa-q3",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Khảo sát thời gian chờ xe buýt (đơn vị: phút) của $40$ hành khách tại một trạm dừng thu được bảng số liệu ghép nhóm sau:<br><br><table border='1'><tr><th>Thời gian (phút)</th><th>$[0;5)$</th><th>$[5;10)$</th><th>$[10;15)$</th><th>$[15;20)$</th><th>$[20;25)$</th></tr><tr><td>Số hành khách</td><td>4</td><td>12</td><td>14</td><td>6</td><td>4</td></tr></table><br>Tính mốt của mẫu số liệu ghép nhóm trên.",
+      "answer": "11",
+      "acceptedAnswers": ["11", "11 phút"],
+      "score": 0.5,
+      "explanation": "Nhóm chứa mốt là $[10;15)$ với tần số lớn nhất $f_m = 14$. Tần số nhóm trước là $f_1 = 12$, nhóm sau là $f_2 = 6$. Độ dài nhóm $h = 5$. Giá trị mốt $M_o = 10 + \\dfrac{14 - 12}{(14 - 12) + (14 - 6)} \\cdot 5 = 10 + \\dfrac{2}{10} \\cdot 5 = 11$."
+    },
+    {
+      "id": "toan-on-cuoi-ky-thay-hai-2-sa-q4",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một bể chứa nước ban đầu có $500$ lít nước. Trong $5$ phút đầu ($0 \\le t \\le 5$), nước chảy vào bể với tốc độ không đổi $40$ lít/phút nên lượng nước trong bể là $V(t) = 500 + 40t$ (lít). Từ phút thứ $5$ trở đi ($t > 5$), người ta mở thêm vòi xả nên lượng nước trong bể được mô hình hóa bởi công thức $V(t) = -2t^2 + at + 400$ (lít). Biết rằng lượng nước trong bể thay đổi liên tục theo thời gian (tức là hàm số $V(t)$ liên tục tại $t = 5$). Tính lượng nước trong bể tại thời điểm $t = 10$ phút (đơn vị: lít).",
+      "answer": "900",
+      "acceptedAnswers": ["900", "900 lít"],
+      "score": 0.5,
+      "explanation": "Hàm số liên tục tại $t = 5$ nên $\\lim_{t \\to 5^-} V(t) = \\lim_{t \\to 5^+} V(t)$. Ta có $V(5^-) = 500 + 40 \\cdot 5 = 700$. $V(5^+) = -2 \\cdot 5^2 + 5a + 400 = 350 + 5a$. Do đó $350 + 5a = 700 \\Leftrightarrow 5a = 350 \\Leftrightarrow a = 70$. Khi đó $V(t) = -2t^2 + 70t + 400$ với $t > 5$. Tại $t = 10$, $V(10) = -2 \\cdot 10^2 + 70 \\cdot 10 + 400 = -200 + 700 + 400 = 900$ lít."
+    }
+  ]
+}

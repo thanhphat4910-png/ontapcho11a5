@@ -4,5 +4,13 @@ export default {
   icon: "calculator", // Sẽ map icon ở bước sau
   color: "#2563eb",
   features: {},
-  exams: [], // Để trống vì chưa có đề
+  exams: [
+    {
+      id: "vat-ly-cuoi-ky-1-de-test",
+      title: "Đề thi Cuối kì I môn Vật lý 11",
+      path: "./src/subjects/vat-ly/data/vat-ly-cuoi-ky-1-de-test.json",
+      duration: 45,
+      description: "Cre: Tân gay",
+    },
+  ],
 };
