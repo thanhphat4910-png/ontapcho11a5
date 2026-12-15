@@ -24,37 +24,62 @@ YÊU CẦU ĐẦU RA:
 Ví dụ: `toan-giua-ky-1-mc-q1`, `dia-ly-cuoi-ky-2-sa-q4`.
 
 4. QUY TẮC ĐỊNH DẠNG VĂN BẢN (Bắt buộc tuân thủ):
-- KHÔNG dùng markdown in đậm `**text**` hay in nghiêng `*text*`. Nếu cần, dùng thẻ HTML `<b>text</b>`.
-- Công thức Toán/Lý/Hóa: Sử dụng chuẩn LaTeX đặt trong cặp dấu `$ ... $`. 
-  + Lưu ý: Phải escape dấu gạch chéo ngược (VD: viết `$\\frac{a}{b}$` thay vì `$\frac{a}{b}$`).
-  + Giới hạn: Phải viết `\\lim_{n \\to +\\infty}`.
-- Ở câu Trắc nghiệm: KHÔNG viết chữ "A. ", "B. " vào trong trường `text` của options (vì giao diện đã tự hiển thị).
+4.1. KHÔNG dùng markdown in đậm `**text**` hay in nghiêng `*text*`. Nếu cần, dùng thẻ HTML `<b>text</b>`.
 
-5. CÁC DẠNG CÂU HỎI (Cấu trúc từng loại):
+4.2. Công thức Toán/Lý/Hóa: Sử dụng chuẩn LaTeX đặt trong cặp dấu `$ ... $`.
+  + Phải escape dấu gạch chéo ngược (VD: viết `$\\frac{a}{b}$` thay vì `$\frac{a}{b}$`).
+  + Macro `\lim` đã được cấu hình sẵn nên có thể viết `$\\lim_{n \\to +\\infty}$` (tự xuống dòng đúng chuẩn).
+  + Tránh viết ký tự `<` hoặc `>` trực tiếp trong công thức; nếu cần so sánh dùng `\\lt`, `\\gt` hoặc escape theo mục 4.3.
+  + Với công thức dài nhiều bước, có thể dùng `$$...$$` (display math, tự căn giữa, cỡ lớn hơn).
 
---- DẠNG 1: multiple-choice (Trắc nghiệm 4 đáp án) ---
+4.3. QUY TẮC HTML ESCAPE (CỰC KỲ QUAN TRỌNG — BẮT BUỘC):
+Vì nội dung được chèn bằng innerHTML, mọi ký tự `<` và `>` dùng như VĂN BẢN/PLACEHOLDER/PHÉP SO SÁNH đều phải escape thành `&lt;` và `&gt;`.
+- Đúng: `"WHERE &lt;điều kiện chọn&gt;"`
+- Sai:  `"WHERE <điều kiện chọn>"`
+- Đúng: `"INSERT INTO &lt;tên bảng&gt; VALUES &lt;danh sách giá trị&gt;"`
+- Sai:  `"INSERT INTO <tên bảng> VALUES <danh sách giá trị>"`
+- Đúng: `"Giá trị x &lt; 5 và y &gt; 0"`
+- Sai:  `"Giá trị x < 5 và y > 0"`
+
+CHỈ ĐƯỢC GIỮ NGUYÊN các thẻ HTML thật cần thiết:
+`<br>`, `<b>...</b>`, `<i>...</i>`, `<table>...</table>` (kèm `<tr>`, `<th>`, `<td>`), `<div>...</div>`, `<span>...</span>`, `<svg>...</svg>` (chỉ trong trường `svg` / `explanationSvg`).
+
+4.4. Ở câu Trắc nghiệm: KHÔNG viết "A. ", "B. " vào trong trường `text` của options.
+
+5. THANG ĐIỂM MẶC ĐỊNH (Bắt buộc):
+- multiple-choice: `"score": 0.25`
+- true-false: `"score": 1` (hệ thống tự chấm theo số ý đúng: 1 ý = 0.1, 2 ý = 0.25, 3 ý = 0.5, 4 ý = 1)
+- short-answer: `"score": 0.5` (có thể đổi nếu đề quy định khác)
+- fill-blank: `"score": <số chỗ trống × 0.25>` (hoặc 1.0 cho 4 chỗ trống)
+
+6. CÁC DẠNG CÂU HỎI:
+
+--- DẠNG 1: multiple-choice ---
 {
   "id": "...-mc-q1",
-  "section": "[Tên phần, VD: Phần I: Trắc nghiệm]",
+  "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
   "type": "multiple-choice",
-  "content": "Nội dung câu hỏi...",
+  "content": "Nội dung câu hỏi (hỗ trợ LaTeX, HTML)...",
   "options": [
     { "id": "a", "text": "Đáp án A" },
     { "id": "b", "text": "Đáp án B" },
     { "id": "c", "text": "Đáp án C" },
     { "id": "d", "text": "Đáp án D" }
   ],
-  "correctOptionId": "a", // Chỉ rõ id của đáp án đúng
+  "correctOptionId": "a",
+  "shuffleOptions": false,
   "score": 0.25,
-  "explanation": "Giải thích (nếu có)"
+  "explanation": "Giải thích (nếu có)."
 }
 
---- DẠNG 2: true-false (Trắc nghiệm Đúng/Sai) ---
+* `shuffleOptions`: tùy chọn, mặc định KHÔNG khai báo (tương đương false). Đặt `true` nếu đề yêu cầu xáo trộn đáp án A/B/C/D mỗi lần làm.
+
+--- DẠNG 2: true-false ---
 {
   "id": "...-tf-q1",
-  "section": "[Tên phần]",
+  "section": "Phần II: Trắc nghiệm đúng sai",
   "type": "true-false",
-  "content": "Đoạn thông tin / biểu đồ dẫn dắt (nếu có)...",
+  "content": "Đoạn dẫn dắt (nếu có)...",
   "statements": [
     { "id": "a", "text": "Phát biểu 1...", "correct": true },
     { "id": "b", "text": "Phát biểu 2...", "correct": false },
@@ -62,27 +87,33 @@ Ví dụ: `toan-giua-ky-1-mc-q1`, `dia-ly-cuoi-ky-2-sa-q4`.
     { "id": "d", "text": "Phát biểu 4...", "correct": false }
   ],
   "score": 1,
-  "explanation": "Giải thích (nếu có)"
+  "explanation": "Giải thích từng ý (nếu có)."
 }
 
---- DẠNG 3: short-answer (Trả lời ngắn) ---
+--- DẠNG 3: short-answer ---
 {
   "id": "...-sa-q1",
-  "section": "[Tên phần]",
+  "section": "Phần III: Trả lời ngắn",
   "type": "short-answer",
-  "content": "Nội dung câu hỏi yêu cầu tính toán/điền số...",
-  "answer": "Đáp án chuẩn (VD: 25)",
-  "acceptedAnswers": ["25", "25.0", "25,0"], // Các biến thể được chấp nhận
+  "content": "Nội dung câu hỏi...",
+  "answer": "25",
+  "acceptedAnswers": ["25", "25.0", "25,0", "25 cm"],
+  "maxLength": 10,
   "score": 0.5,
-  "explanation": "Giải thích (nếu có)"
+  "explanation": "Giải thích (nếu có)."
 }
 
---- DẠNG 4: fill-blank (Điền khuyết) ---
+* `answer`: đáp án chuẩn (bắt buộc).
+* `acceptedAnswers`: mảng các biến thể được chấp nhận (không bắt buộc, nhưng nên có cho câu số).
+* `maxLength`: số ký tự tối đa cho phép nhập (tùy chọn, mặc định 10).
+* Với môn tiếng-anh: bàn phím số sẽ tự ẩn, cho phép nhập chữ.
+
+--- DẠNG 4: fill-blank ---
 {
   "id": "...-fb-q1",
-  "section": "[Tên phần]",
+  "section": "Phần IV: Điền khuyết",
   "type": "fill-blank",
-  "content": "Đoạn văn có chỗ trống {{b1}} và chỗ trống {{b2}}.",
+  "content": "Đoạn văn có chỗ trống {{b1}} và {{b2}}.",
   "blanks": [
     { "id": "b1", "correctAnswerId": "ans1" },
     { "id": "b2", "correctAnswerId": "ans2" }
@@ -94,33 +125,115 @@ Ví dụ: `toan-giua-ky-1-mc-q1`, `dia-ly-cuoi-ky-2-sa-q4`.
     { "id": "dum2", "text": "Từ gây nhiễu 2" }
   ],
   "score": 0.5,
-  "explanation": "Giải thích (nếu có)"
+  "explanation": "Giải thích (nếu có)."
 }
 
-6. TÍNH NĂNG ĐẶC BIỆT (Chỉ áp dụng nếu có):
+* Content phải chứa placeholder `{{b1}}`, `{{b2}}`... khớp chính xác với id trong mảng `blanks`.
+* Mảng `options` chứa cả đáp án đúng (id khớp `correctAnswerId`) lẫn đáp án gây nhiễu.
+* Không dùng chung id giữa các option.
 
-* Đồ thị/Biểu đồ (Môn Địa, Toán):
-Thêm trường "chart" (1 biểu đồ) hoặc "charts" (mảng nhiều biểu đồ) vào câu hỏi.
+7. TÍNH NĂNG ĐẶC BIỆT (Chỉ thêm khi đề có yêu cầu):
+
+7.1. BIỂU ĐỒ (Chart.js) — trường `chart` hoặc `charts`:
 {
-  "type": "bar", // hoặc line, pie, doughnut
-  "title": "Tên biểu đồ",
-  "labels": ["Năm 2020", "Năm 2021"],
-  "datasets": [
-    { "label": "Chú thích", "data": [10, 20], "backgroundColor": "#0891b2" }
-  ]
+  "chart": {
+    "type": "bar",
+    "title": "Tên biểu đồ",
+    "labels": ["Năm 2020", "Năm 2021"],
+    "datasets": [
+      { "label": "Chú thích", "data": [10, 20], "backgroundColor": "#0891b2" }
+    ]
+  }
+}
+* `type`: "bar" | "line" | "pie" | "doughnut".
+* Nếu cần nhiều biểu đồ song song, dùng `"charts": [ { ... }, { ... } ]` (mỗi phần tử có thêm `title`).
+
+7.2. HÌNH ẢNH / ÂM THANH:
+- "image": "đường_dẫn_ảnh" (VD: "./src/subjects/toan/assets/images/hinh.png")
+- "audio": "đường_dẫn_audio"
+
+7.3. HÌNH VẼ BẰNG SVG THUẦN CODE — trường `svg` và `explanationSvg`:
+
+* `"svg"`: hình minh hoạ hiển thị NGAY TỪ ĐẦU (khi đang làm bài). Dùng cho hình vẽ đề bài (hình học, đồ thị, sơ đồ).
+* `"explanationSvg"`: hình chỉ hiển thị khi đã kiểm tra / xem kết quả. Dùng cho hình vẽ trong lời giải.
+* Có thể dùng CẢ HAI nếu muốn: hình đề ở `svg`, hình giải ở `explanationSvg`.
+
+QUY TẮC BẮT BUỘC KHI VIẾT SVG:
+a) Toàn bộ chuỗi SVG phải nằm trên MỘT DÒNG DUY NHẤT (không xuống dòng, không tab).
+b) Dùng NHÁY ĐƠN `'` cho mọi thuộc tính SVG (không dùng `"` bên trong vì sẽ phá JSON).
+c) KHÔNG dùng `<script>`, `<foreignObject>`, `<image href="http...">`, CSS/font ngoài.
+d) Font chữ: `font-family='Times New Roman, serif'`.
+e) Phải có `<rect fill='#ffffff'/>` (nền trắng) để hiện rõ ở cả Dark Mode.
+f) Thẻ mở đầu bắt buộc:
+   `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'>`
+g) Với **đồ thị 2D** (trục Ox/Oy, parabol, hình sin, đồ thị v-t...):
+   - Vẽ trục có mũi tên (marker), nhãn đơn vị (x(cm), t(s), u(cm)...).
+   - Chia tick đều nhau, ghi số khớp giá trị dữ liệu.
+   - Tính toạ độ pixel theo hàm tuyến tính để đỉnh/đáy/giao trục khớp số.
+   - Đường cong lấy mẫu ≥ 40 điểm/chu kỳ, nối bằng `<polyline>` hoặc `<path>`.
+   - Nét chính: `stroke-width` 2.5–3.5, `fill='none'`, màu nổi (#0b4cff hoặc #111).
+   - Điểm đặc biệt: `<circle r='3-5'>` + nhãn, không để chữ chồng nhau.
+h) Với **hình học 3D** (hình chóp, lăng trụ...): vẽ cẩn thận đường khuất bằng `stroke-dasharray='6,4'`, không dùng `fill` đục cho mặt khuất.
+i) Với **hình có tô màu**: dùng `fill-opacity` 0.15–0.25 để không che chữ.
+j) KHÔNG để chữ tràn ra ngoài `viewBox`.
+k) Nhớ đóng đầy đủ mọi thẻ.
+l) Nếu nhận được yêu cầu vẽ đồ thị, hãy tham khảo nguyên tắc ở phụ lục bên dưới.
+
+PHỤ LỤC — Quy tắc tính toạ độ đồ thị:
+- x_px = x0 + (x_val - x_min) * scale_x
+- y_px = y0 - (y_val - y_min) * scale_y
+- Điểm cực đại/cực tiểu/giao trục PHẢI rơi đúng vị trí số tương ứng trên trục.
+- Ví dụ: sóng sin biên độ 6, bước sóng 50cm vẽ từ x=0→100: đỉnh tại (0, +6), (50, +6), đáy tại (25, -6), (75, -6). Nếu vẽ sai tỉ lệ, phải sửa lại.
+
+8. GOM NHÓM CÂU HỎI (CHỈ CHO MÔN TIẾNG ANH):
+
+Khi nhiều câu hỏi dùng chung 1 đoạn văn (Reading) hoặc 1 file nghe (Listening):
+
+Reading (đoạn văn):
+{
+  "id": "tieng-anh-...-mc-q1",
+  "group_id": "reading-1",
+  "group_type": "passage",
+  "group_instruction": "Read the passage and choose the best answer.",
+  "group_passage": { "title": "Đọc đoạn văn sau:", "content": "Nội dung đoạn văn..." },
+  "section": "Phần Reading",
+  "type": "multiple-choice",
+  "content": "Câu hỏi 1...",
+  "options": [ ... ],
+  "correctOptionId": "a",
+  "score": 0.25
+}
+// Các câu tiếp theo cùng group_id CHỈ cần "group_id" + "group_type", KHÔNG lặp lại group_passage/group_instruction.
+
+Listening (bài nghe):
+{
+  "id": "tieng-anh-...-mc-q1",
+  "group_id": "listening-1",
+  "group_type": "audio",
+  "group_instruction": "Listen and choose the correct answer.",
+  "group_audio": "./src/subjects/tieng-anh/assets/audio/listening1.mp3",
+  "section": "Phần Listening 1",
+  "type": "multiple-choice",
+  ...
 }
 
-* Hình ảnh / Âm thanh:
-Thêm trường "image": "đường_dẫn_ảnh" hoặc "audio": "đường_dẫn_audio" vào câu hỏi.
+Quy ước đặt `group_id` (khuyến nghị):
+- "listening-1", "listening-2", ... cho các bài nghe.
+- "reading-1", "reading-2", ... cho các đoạn đọc.
 
-* Gom nhóm câu hỏi (Môn Tiếng Anh - Reading/Listening):
-Nếu nhiều câu hỏi dùng chung 1 đoạn văn hoặc 1 file nghe, phải gom chúng lại bằng cách thêm các trường sau vào TẤT CẢ các câu hỏi trong nhóm:
-- "group_id": "reading-1" (hoặc listening-1)
-- "group_type": "passage" (hoặc audio)
-- "group_instruction": "Hướng dẫn chung cho phần này..."
-- "group_passage": { "content": "Đoạn văn..." } (Nếu là passage)
-- "group_audio": "đường_dẫn_file_nghe" (Nếu là audio)
-*Lưu ý: Chỉ câu hỏi ĐẦU TIÊN của nhóm cần chứa group_passage/group_audio/group_instruction, các câu sau chỉ cần group_id và group_type.*
+9. KIỂM TRA CUỐI CÙNG TRƯỚC KHI TRẢ VỀ:
+[ ] ID câu hỏi là duy nhất trong toàn đề.
+[ ] ID theo đúng định dạng [mã-môn]-[tên-kỳ-thi]-[dạng]-q[số].
+[ ] `correctOptionId` (MC) trỏ đúng 1 id trong `options`.
+[ ] `correctAnswerId` (FB) trỏ đúng 1 id trong `options`.
+[ ] `blanks[].id` khớp đúng placeholder `{{bX}}` trong `content`.
+[ ] Mọi `<` `>` dùng làm placeholder/so sánh đã được escape thành `&lt;` `&gt;`.
+[ ] Không có `**text**`, `*text*` kiểu markdown.
+[ ] Công thức LaTeX có `\\` (hai dấu gạch chéo) cho mọi lệnh.
+[ ] Chuỗi SVG (nếu có) nằm trên 1 dòng, dùng nháy đơn, có nền trắng.
+[ ] `score` đúng thang điểm mặc định (0.25 / 1 / 0.5 / tổng số chỗ trống × 0.25).
+[ ] Không thừa dấu phẩy, JSON hợp lệ (kiểm tra ngoặc đóng/mở).
+[ ] Với môn tiếng-anh: các câu cùng đoạn/bài nghe đã gom nhóm đúng.
 
 Dưới đây là nội dung đề bài thô, hãy phân tích và trả về JSON:
 [NỘI DUNG ĐỀ BÀI DÁN VÀO ĐÂY]

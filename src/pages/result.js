@@ -1,5 +1,5 @@
 // Đường dẫn: src/pages/result.js
-import { calculateTotalScore } from "../core/scoring.js";
+import { calculateTotalScore, checkAnswer } from "../core/scoring.js";
 import { saveResult } from "../core/storage.js";
 
 export function renderResultPage(
@@ -10,73 +10,89 @@ export function renderResultPage(
   userAnswers,
   isReview = false,
 ) {
+  // ===== GUARD =====
+  if (!examData || !Array.isArray(examData.questions)) {
+    app.innerHTML = `<div class="feedback wrong">Không có dữ liệu đề thi.</div>`;
+    return;
+  }
+
+  const safeSubject = subject || { id: "unknown", name: "Không rõ" };
+  const safeExam = exam || {
+    id: examData.id || "unknown",
+    title: examData.title || "Đề thi",
+  };
+
+  // ===== CHẤM ĐIỂM =====
   const { totalScore, correctCount, details } = calculateTotalScore(
     examData.questions,
     userAnswers,
   );
 
+  // Tổng điểm tối đa
   const maxScore = examData.questions.reduce((sum, q) => {
-    if (q.type === "multiple-choice" || q.type === "short-answer")
-      return sum + (q.score || 0.25);
-    if (q.type === "true-false") return sum + 1.0;
-    if (q.type === "fill-blank") return sum + q.blanks.length * 0.25;
+    if (q.type === "multiple-choice") return sum + (q.score || 0.25);
+    if (q.type === "short-answer") return sum + (q.score || 0.5);
+    if (q.type === "true-false") return sum + (q.score || 1.0);
+    if (q.type === "fill-blank") {
+      const s = q.score !== undefined ? q.score : q.blanks.length * 0.25;
+      return sum + s;
+    }
     return sum;
   }, 0);
 
+  // ===== LƯU LỊCH SỬ =====
   if (!isReview) {
     const resultRecord = {
       id: Date.now().toString(),
-      subjectId: subject.id,
-      subjectName: subject.name,
-      examId: exam.id,
-      examTitle: examData.title || exam.title,
+      subjectId: safeSubject.id,
+      subjectName: safeSubject.name,
+      examId: safeExam.id,
+      examTitle: examData.title || safeExam.title,
       score: totalScore,
       maxScore: maxScore,
       userAnswers: userAnswers,
       date: new Date().toISOString(),
-      examSnapshot: examData, // Lưu toàn bộ đề để xem lại lịch sử
+      examSnapshot: examData,
     };
-    saveResult(resultRecord);
+    try {
+      saveResult(resultRecord);
+    } catch (err) {
+      console.error("Lỗi lưu lịch sử:", err);
+    }
   }
 
   const wrongDetails = details.filter((d) => !d.isCorrect);
   const wrongQuestions = wrongDetails.map((d) => d.question);
 
+  // ===== NÚT QUAY LẠI =====
   const backBtnHtml = isReview
     ? `<button class="btn btn-primary" onclick="window.location.hash='#/profile'">Về Hồ sơ</button>`
-    : `<button class="btn btn-primary" onclick="window.location.hash='#/subject/${subject.id}'">Về danh sách đề</button>`;
+    : `<button class="btn btn-primary" onclick="window.location.hash='#/subject/${safeSubject.id}'">Về danh sách đề</button>`;
 
+  const retryWrongBtnHtml =
+    wrongQuestions.length > 0
+      ? `<button class="btn" id="btn-retry-wrong" style="background-color: var(--warning); border-color: var(--warning); color: #fff; font-weight: bold;">Luyện lại câu sai (${wrongQuestions.length} câu)</button>`
+      : "";
+
+  // ===== XÂY DỰNG HTML =====
   let html = `
-        <div class="summary-view">
-            <div class="summary-card">
-                <h2>${isReview ? "Chi tiết bài làm" : "Kết quả bài thi"}</h2>
-                <div class="summary-score">${totalScore.toFixed(2)} <small>/ ${maxScore.toFixed(2)}</small></div>
-                <p>Số câu đúng tuyệt đối: <strong>${correctCount} / ${examData.questions.length}</strong></p>
-                
-                <div class="summary-actions" style="margin-top: 1.5rem; display: flex; gap: 10px; flex-wrap: wrap; justify-content: center;">
-                    ${backBtnHtml}
-                    
-                    ${
-                      wrongQuestions.length > 0
-                        ? `
-                        <button class="btn" id="btn-retry-wrong" style="background-color: var(--warning); border-color: var(--warning); color: #fff; font-weight: bold;">
-                            Luyện lại câu sai (${wrongQuestions.length} câu)
-                        </button>
-                    `
-                        : ""
-                    }
-                    
-                    <button class="btn btn-ghost" id="btn-redo-all">Làm lại toàn bộ</button>
-                    
-                    <button class="btn btn-primary" id="btn-toggle-view" style="background-color: var(--success); border-color: var(--success); margin-top: 10px; width: 100%;">
-                        Xem toàn bộ bài làm
-                    </button>
-                </div>
-            </div>
-            
-            <div id="wrong-only-view" style="margin-top: 1.5rem;">
-                <h3 style="margin-bottom: 0.5rem;">Chi tiết các câu làm sai / chưa hoàn thành</h3>
-    `;
+    <div class="summary-view">
+      <div class="summary-card">
+        <h2>${isReview ? "Chi tiết bài làm" : "Kết quả bài thi"}</h2>
+        <div class="summary-score">${totalScore.toFixed(2)} <small>/ ${maxScore.toFixed(2)}</small></div>
+        <p>Số câu đúng tuyệt đối: <strong>${correctCount} / ${examData.questions.length}</strong></p>
+
+        <div class="summary-actions" style="margin-top: 1.5rem; display: flex; gap: 10px; flex-wrap: wrap; justify-content: center;">
+          ${backBtnHtml}
+          ${retryWrongBtnHtml}
+          <button class="btn btn-ghost" id="btn-redo-all">Làm lại toàn bộ</button>
+          <button class="btn btn-primary" id="btn-toggle-view" style="background-color: var(--success); border-color: var(--success); margin-top: 10px; width: 100%;">Xem toàn bộ bài làm</button>
+        </div>
+      </div>
+
+      <div id="wrong-only-view" style="margin-top: 1.5rem;">
+        <h3 style="margin-bottom: 0.5rem;">Chi tiết các câu làm sai / chưa hoàn thành</h3>
+  `;
 
   if (wrongDetails.length === 0) {
     html += `<div class="feedback correct" style="text-align:center; padding: 2rem;">🎉 Tuyệt vời! Bạn đã làm đúng tất cả các câu hỏi.</div>`;
@@ -90,10 +106,10 @@ export function renderResultPage(
   html += `</div>`;
 
   html += `
-            <div id="all-questions-view" style="display: none; margin-top: 1.5rem;">
-                <h3 style="margin-bottom: 0.5rem;">Toàn bộ bài làm</h3>
-                <div class="wrong-list">
-    `;
+      <div id="all-questions-view" style="display: none; margin-top: 1.5rem;">
+        <h3 style="margin-bottom: 0.5rem;">Toàn bộ bài làm</h3>
+        <div class="wrong-list">
+  `;
   details.forEach((d) => {
     html += renderReviewItem(d.question, d.userAnswer);
   });
@@ -101,17 +117,20 @@ export function renderResultPage(
 
   app.innerHTML = html;
 
+  // ===== RENDER MATHJAX + BIỂU ĐỒ =====
   if (window.MathJax && window.MathJax.typesetPromise) {
     window.MathJax.typesetPromise([app]).catch((err) => console.log(err));
   }
   renderChartsInReview(examData.questions);
 
+  // ===== SỰ KIỆN =====
   const btnToggle = document.getElementById("btn-toggle-view");
   const wrongView = document.getElementById("wrong-only-view");
   const allView = document.getElementById("all-questions-view");
 
   btnToggle.addEventListener("click", () => {
-    if (wrongView.style.display !== "none") {
+    const showingWrong = wrongView.style.display !== "none";
+    if (showingWrong) {
       wrongView.style.display = "none";
       allView.style.display = "block";
       btnToggle.textContent = "Chỉ xem câu sai";
@@ -126,6 +145,10 @@ export function renderResultPage(
       btnToggle.style.color = "#fff";
       btnToggle.style.borderColor = "var(--success)";
     }
+    // Vẽ lại công thức khi đổi view (an toàn cho MathJax)
+    if (window.MathJax && window.MathJax.typesetPromise) {
+      window.MathJax.typesetPromise([app]).catch((err) => console.log(err));
+    }
   });
 
   const btnRetryWrong = document.getElementById("btn-retry-wrong");
@@ -135,7 +158,7 @@ export function renderResultPage(
         "retry_exam_data",
         JSON.stringify({
           ...examData,
-          title: `[Luyện câu sai] ${examData.title || exam.title}`,
+          title: `[Luyện câu sai] ${examData.title || safeExam.title}`,
           questions: wrongQuestions,
         }),
       );
@@ -149,30 +172,47 @@ export function renderResultPage(
   });
 }
 
+// ===== RENDER 1 CÂU HỎI TRONG CHẾ ĐỘ XEM LẠI =====
 function renderReviewItem(q, userAnswer) {
   let html = `<div class="wrong-item" style="padding: 1.5rem 1rem; border-bottom: 1px solid var(--border); background: var(--surface); border-radius: 8px; margin-bottom: 1rem; box-shadow: var(--shadow);">`;
 
-  if (q.passage)
+  // ---- Tài nguyên đính kèm ----
+  if (q.passage) {
     html += `<div class="passage-box" style="margin-bottom: 1rem;"><div class="passage-title">${q.passage.title || "Đoạn văn"}</div><div class="passage-content">${q.passage.content}</div></div>`;
-  if (q.audio)
+  }
+  if (q.audio) {
     html += `<div style="margin-bottom: 1rem;"><audio controls src="${q.audio}" style="width: 100%; max-width: 400px;"></audio></div>`;
-  if (q.image)
+  }
+  if (q.image) {
     html += `<div style="margin-bottom: 1rem;"><img src="${q.image}" alt="Hình minh họa" style="max-width: 100%; border-radius: 8px;"></div>`;
-  if (q.chart)
+  }
+  if (q.svg) {
+    html += `<div class="question-svg" style="margin-bottom: 1rem;">${q.svg}</div>`;
+  }
+  if (q.chart) {
     html += `<div class="chart-container" style="position: relative; height: 250px; width: 100%; margin-bottom: 1rem;"><canvas id="review-chart-${q.id}"></canvas></div>`;
+  }
   if (q.charts && Array.isArray(q.charts)) {
     html += `<div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; margin-bottom: 1rem;">`;
     q.charts.forEach((c, idx) => {
-      html += `<div style="flex: 1; min-width: 250px;"><div style="text-align: center; font-weight: bold; margin-bottom: 5px;">${c.title || ""}</div><div class="chart-container" style="position: relative; height: 250px; width: 100%;"><canvas id="review-chart-${q.id}-${idx}"></canvas></div></div>`;
+      html += `
+        <div style="flex: 1; min-width: 250px;">
+          <div style="text-align: center; font-weight: bold; margin-bottom: 5px;">${c.title || ""}</div>
+          <div class="chart-container" style="position: relative; height: 250px; width: 100%;">
+            <canvas id="review-chart-${q.id}-${idx}"></canvas>
+          </div>
+        </div>`;
     });
     html += `</div>`;
   }
 
-  html += `<div style="margin-bottom: 1rem; font-weight: 500;">${q.content}</div>`;
+  // ---- Nội dung câu hỏi ----
+  html += `<div class="question-content" style="margin-bottom: 1rem;">${q.content}</div>`;
 
+  // ---- Đáp án theo từng dạng ----
   if (q.type === "multiple-choice") {
     html += `<div class="options">`;
-    q.options.forEach((opt, i) => {
+    (q.options || []).forEach((opt, i) => {
       const label = String.fromCharCode(65 + i);
       let btnClass = "option";
       let stateMarker = "";
@@ -192,47 +232,86 @@ function renderReviewItem(q, userAnswer) {
     html += `</div>`;
   } else if (q.type === "true-false") {
     html += `<div class="statements">`;
-    q.statements.forEach((st) => {
+    (q.statements || []).forEach((st) => {
       const uVal = userAnswer ? userAnswer[st.id] : undefined;
-      html += `<div class="statement"><div class="statement-text">${st.text}</div><div class="statement-actions"><button class="tf-btn ${st.correct === true ? "correct" : uVal === true ? "wrong" : ""}" style="pointer-events: none;">Đúng ${uVal === true && st.correct === true ? "(Bạn chọn)" : uVal === true && st.correct === false ? "(Bạn chọn - Sai)" : ""}</button><button class="tf-btn ${st.correct === false ? "correct" : uVal === false ? "wrong" : ""}" style="pointer-events: none;">Sai ${uVal === false && st.correct === false ? "(Bạn chọn)" : uVal === false && st.correct === true ? "(Bạn chọn - Sai)" : ""}</button></div></div>`;
+      html += `<div class="statement">
+        <div class="statement-text">${st.text}</div>
+        <div class="statement-actions">
+          <button class="tf-btn ${st.correct === true ? "correct" : uVal === true ? "wrong" : ""}" style="pointer-events: none;">Đúng ${uVal === true && st.correct === true ? "(Bạn chọn)" : uVal === true && st.correct === false ? "(Bạn chọn - Sai)" : ""}</button>
+          <button class="tf-btn ${st.correct === false ? "correct" : uVal === false ? "wrong" : ""}" style="pointer-events: none;">Sai ${uVal === false && st.correct === false ? "(Bạn chọn)" : uVal === false && st.correct === true ? "(Bạn chọn - Sai)" : ""}</button>
+        </div>
+      </div>`;
     });
     html += `</div>`;
   } else if (q.type === "short-answer") {
-    const normalize = (str) =>
-      String(str).trim().toLowerCase().replace(/,/g, ".");
-    const isCorrect = normalize(userAnswer) === normalize(q.answer);
-    html += `<div class="feedback ${isCorrect ? "correct" : "wrong"}" style="margin-top: 0;"><div class="feedback-title">Bạn trả lời: <span style="font-size: 1.1rem">${userAnswer || "(Bỏ trống)"}</span></div></div><div class="feedback correct" style="margin-top: 0.5rem;"><div class="feedback-title">Đáp án đúng: <span style="font-size: 1.1rem">${q.answer}</span></div></div>`;
+    // Đồng bộ logic chấm với scoring.js (có xử lý acceptedAnswers)
+    const res = checkAnswer(q, userAnswer);
+    const isCorrect = res.isCorrect;
+
+    html += `<div class="feedback ${isCorrect ? "correct" : "wrong"}" style="margin-top: 0;">
+      <div class="feedback-title">Bạn trả lời: <span style="font-size: 1.1rem">${userAnswer || "(Bỏ trống)"}</span></div>
+    </div>`;
+
+    if (!isCorrect) {
+      const accepted =
+        q.acceptedAnswers && q.acceptedAnswers.length > 0
+          ? ` (chấp nhận: ${q.acceptedAnswers.join(", ")})`
+          : "";
+      html += `<div class="feedback correct" style="margin-top: 0.5rem;">
+        <div class="feedback-title">Đáp án đúng: <span style="font-size: 1.1rem">${q.answer}${accepted}</span></div>
+      </div>`;
+    }
   } else if (q.type === "fill-blank") {
-    let parsedContent = q.content.replace(
+    const parsedContent = q.content.replace(
       /\{\{([^}]+)\}\}/g,
       (match, blankId) => {
         const uAns = userAnswer ? userAnswer[blankId] : undefined;
-        const blankConfig = q.blanks.find((b) => b.id === blankId);
+        const blankConfig = (q.blanks || []).find((b) => b.id === blankId);
+        if (!blankConfig) return match;
         const isCorrect = uAns === blankConfig.correctAnswerId;
         const uText = uAns
-          ? q.options.find((o) => o.id === uAns)?.text || "..."
+          ? (q.options || []).find((o) => o.id === uAns)?.text || "..."
           : "...";
         const cText =
-          q.options.find((o) => o.id === blankConfig.correctAnswerId)?.text ||
-          "...";
-        if (isCorrect)
+          (q.options || []).find((o) => o.id === blankConfig.correctAnswerId)
+            ?.text || "...";
+        if (isCorrect) {
           return `<span class="fill-blank correct" style="pointer-events: none;">${uText}</span>`;
-        else
+        } else {
           return `<span class="fill-blank wrong" style="pointer-events: none;"><span style="text-decoration: line-through; opacity: 0.7; font-size: 0.9em;">${uText}</span> <span style="color: var(--success); font-weight: bold; margin-left: 4px;">${cText}</span></span>`;
+        }
       },
     );
     html += `<div class="fill-sentence">${parsedContent}</div>`;
   }
 
-  if (q.explanation)
+  // ---- Giải thích (text + SVG) ----
+  if (q.explanation) {
     html += `<div class="explanation" style="margin-top: 1rem;"><strong>Giải thích:</strong> ${q.explanation}</div>`;
+  }
+  if (q.explanationSvg) {
+    html += `<div class="question-svg" style="margin-top: 0.75rem;">${q.explanationSvg}</div>`;
+  }
+
   html += `</div>`;
   return html;
 }
 
+// ===== VẼ BIỂU ĐỒ CHO CÁC CÂU CÓ CHART/CHARTS =====
 function renderChartsInReview(questions) {
   if (typeof Chart === "undefined") return;
+
+  // Đăng ký plugin datalabels nếu có và chưa đăng ký
+  if (typeof ChartDataLabels !== "undefined") {
+    try {
+      Chart.register(ChartDataLabels);
+    } catch (e) {
+      // Có thể đã đăng ký trước đó — bỏ qua
+    }
+  }
+
   questions.forEach((q) => {
+    // 1 biểu đồ
     if (q.chart) {
       const canvas = document.getElementById(`review-chart-${q.id}`);
       if (canvas) {
@@ -253,6 +332,8 @@ function renderChartsInReview(questions) {
         });
       }
     }
+
+    // Nhiều biểu đồ
     if (q.charts && Array.isArray(q.charts)) {
       q.charts.forEach((c, idx) => {
         const canvas = document.getElementById(`review-chart-${q.id}-${idx}`);

@@ -1,0 +1,371 @@
+{
+  "id": "toan-de-on-chuong-gioi-han-day-so-2",
+  "title": "Đề test – Chuyên đề V – Toán 11 – Giới hạn và hàm số liên tục",
+  "duration": 45,
+  "questions": [
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-mc-q1",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tìm $\\lim \\dfrac{3n^3 - n^2 + 4}{4n^3 - 2n^2 + 3n}$.",
+      "options": [
+        { "id": "a", "text": "$+\\infty$" },
+        { "id": "b", "text": "$3$" },
+        { "id": "c", "text": "$4$" },
+        { "id": "d", "text": "$\\dfrac{3}{4}$" }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25,
+      "explanationSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><g fill='none' stroke='#1a2ecb' stroke-width='1.8' stroke-linecap='round'><line x1='160' y1='338' x2='279' y2='51'/><line x1='279' y1='51' x2='418' y2='341'/><line x1='160' y1='338' x2='418' y2='341'/><line x1='279' y1='51' x2='524' y2='233'/><line x1='418' y1='341' x2='524' y2='233'/><line x1='160' y1='338' x2='370' y2='244'/><line x1='370' y1='244' x2='462' y2='186'/><line x1='418' y1='341' x2='399' y2='141'/><line x1='418' y1='341' x2='462' y2='186'/></g><g fill='none' stroke='#1a2ecb' stroke-width='1.4' stroke-dasharray='5 4'><line x1='160' y1='338' x2='268' y2='227'/><line x1='268' y1='227' x2='524' y2='233'/><line x1='279' y1='51' x2='268' y2='227'/><line x1='160' y1='338' x2='524' y2='233'/><line x1='418' y1='341' x2='268' y2='227'/><line x1='279' y1='51' x2='342' y2='285'/><line x1='271' y1='169' x2='399' y2='141'/><line x1='271' y1='169' x2='370' y2='244'/><line x1='160' y1='338' x2='399' y2='141'/><line x1='268' y1='227' x2='462' y2='186'/><line x1='370' y1='244' x2='342' y2='285'/></g><g fill='#b00000'><circle cx='279' cy='51' r='3'/><circle cx='399' cy='141' r='3'/><circle cx='462' cy='186' r='3'/><circle cx='271' cy='169' r='3'/><circle cx='268' cy='227' r='3'/><circle cx='321' cy='208' r='3'/><circle cx='370' cy='244' r='3'/><circle cx='524' cy='233' r='3'/><circle cx='342' cy='285' r='3'/><circle cx='160' cy='338' r='3'/><circle cx='418' cy='341' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111'><text x='262' y='46'>S</text><text x='406' y='134'>P</text><text x='470' y='180'>J</text><text x='250' y='168'>N</text><text x='244' y='236'>D</text><text x='303' y='204'>I</text><text x='378' y='254'>M</text><text x='534' y='238'>C</text><text x='326' y='306'>O</text><text x='140' y='356'>A</text><text x='424' y='362'>B</text></g></svg>",
+      "explanation": "$\\begin{aligned} \\lim \\dfrac{3n^3 - n^2 + 4}{4n^3 - 2n^2 + 3n} &= \\lim \\dfrac{3 - \\dfrac{1}{n} + \\dfrac{4}{n^3}}{4 - \\dfrac{2}{n} + \\dfrac{3}{n^2}} \\\\ &= \\dfrac{3}{4}. \\end{aligned}$"
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-mc-q2",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tìm $\\lim \\left(3^{2n} - 5^n\\right)$.",
+      "options": [
+        { "id": "a", "text": "$3$" },
+        { "id": "b", "text": "$+\\infty$" },
+        { "id": "c", "text": "$5$" },
+        { "id": "d", "text": "$-\\infty$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "$\\begin{aligned} \\lim \\left(3^{2n} - 5^n\\right) &= \\lim \\left(9^n - 5^n\\right) \\\\ &= \\lim \\left[9^n \\left(1 - \\left(\\dfrac{5}{9}\\right)^n\\right)\\right] \\\\ &= +\\infty \\end{aligned}$ vì $\\lim 9^n = +\\infty$; $\\lim \\left(1 - \\left(\\dfrac{5}{9}\\right)^n\\right) = 1 > 0$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-mc-q3",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho $\\lim\\limits_{x\\to 1} f(x) = 2$, $\\lim\\limits_{x\\to 1} g(x) = -3$. Khi đó $\\lim\\limits_{x\\to 1} \\left[f(x) - 2g(x)\\right]$ bằng",
+      "options": [
+        { "id": "a", "text": "$-4$" },
+        { "id": "b", "text": "$4$" },
+        { "id": "c", "text": "$8$" },
+        { "id": "d", "text": "$-1$" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "$\\begin{aligned} \\lim\\limits_{x\\to 1} \\left[f(x) - 2g(x)\\right] &= 2 - 2(-3) \\\\ &= 8. \\end{aligned}$"
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-mc-q4",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "$\\lim\\limits_{x\\to +\\infty} \\left(\\sqrt{1 + 2x^2} - x\\right)$ bằng",
+      "options": [
+        { "id": "a", "text": "$0$" },
+        { "id": "b", "text": "$+\\infty$" },
+        { "id": "c", "text": "$\\sqrt{2} - 1$" },
+        { "id": "d", "text": "$-\\infty$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "$\\begin{aligned} \\lim\\limits_{x\\to +\\infty} \\left(\\sqrt{1 + 2x^2} - x\\right) &= \\lim\\limits_{x\\to +\\infty} x\\left(\\sqrt{\\dfrac{1}{x^2} + 2} - 1\\right) \\\\ &= +\\infty \\end{aligned}$ vì $\\lim\\limits_{x\\to +\\infty} x = +\\infty$; $\\lim\\limits_{x\\to +\\infty} \\left(\\sqrt{\\dfrac{1}{x^2} + 2} - 1\\right) = \\sqrt{2} - 1 > 0$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-mc-q5",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Giá trị $\\lim\\limits_{x\\to 1} \\dfrac{x^3 - x^2}{x - 1}$ bằng",
+      "options": [
+        { "id": "a", "text": "$0$" },
+        { "id": "b", "text": "$1$" },
+        { "id": "c", "text": "$2$" },
+        { "id": "d", "text": "$-\\infty$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "$\\begin{aligned} \\lim\\limits_{x\\to 1} \\dfrac{x^3 - x^2}{x - 1} &= \\lim\\limits_{x\\to 1} \\dfrac{x^2(x-1)}{x-1} \\\\ &= \\lim\\limits_{x\\to 1} x^2 \\\\ &= 1. \\end{aligned}$"
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-mc-q6",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho hàm số $f(x) = \\begin{cases} x^2 + 1 & \\text{khi } x > 0 \\\\ x & \\text{khi } x \\le 0 \\end{cases}$. Mệnh đề nào sau đây <b>sai</b>?",
+      "options": [
+        { "id": "a", "text": "$f(0) = 0$" },
+        { "id": "b", "text": "$f(x)$ liên tục tại $x_0 = 0$" },
+        { "id": "c", "text": "$\\lim\\limits_{x\\to 0^-} f(x) = 0$" },
+        { "id": "d", "text": "$\\lim\\limits_{x\\to 0^+} f(x) = 1$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "$\\begin{aligned} f(0) &= 0; \\\\ \\lim\\limits_{x\\to 0^-} f(x) &= \\lim\\limits_{x\\to 0^-} x = 0; \\\\ \\lim\\limits_{x\\to 0^+} f(x) &= \\lim\\limits_{x\\to 0^+} (x^2 + 1) = 1. \\end{aligned}$ Suy ra hàm số gián đoạn tại $x = 0$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-mc-q7",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho hàm số $f(x) = \\dfrac{x + 2}{2x - 3}$. Hàm số $f(x)$ liên tục trên khoảng nào trong các khoảng sau?",
+      "options": [
+        { "id": "a", "text": "$(-2; 4)$" },
+        { "id": "b", "text": "$(-\\infty; 2)$" },
+        { "id": "c", "text": "$(-2; 1)$" },
+        { "id": "d", "text": "$(0; +\\infty)$" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "Hàm số $y = f(x)$ có tập xác định $D = \\mathbb{R} \\setminus \\left\\{\\dfrac{3}{2}\\right\\}$. Hàm số là phân thức hữu tỉ nên liên tục trên từng khoảng xác định của nó. Vậy nó liên tục trên khoảng $(-2; 1)$ và không liên tục trên các khoảng còn lại."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-mc-q8",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tính tổng $S = -1 + \\dfrac{1}{10} - \\dfrac{1}{10^2} + \\dots + \\dfrac{(-1)^n}{10^{n-1}} + \\dots$",
+      "options": [
+        { "id": "a", "text": "$\\dfrac{9}{10}$" },
+        { "id": "b", "text": "$\\dfrac{-10}{11}$" },
+        { "id": "c", "text": "$\\dfrac{10}{11}$" },
+        { "id": "d", "text": "$\\dfrac{-9}{10}$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Ta có $-1;\\ \\dfrac{1}{10};\\ \\dfrac{-1}{10^2};\\ \\dots;\\ \\dfrac{(-1)^n}{10^{n-1}};\\dots$ lập thành cấp số nhân có công bội $q = \\dfrac{-1}{10}$. Dãy trên là cấp số nhân lùi vô hạn. $\\begin{aligned} S &= \\dfrac{u_1}{1 - q} \\\\ &= \\dfrac{-1}{1 - \\left(\\dfrac{-1}{10}\\right)} \\\\ &= \\dfrac{-10}{11}. \\end{aligned}$"
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-mc-q9",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hàm số nào sau đây <b>không</b> liên tục trên $\\mathbb{R}$?",
+      "options": [
+        { "id": "a", "text": "$f(x) = \\dfrac{x + 1}{x^2 + 1}$" },
+        { "id": "b", "text": "$f(x) = \\dfrac{x + 1}{x - 1}$" },
+        {
+          "id": "c",
+          "text": "$f(x) = \\sin\\left(x - \\dfrac{\\pi}{5}\\right)$"
+        },
+        { "id": "d", "text": "$f(x) = x^3 - 2x^2 + x - 7$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Hàm số $f(x) = \\dfrac{x + 1}{x - 1}$ có tập xác định $\\mathbb{R} \\setminus \\{1\\}$ nên hàm số không liên tục trên $\\mathbb{R}$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-mc-q10",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "$\\lim\\limits_{x\\to 2} \\dfrac{x^2 + 2x - 8}{x^2 - 4}$ bằng",
+      "options": [
+        { "id": "a", "text": "$\\dfrac{3}{2}$" },
+        { "id": "b", "text": "$\\dfrac{5}{3}$" },
+        { "id": "c", "text": "$\\dfrac{4}{3}$" },
+        { "id": "d", "text": "$\\dfrac{6}{5}$" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$\\begin{aligned} \\lim\\limits_{x\\to 2} \\dfrac{x^2 + 2x - 8}{x^2 - 4} &= \\lim\\limits_{x\\to 2} \\dfrac{(x-2)(x+4)}{(x-2)(x+2)} \\\\ &= \\lim\\limits_{x\\to 2} \\dfrac{x+4}{x+2} \\\\ &= \\dfrac{3}{2}. \\end{aligned}$"
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-mc-q11",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dãy số nào dưới đây có giới hạn bằng $0$?",
+      "options": [
+        { "id": "a", "text": "$\\left(\\dfrac{5}{3}\\right)^n$" },
+        { "id": "b", "text": "$\\left(\\dfrac{1}{3}\\right)^n$" },
+        { "id": "c", "text": "$\\left(-\\dfrac{5}{3}\\right)^n$" },
+        { "id": "d", "text": "$\\left(\\dfrac{3}{2}\\right)^n$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "$\\lim\\limits_{n\\to +\\infty} q^n = 0$ nếu $|q| < 1$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-mc-q12",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "$\\lim\\limits_{x\\to 1^+} \\dfrac{2x - 5}{x - 1}$ bằng",
+      "options": [
+        { "id": "a", "text": "$-\\infty$" },
+        { "id": "b", "text": "$-5$" },
+        { "id": "c", "text": "$2$" },
+        { "id": "d", "text": "$+\\infty$" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$\\lim\\limits_{x\\to 1^+} \\dfrac{2x - 5}{x - 1} = -\\infty$ vì $\\lim\\limits_{x\\to 1^+} (2x - 5) = -3 < 0$; $\\lim\\limits_{x\\to 1^+} (x - 1) = 0$ và $x - 1 > 0,\\ \\forall x > 1$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-tf-q1",
+      "section": "Phần II: Câu trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Cho các dãy số $(u_n)$ với $u_n = \\left(\\dfrac{1}{3}\\right)^n$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Số hạng đầu tiên của $(u_n)$ bằng $\\dfrac{1}{3}$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "$(u_n)$ là một cấp số nhân với công bội $q = \\dfrac{1}{3}$.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Số hạng thứ 4 bằng $\\dfrac{1}{12}$.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Tổng của các số hạng của dãy số $(u_n)$ nằm trong khoảng $(0; 1)$.",
+          "correct": true
+        }
+      ],
+      "score": 1,
+      "explanation": "a) $u_1 = \\dfrac{1}{3}$ (Đúng).<br>b) $q = \\dfrac{u_{n+1}}{u_n} = \\dfrac{1}{3}$ nên $(u_n)$ là cấp số nhân công bội $q = \\dfrac{1}{3}$ (Đúng).<br>c) $u_4 = \\left(\\dfrac{1}{3}\\right)^4 = \\dfrac{1}{81}$ (Sai).<br>d) $(u_n)$ là cấp số nhân lùi vô hạn với $\\begin{aligned} S &= \\dfrac{u_1}{1 - q} \\\\ &= \\dfrac{\\frac{1}{3}}{1 - \\frac{1}{3}} \\\\ &= \\dfrac{1}{2} \\in (0; 1). \\end{aligned}$ (Đúng)."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-tf-q2",
+      "section": "Phần II: Câu trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Cho hàm số bậc hai $y = f(x)$ có đồ thị như hình vẽ (đồ thị parabola mở lên trên, có đỉnh $I(-1; -4)$, đi qua điểm $M(1; 0)$).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Hàm số đã cho liên tục trên $\\mathbb{R}$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "$\\lim\\limits_{x\\to 1} f(x) = 0$.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "$\\lim\\limits_{x\\to 3} f(x) = 10$.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "$\\lim\\limits_{x\\to 1} \\dfrac{x^2 - x + 1 - \\sqrt{2x - 1}}{f(x) - 4x + 4} = 2$.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "a) Hàm đa thức bậc hai liên tục trên $\\mathbb{R}$ (Đúng).<br>b) Từ đồ thị $f(1) = 0$, hàm liên tục tại $x = 1$, suy ra $\\lim\\limits_{x\\to 1} f(x) = f(1) = 0$ (Đúng).<br>c) Đặt $f(x) = ax^2 + bx + c$. Từ đỉnh $I(-1; -4)$ và đi qua $M(1; 0)$ suy ra $a = 1; b = 2; c = -3$. Khi đó $\\lim\\limits_{x\\to 3} f(x) = \\lim\\limits_{x\\to 3} (x^2 + 2x - 3) = 12$ (Sai).<br>d) Vì $f(x) - 4x + 4 = x^2 - 2x + 1$ nên giới hạn cần tính bằng $\\dfrac{3}{2}$ (Sai)."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-tf-q3",
+      "section": "Phần II: Câu trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Một bãi đỗ xe tính phí $60000$ đồng cho giờ đầu tiên (hoặc một phần của giờ đầu tiên) và thêm $40000$ đồng cho mỗi giờ (hoặc một phần của mỗi giờ) tiếp theo, tối đa là $200000$ đồng. Đồ thị bậc thang của $C = C(t)$ theo thời gian $t$ (giờ) có các mức: $60000$ trên $(0;1]$, $100000$ trên $(1;2]$, $140000$ trên $(2;3]$, $180000$ trên $(3;4]$, và $200000$ từ $t > 4$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Đồ thị hàm số $C = C(t)$ biểu thị chi phí theo thời gian đỗ xe.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Hàm số $C = C(t)$ liên tục trên $[0; +\\infty)$.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Từ đồ thị ta thấy $\\lim\\limits_{t\\to 3} C(t) = 180000$.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Một người có thời gian đỗ xe tăng dần đến $3$ giờ và một người có thời gian đỗ xe giảm dần đến $3$ giờ thì chênh lệch chi phí giữa hai người là $20000$ đồng.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "a) Đồ thị biểu thị chi phí theo thời gian đỗ xe (Đúng).<br>b) Từ đồ thị, hàm số $C(t)$ bị gián đoạn tại $t = 1; t = 2; t = 3; t = 4$ nên không liên tục trên $[0; +\\infty)$ (Sai).<br>c) $\\lim\\limits_{t\\to 3^+} C(t) = 180000$, $\\lim\\limits_{t\\to 3^-} C(t) = 140000$ nên không tồn tại $\\lim\\limits_{t\\to 3} C(t)$ (Sai).<br>d) Chênh lệch chi phí giữa hai người là $180000 - 140000 = 40000$ đồng (Sai)."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-tf-q4",
+      "section": "Phần II: Câu trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Một bảng giá cước taxi được cho như sau:<br><br><table border='1'><tr><th>Giá mở cửa ($0{,}5$ km)</th><th>Giá cước các km tiếp theo đến $30$ km</th><th>Giá cước từ km thứ $31$</th></tr><tr><td>$10000$ đồng</td><td>$13500$ đồng</td><td>$11000$ đồng</td></tr></table><br>Xét hàm số mô tả số tiền khách phải trả theo quãng đường di chuyển $x$ (km).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Công thức hàm số mô tả số tiền khách phải trả theo quãng đường di chuyển: $f(x) = \\begin{cases} 5000 + 13500(x - 0{,}5); & 0{,}5 < x \\le 30 \\\\ 403250 + 11000(x - 30); & x > 30 \\end{cases}$",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Công thức hàm số mô tả số tiền khách phải trả theo quãng đường di chuyển: $f(x) = \\begin{cases} 10000x; & x \\le 0{,}5 \\\\ 5000 + 13500(x - 0{,}5); & 0{,}5 < x \\le 30 \\\\ 403250 + 11000(x - 30); & x > 30 \\end{cases}$",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Hàm số $f(x) = \\begin{cases} 10000x; & x \\le 0{,}5 \\\\ 5000 + 13500(x - 0{,}5); & 0{,}5 < x \\le 30 \\\\ 403250 + 11000(x - 30); & x > 30 \\end{cases}$ liên tục trên $\\mathbb{R}$.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Khách hàng đi quãng đường $40$ km thì số tiền vị khách đó phải trả là $515000$ đồng.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "a) Sai do thiếu nhánh cho $x \\le 0{,}5$ và giá mở cửa là $10000$ đồng cho $0{,}5$ km đầu.<br>b) Đúng: $f(x) = 10000x$ khi $x \\le 0{,}5$; $5000 + 13500(x - 0{,}5)$ khi $0{,}5 < x \\le 30$; $403250 + 11000(x - 30)$ khi $x > 30$.<br>c) Đúng: kiểm tra liên tục tại $x = 0{,}5$ và $x = 30$ đều thỏa mãn.<br>d) Sai: $f(40) = 403250 + 11000(40 - 30) = 513250$ đồng."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-sa-q1",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Tính $\\lim\\limits_{x\\to -\\infty} \\left(\\sqrt{x^2 + x} + x\\right)$.",
+      "answer": "-0,5",
+      "acceptedAnswers": ["-0,5", "-0.5", "-1/2"],
+      "score": 0.5,
+      "explanation": "$\\begin{aligned} \\lim\\limits_{x\\to -\\infty} \\left(\\sqrt{x^2 + x} + x\\right) &= \\lim\\limits_{x\\to -\\infty} \\dfrac{x^2 + x - x^2}{\\sqrt{x^2 + x} - x} \\\\ &= \\lim\\limits_{x\\to -\\infty} \\dfrac{x}{\\sqrt{x^2 + x} - x} \\\\ &= \\lim\\limits_{x\\to -\\infty} \\dfrac{x}{x\\left(-\\sqrt{1 + \\frac{1}{x}} - 1\\right)} \\\\ &= \\lim\\limits_{x\\to -\\infty} \\dfrac{1}{-\\sqrt{1 + \\frac{1}{x}} - 1} \\\\ &= \\dfrac{1}{-2} \\\\ &= -0,5. \\end{aligned}$"
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-sa-q2",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Tính $\\lim\\limits_{x\\to 0} \\dfrac{2\\sqrt{1 + x} + \\sqrt{x + 4} - 4}{x}$.",
+      "answer": "1,25",
+      "acceptedAnswers": ["1,25", "1.25", "5/4"],
+      "score": 0.5,
+      "explanation": "$\\begin{aligned} \\lim\\limits_{x\\to 0} \\dfrac{2\\sqrt{1+x} + \\sqrt{x+4} - 4}{x} &= \\lim\\limits_{x\\to 0} \\dfrac{\\left(2\\sqrt{1+x} - 2\\right) + \\left(\\sqrt{x+4} - 2\\right)}{x} \\\\ &= \\lim\\limits_{x\\to 0} \\left[\\dfrac{2\\left(\\sqrt{1+x} - 1\\right)}{x} + \\dfrac{\\sqrt{x+4} - 2}{x}\\right] \\\\ &= \\lim\\limits_{x\\to 0} \\left[\\dfrac{2}{\\sqrt{1+x} + 1} + \\dfrac{1}{\\sqrt{x+4} + 2}\\right] \\\\ &= 1 + \\dfrac{1}{4} \\\\ &= 1,25. \\end{aligned}$"
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-sa-q3",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Một cái hồ chứa $600$ lít nước ngọt. Người ta bơm nước biển có nồng độ muối $30$ g/l vào hồ với tốc độ $15$ l/phút. Tính nồng độ muối trong hồ khi $t$ dần về dương vô cùng (đơn vị g/l).",
+      "answer": "30",
+      "acceptedAnswers": ["30", "30 g/l"],
+      "score": 0.5,
+      "explanation": "Sau $t$ phút bơm nước vào hồ thì lượng nước là $600 + 15t$ (l) và lượng muối có được là $30 \\cdot 15t$ (g).<br>Nồng độ muối của nước là $\\begin{aligned} C(t) &= \\dfrac{30 \\cdot 15t}{600 + 15t} \\\\ &= \\dfrac{30t}{40 + t} \\text{ (g/l)}. \\end{aligned}$<br>Khi $t$ dần về dương vô cùng, $\\begin{aligned} \\lim\\limits_{t\\to +\\infty} C(t) &= \\lim\\limits_{t\\to +\\infty} \\dfrac{30t}{40 + t} \\\\ &= \\lim\\limits_{t\\to +\\infty} \\dfrac{30}{\\frac{40}{t} + 1} \\\\ &= 30 \\text{ (g/l)}. \\end{aligned}$"
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-sa-q4",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Tính $\\lim\\limits_{n\\to +\\infty} \\left(\\dfrac{1}{n^2} + \\dfrac{3}{n^2} + \\dfrac{5}{n^2} + \\dfrac{7}{n^2} + \\dots + \\dfrac{2n+1}{n^2}\\right)$.",
+      "answer": "1",
+      "acceptedAnswers": ["1"],
+      "score": 0.5,
+      "explanation": "Dãy số $1, 3, 5, \\dots, 2n+1$ là một cấp số cộng có $u_1 = 1$, $d = 2$ và có $n + 1$ số hạng.<br>Suy ra $1 + 3 + 5 + \\dots + (2n+1) = (n+1)^2$.<br>Do đó $\\begin{aligned} \\lim\\limits_{n\\to +\\infty} \\left(\\dfrac{1}{n^2} + \\dfrac{3}{n^2} + \\dots + \\dfrac{2n+1}{n^2}\\right) &= \\lim\\limits_{n\\to +\\infty} \\dfrac{n^2 + 2n + 1}{n^2} \\\\ &= \\lim\\limits_{n\\to +\\infty} \\left(1 + \\dfrac{2}{n} + \\dfrac{1}{n^2}\\right) \\\\ &= 1. \\end{aligned}$"
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-sa-q5",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Cho hình vuông $(C_1)$ có cạnh bằng $2$. Người ta chia mỗi cạnh của hình vuông thành ba phần bằng nhau và nối các điểm chia một cách thích hợp để có hình vuông $(C_2)$. Từ hình vuông $(C_2)$ lại tiếp tục làm như trên ta nhận được dãy các hình vuông $C_1, C_2, C_3, \\dots, C_n, \\dots$. Gọi $S_i$ là diện tích của hình vuông $C_i$ $(i \\in \\{1, 2, 3, \\dots\\})$. Tính $T = S_1 + S_2 + S_3 + \\dots + S_n + \\dots$",
+      "answer": "36",
+      "acceptedAnswers": ["36"],
+      "score": 0.5,
+      "explanation": "Cạnh của hình vuông $(C_1)$ là $a_1 = 2$, suy ra $S_1 = (a_1)^2 = 4$.<br>Cạnh của hình vuông $(C_2)$ là $\\begin{aligned} a_2 &= \\sqrt{\\left(\\dfrac{2}{3} a_1\\right)^2 + \\left(\\dfrac{1}{3} a_1\\right)^2} \\\\ &= \\dfrac{\\sqrt{5}}{3} a_1 \\end{aligned}$ $\\Rightarrow S_2 = \\dfrac{5}{9} S_1$.<br>Tương tự $S_n = \\dfrac{5}{9} S_{n-1}$.<br>Vậy dãy số $(S_n)$ là một cấp số nhân lùi vô hạn có $u_1 = S_1$ và công bội $q = \\dfrac{5}{9}$.<br>$\\begin{aligned} T &= \\dfrac{S_1}{1 - q} \\\\ &= \\dfrac{4}{1 - \\frac{5}{9}} \\\\ &= 36. \\end{aligned}$"
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-2-sa-q6",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Cho hai hàm số $f(x)$ và $g(x)$ xác định trên $\\mathbb{R}$ thỏa mãn $\\lim\\limits_{x\\to 1} \\dfrac{f(x) - 5}{x - 1} = 2$, $\\lim\\limits_{x\\to 1} \\dfrac{g(x) - 1}{x - 1} = 3$. Biết $\\lim\\limits_{x\\to 1} \\dfrac{\\sqrt{f(x) \\cdot g(x) + 4} - 3}{x - 1} = \\dfrac{a}{b}$, trong đó $a, b$ là những số nguyên dương và $\\dfrac{a}{b}$ tối giản. Giá trị của biểu thức $P = a + 2b$ bằng",
+      "answer": "29",
+      "acceptedAnswers": ["29"],
+      "score": 0.5,
+      "explanation": "Ta có $\\lim\\limits_{x\\to 1} f(x) = 5$, $\\lim\\limits_{x\\to 1} g(x) = 1$.<br>Khi đó $\\begin{aligned} \\lim\\limits_{x\\to 1} \\dfrac{\\sqrt{f(x)g(x) + 4} - 3}{x - 1} &= \\lim\\limits_{x\\to 1} \\dfrac{f(x)g(x) - 5}{(x-1)\\left(\\sqrt{f(x)g(x) + 4} + 3\\right)} \\\\ &= \\lim\\limits_{x\\to 1} \\dfrac{f(x)\\left(g(x) - 1\\right) + \\left(f(x) - 5\\right)}{(x-1)\\left(\\sqrt{f(x)g(x) + 4} + 3\\right)} \\\\ &= \\dfrac{5 \\cdot 3}{\\sqrt{5 \\cdot 1 + 4} + 3} + \\dfrac{2}{\\sqrt{5 \\cdot 1 + 4} + 3} \\\\ &= \\dfrac{17}{6} \\\\ &= \\dfrac{a}{b}. \\end{aligned}$<br>Vậy $P = a + 2b = 17 + 12 = 29$."
+    }
+  ]
+}

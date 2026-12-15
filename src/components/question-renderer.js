@@ -28,6 +28,9 @@ export function renderQuestion(
     html += `<div style="margin-bottom: 1rem;"><audio controls src="${q.audio}" style="width: 100%;"></audio></div>`;
   if (q.image)
     html += `<div style="margin-bottom: 1rem;"><img src="${q.image}" style="max-width: 100%; border-radius: 8px;"></div>`;
+  if (q.svg) {
+    html += `<div class="question-svg" style="margin-bottom: 1rem; text-align: center; overflow-x: auto;">${q.svg}</div>`;
+  }
 
   html += `<div class="question-prompt"><div class="question-content">${q.content}</div></div>`;
 
@@ -222,6 +225,9 @@ export function renderQuestion(
   // Giải thích cho các câu hỏi khác (trừ short-answer vì đã có ở trên)
   if (isChecked && q.explanation && q.type !== "short-answer") {
     html += `<div class="explanation" style="margin-top: 1rem;"><strong>Giải thích:</strong> ${q.explanation}</div>`;
+  }
+  if (isChecked && q.explanationSvg) {
+    html += `<div class="question-svg" style="margin-top: 0.75rem;">${q.explanationSvg}</div>`;
   }
 
   html += `</div>`;

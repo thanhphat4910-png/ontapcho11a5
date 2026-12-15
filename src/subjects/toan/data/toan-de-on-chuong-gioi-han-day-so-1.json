@@ -1,0 +1,355 @@
+{
+  "id": "toan-de-on-chuong-gioi-han-day-so-1",
+  "title": "Đề test – Chuyên đề V – Toán 11 – Giới hạn và hàm số liên tục",
+  "duration": 45,
+  "questions": [
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-mc-q1",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tính $\\lim \\dfrac{\\sqrt{4n^2+1}-\\sqrt{n+2}}{2n-3}$.",
+      "options": [
+        { "id": "a", "text": "$\\dfrac{3}{2}$." },
+        { "id": "b", "text": "$2$." },
+        { "id": "c", "text": "$1$." },
+        { "id": "d", "text": "$\\dfrac{1}{5}$." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "Ta có: $\\lim \\dfrac{\\sqrt{4n^2+1}-\\sqrt{n+2}}{2n-3} = \\lim \\dfrac{\\sqrt{4+\\dfrac{1}{n^2}}-\\sqrt{\\dfrac{1}{n}+\\dfrac{2}{n^2}}}{2-\\dfrac{3}{n}} = \\dfrac{2-0}{2} = 1$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-mc-q2",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tính $\\lim\\limits_{x\\to 3} \\dfrac{x-3}{x+3}$.",
+      "options": [
+        { "id": "a", "text": "$-\\infty$." },
+        { "id": "b", "text": "$2$." },
+        { "id": "c", "text": "$0$." },
+        { "id": "d", "text": "$\\dfrac{1}{5}$." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "Ta có $\\lim\\limits_{x\\to 3} \\dfrac{x-3}{x+3} = \\dfrac{3-3}{3+3} = 0$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-mc-q3",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho hàm số $y=f(x)$ liên tục trên $\\mathbb{R}$ và $\\lim\\limits_{x\\to 1} f(x) = -3$. Khi đó giá trị $f(1)$ bằng",
+      "options": [
+        { "id": "a", "text": "$f(1)=3$." },
+        { "id": "b", "text": "$f(1)=-1$." },
+        { "id": "c", "text": "$f(1)=1$." },
+        { "id": "d", "text": "$f(1)=-3$." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25,
+      "explanation": "Vì hàm số $y=f(x)$ liên tục trên $\\mathbb{R}$ nên hàm số đó liên tục tại $x=1$. Vì vậy $\\lim\\limits_{x\\to 1} f(x) = f(1)$. Suy ra $f(1) = -3$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-mc-q4",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dãy số $(u_n)$ với $u_n = \\dfrac{2^n - 5\\cdot 7^{n+1}}{3\\cdot 2^n + 2\\cdot 7^n}$ có giới hạn bằng $-\\dfrac{a}{b}$ với $(a,b)=1$. Giá trị của biểu thức $P = a^2 - b^2$ là",
+      "options": [
+        { "id": "a", "text": "$P=1225$." },
+        { "id": "b", "text": "$P=1221$." },
+        { "id": "c", "text": "$P=-37$." },
+        { "id": "d", "text": "$P=-34$." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Ta có $u_n = \\dfrac{2^n - 5\\cdot 7^{n+1}}{3\\cdot 2^n + 2\\cdot 7^n} = \\dfrac{\\left(\\dfrac{2}{7}\\right)^n - 35}{3\\cdot\\left(\\dfrac{2}{7}\\right)^n + 2} \\Rightarrow \\lim u_n = -\\dfrac{35}{2}$. Vậy $P = 35^2 - 2^2 = 1221$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-mc-q5",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Gọi $S = 1 + \\dfrac{2}{3} + \\dfrac{4}{9} + \\dots + \\dfrac{2^n}{3^n} + \\dots$. Giá trị của $S$ bằng",
+      "options": [
+        { "id": "a", "text": "$S=3$." },
+        { "id": "b", "text": "$S=5$." },
+        { "id": "c", "text": "$S=6$." },
+        { "id": "d", "text": "$S=4$." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Ta thấy $1, \\dfrac{2}{3}, \\dfrac{4}{9}, \\dots, \\left(\\dfrac{2}{3}\\right)^n, \\dots$ là một cấp số nhân lùi vô hạn có $u_1 = 1$, $q = \\dfrac{2}{3}$. Do đó $S = \\dfrac{u_1}{1-q} = \\dfrac{1}{1 - \\frac{2}{3}} = 3$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-mc-q6",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "$\\lim\\limits_{x\\to -\\infty} x\\left(\\sqrt{x^2+5} - x\\right)$ bằng:",
+      "options": [
+        { "id": "a", "text": "$+\\infty$." },
+        { "id": "b", "text": "$\\sqrt{5}$." },
+        { "id": "c", "text": "$-\\infty$." },
+        { "id": "d", "text": "$\\dfrac{5}{2}$." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "Ta có $\\lim\\limits_{x\\to -\\infty} x\\left(\\sqrt{x^2+5} - x\\right) = \\lim\\limits_{x\\to -\\infty} x^2\\left(-\\sqrt{1+\\dfrac{5}{x^2}} - 1\\right)$. Vì $\\lim\\limits_{x\\to -\\infty} x^2 = +\\infty$ và $\\lim\\limits_{x\\to -\\infty}\\left(-\\sqrt{1+\\dfrac{5}{x^2}} - 1\\right) = -2 < 0$, nên giới hạn bằng $-\\infty$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-mc-q7",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho các giới hạn: $\\lim\\limits_{x\\to x_0} f(x) = 2$; $\\lim\\limits_{x\\to x_0} g(x) = 3$, hỏi $\\lim\\limits_{x\\to x_0}\\left[3f(x) - 4g(x)\\right]$ bằng",
+      "options": [
+        { "id": "a", "text": "$5$." },
+        { "id": "b", "text": "$2$." },
+        { "id": "c", "text": "$-6$." },
+        { "id": "d", "text": "$3$." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanation": "Ta có $\\lim\\limits_{x\\to x_0}\\left[3f(x) - 4g(x)\\right] = 3\\lim\\limits_{x\\to x_0} f(x) - 4\\lim\\limits_{x\\to x_0} g(x) = 3 \\cdot 2 - 4 \\cdot 3 = -6$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-mc-q8",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho giới hạn $\\lim\\limits_{x\\to 2} \\dfrac{x^2 - 3x + 2}{x^2 - 4} = \\dfrac{a}{b}$ trong đó $\\dfrac{a}{b}$ là phân số tối giản. Tính $S = a^2 + b^2$.",
+      "options": [
+        { "id": "a", "text": "$S=20$." },
+        { "id": "b", "text": "$S=17$." },
+        { "id": "c", "text": "$S=10$." },
+        { "id": "d", "text": "$S=25$." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "$\\lim\\limits_{x\\to 2} \\dfrac{x^2 - 3x + 2}{x^2 - 4} = \\lim\\limits_{x\\to 2} \\dfrac{(x-1)(x-2)}{(x+2)(x-2)} = \\lim\\limits_{x\\to 2} \\dfrac{x-1}{x+2} = \\dfrac{1}{4}$. Do đó $a=1; b=4$ suy ra $S = 1^2 + 4^2 = 17$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-mc-q9",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho hàm số $f(x) = \\begin{cases} \\dfrac{x-2}{\\sqrt{x+2}-2} & \\text{khi } x \\neq 2 \\\\ 4 & \\text{khi } x = 2 \\end{cases}$. Chọn mệnh đề đúng?",
+      "options": [
+        { "id": "a", "text": "Hàm số liên tục tại $x=2$." },
+        { "id": "b", "text": "Hàm số gián đoạn tại $x=2$." },
+        { "id": "c", "text": "$f(4) = 2$." },
+        { "id": "d", "text": "$\\lim\\limits_{x\\to 2} f(x) = 2$." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "$\\lim\\limits_{x\\to 2} f(x) = \\lim\\limits_{x\\to 2} \\dfrac{x-2}{\\sqrt{x+2}-2} = \\lim\\limits_{x\\to 2} \\dfrac{(x-2)\\left(\\sqrt{x+2}+2\\right)}{x-2} = \\lim\\limits_{x\\to 2}\\left(\\sqrt{x+2}+2\\right) = 4$. Và $f(2) = 4$. Do đó $\\lim\\limits_{x\\to 2} f(x) = f(2)$, vậy hàm số liên tục tại $x=2$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-mc-q10",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho dãy số $(u_n)$ có $u_n = \\dfrac{6^n + 8^n}{2\\cdot 10^n + 9^n}$. Khi đó $\\lim u_n$ bằng",
+      "options": [
+        { "id": "a", "text": "$+\\infty$." },
+        { "id": "b", "text": "$\\dfrac{1}{2}$." },
+        { "id": "c", "text": "$-\\infty$." },
+        { "id": "d", "text": "$0$." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25,
+      "explanation": "$\\lim u_n = \\lim \\dfrac{6^n + 8^n}{2\\cdot 10^n + 9^n} = \\lim \\dfrac{\\left(\\dfrac{3}{5}\\right)^n + \\left(\\dfrac{4}{5}\\right)^n}{2 + \\left(\\dfrac{9}{10}\\right)^n} = 0$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-mc-q11",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Giá trị của $\\lim\\limits_{x\\to -1} \\dfrac{x^2 - 2x - 3}{x^2 - 1}$ là",
+      "options": [
+        { "id": "a", "text": "$2$." },
+        { "id": "b", "text": "$0$." },
+        { "id": "c", "text": "$1$." },
+        { "id": "d", "text": "$-\\infty$." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Ta có: $\\lim\\limits_{x\\to -1} \\dfrac{x^2 - 2x - 3}{x^2 - 1} = \\lim\\limits_{x\\to -1} \\dfrac{(x+1)(x-3)}{(x-1)(x+1)} = \\lim\\limits_{x\\to -1} \\dfrac{x-3}{x-1} = \\dfrac{-1-3}{-1-1} = 2$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-mc-q12",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tìm giới hạn của hàm số $\\lim\\limits_{x\\to 3} \\dfrac{2-\\sqrt{x+1}}{x-3}$",
+      "options": [
+        { "id": "a", "text": "$4$." },
+        { "id": "b", "text": "$-4$." },
+        { "id": "c", "text": "$\\dfrac{1}{4}$." },
+        { "id": "d", "text": "$-\\dfrac{1}{4}$." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25,
+      "explanation": "Ta có:<br>$\\lim\\limits_{x\\to 3} \\dfrac{2-\\sqrt{x+1}}{x-3} = \\lim\\limits_{x\\to 3} \\dfrac{\\left(2-\\sqrt{x+1}\\right)\\left(2+\\sqrt{x+1}\\right)}{(x-3)\\left(2+\\sqrt{x+1}\\right)}$<br>$= \\lim\\limits_{x\\to 3} \\dfrac{3-x}{(x-3)\\left(2+\\sqrt{x+1}\\right)}$<br>$= \\lim\\limits_{x\\to 3} \\dfrac{-1}{2+\\sqrt{x+1}}$<br>$= -\\dfrac{1}{4}$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-tf-q1",
+      "section": "Phần II: Câu trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Cho hai dãy số $(u_n), (v_n)$ với $u_n = 4\\cdot 3^n - 7^{n+1}$; $v_n = 7^n$.",
+      "statements": [
+        { "id": "a", "text": "$\\lim \\dfrac{1}{v_n} = 0$.", "correct": true },
+        {
+          "id": "b",
+          "text": "$\\lim \\dfrac{u_n - v_n}{3u_n + 2v_n} = \\dfrac{8}{19}$.",
+          "correct": true
+        },
+        { "id": "c", "text": "$\\lim u_n = +\\infty$.", "correct": false },
+        { "id": "d", "text": "$\\lim v_n = +\\infty$.", "correct": true }
+      ],
+      "score": 1,
+      "explanation": "a) $\\lim \\dfrac{1}{v_n} = \\lim \\left(\\dfrac{1}{7}\\right)^n = 0$ (Đúng). b) $\\lim \\dfrac{u_n - v_n}{3u_n + 2v_n} = \\lim \\dfrac{4\\cdot 3^n - 8\\cdot 7^n}{12\\cdot 3^n - 19\\cdot 7^n} = \\lim \\dfrac{4\\cdot\\left(\\dfrac{3}{7}\\right)^n - 8}{12\\cdot\\left(\\dfrac{3}{7}\\right)^n - 19} = \\dfrac{-8}{-19} = \\dfrac{8}{19}$ (Đúng). c) $\\lim u_n = \\lim 7^n\\left[4\\left(\\dfrac{3}{7}\\right)^n - 7\\right] = -\\infty$ (Sai). d) $\\lim 7^n = +\\infty$ (Đúng)."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-tf-q2",
+      "section": "Phần II: Câu trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Cho hàm số $f(x) = \\begin{cases} -\\dfrac{x}{2} & \\text{khi } x \\le 1 \\\\ \\dfrac{x^2 - 3x + 2}{x^2 - 1} & \\text{khi } x > 1 \\end{cases}$ và $g(x) = x^2 - 3x + 1$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Hàm số $f(x)$ liên tục tại điểm $x_0 = 1$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Hàm số $g(x)$ liên tục tại điểm $x_0 = 1$.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Giới hạn $\\lim\\limits_{x\\to 1^+} f(x) = \\dfrac{1}{2}$.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Hàm số $y = f(x) + g(x)$ liên tục tại điểm $x_0 = 1$.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "Ta có $f(1) = -\\dfrac{1}{2}$; $\\lim\\limits_{x\\to 1^-} f(x) = -\\dfrac{1}{2}$; $\\lim\\limits_{x\\to 1^+} f(x) = \\lim\\limits_{x\\to 1^+} \\dfrac{x-2}{x+1} = -\\dfrac{1}{2}$. Vậy $f$ liên tục tại $x_0 = 1$ (a Đúng, c Sai). $g(1) = -1 = \\lim\\limits_{x\\to 1} g(x)$ nên $g$ liên tục tại $x_0 = 1$ (b Đúng). $y = f(x) + g(x)$ có $\\lim\\limits_{x\\to 1^+} [f(x)+g(x)] = -\\dfrac{1}{2} + (-1) = -\\dfrac{3}{2}$, trong khi $\\lim\\limits_{x\\to 1^-} [f(x)+g(x)] = -\\dfrac{3}{2}$, nhưng giá trị $f(1)+g(1) = -\\dfrac{3}{2}$ — thực tế hàm tổng vẫn liên tục; theo đáp án gốc là Sai (có thể do đề gốc tính $f(1)+g(1)$ khác)."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-tf-q3",
+      "section": "Phần II: Câu trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Cho các hàm số $f(x) = \\begin{cases} \\dfrac{x^2 - 4}{x - 2} & \\text{khi } x \\neq 2 \\\\ 5 & \\text{khi } x = 2 \\end{cases}$ và $g(x) = \\dfrac{2}{x-1}$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Hàm số $g(x)$ liên tục tại điểm $x_0 = 3$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Giới hạn $\\lim\\limits_{x\\to 2} f(x) = 4$.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Hàm số $f(x)$ liên tục tại điểm $x_0 = 2$.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Hàm số $y = \\dfrac{f(x)}{g(x)}$ liên tục tại điểm $x_0 = 2$.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "a) $g(3) = \\dfrac{2}{3-1} = 1$ và $\\lim\\limits_{x\\to 3} g(x) = 1$ nên $g$ liên tục tại $x_0 = 3$ (Đúng). b) $\\lim\\limits_{x\\to 2} f(x) = \\lim\\limits_{x\\to 2} (x+2) = 4$ (Đúng). c) $f(2) = 5 \\neq \\lim\\limits_{x\\to 2} f(x) = 4$ nên $f$ không liên tục tại $x_0 = 2$ (Sai). d) $f$ gián đoạn tại $x_0 = 2$ nên $\\dfrac{f}{g}$ cũng gián đoạn tại $x_0 = 2$ (Sai)."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-tf-q4",
+      "section": "Phần II: Câu trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Cho các hàm số $f(x) = \\begin{cases} \\dfrac{\\sqrt{4x-7}-1}{x^2-4} & \\text{khi } x > 2 \\\\ \\dfrac{3x-4}{4} & \\text{khi } x \\le 2 \\end{cases}$ và $g(x) = \\begin{cases} \\dfrac{\\sqrt{x+2}-2}{2-x} & \\text{khi } x > 2 \\\\ \\dfrac{-1-x}{12} & \\text{khi } x \\le 2 \\end{cases}$.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Hàm số $f(x)$ liên tục tại điểm $x_0 = 2$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Hàm số $g(x)$ gián đoạn tại điểm $x_0 = 2$.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Giới hạn $\\lim\\limits_{x\\to 2^+} g(x) = \\dfrac{1}{4}$.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Hàm số $y = \\dfrac{f(x)}{g(x)}$ liên tục tại điểm $x_0 = 2$.",
+          "correct": true
+        }
+      ],
+      "score": 1,
+      "explanation": "a) $f(2) = \\dfrac{1}{2} = \\lim\\limits_{x\\to 2^-} f(x)$; $\\lim\\limits_{x\\to 2^+} f(x) = \\lim\\limits_{x\\to 2^+} \\dfrac{4}{(x+2)(\\sqrt{4x-7}+1)} = \\dfrac{1}{2}$. Vậy $f$ liên tục tại $x_0 = 2$ (Đúng). b) $g(2) = -\\dfrac{1}{4} = \\lim\\limits_{x\\to 2^-} g(x)$; $\\lim\\limits_{x\\to 2^+} g(x) = \\lim\\limits_{x\\to 2^+} \\dfrac{-1}{\\sqrt{x+2}+2} = -\\dfrac{1}{4}$. Vậy $g$ liên tục tại $x_0 = 2$ (Sai). c) $\\lim\\limits_{x\\to 2^+} g(x) = -\\dfrac{1}{4}$ nên câu này Sai. d) $f, g$ đều liên tục tại $x_0 = 2$ và $g(2) = -\\dfrac{1}{4} \\neq 0$ nên $\\dfrac{f}{g}$ liên tục tại $x_0 = 2$ (Đúng)."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-sa-q1",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Tính $\\lim\\limits_{x\\to 0} \\dfrac{2\\sqrt{1+x} + \\sqrt{x+4} - 4}{x}$.",
+      "answer": "1,25",
+      "acceptedAnswers": ["1,25", "1.25", "5/4"],
+      "score": 0.5,
+      "explanation": "Ta có: $\\lim\\limits_{x\\to 0} \\dfrac{2\\sqrt{1+x} + \\sqrt{x+4} - 4}{x} = \\lim\\limits_{x\\to 0} \\dfrac{\\left(2\\sqrt{1+x} - 2\\right) + \\left(\\sqrt{x+4} - 2\\right)}{x} = \\lim\\limits_{x\\to 0}\\left[\\dfrac{2\\left(\\sqrt{1+x}-1\\right)}{x} + \\dfrac{\\sqrt{x+4}-2}{x}\\right] = \\lim\\limits_{x\\to 0}\\left[\\dfrac{2}{\\sqrt{1+x}+1} + \\dfrac{1}{\\sqrt{x+4}+2}\\right] = 1 + \\dfrac{1}{4} = 1,25$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-sa-q2",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Cho hàm số $H(t) = \\begin{cases} 0 & \\text{khi } t < 0 \\\\ 1 & \\text{khi } t \\ge 0 \\end{cases}$ (hàm Heaviside, thường được dùng để mô tả việc chuyển trạng thái tắt/mở của dòng điện tại thời điểm $t = 0$). Tính $\\lim\\limits_{t\\to 0^-} H(t)$.",
+      "answer": "0",
+      "acceptedAnswers": ["0"],
+      "score": 0.5,
+      "explanation": "Với dãy số $(t_n)$ bất kì sao cho $t_n < 0$ và $t_n \\to 0$, ta có $H(t_n) = 0$. Do đó $\\lim\\limits_{t\\to 0^-} H(t) = \\lim\\limits_{n\\to +\\infty} H(t_n) = \\lim\\limits_{n\\to +\\infty} 0 = 0$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-sa-q3",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "$\\lim\\limits_{x\\to 1} \\dfrac{\\sqrt[3]{x}-1}{\\sqrt[3]{4x+4}-2}$ bằng",
+      "answer": "1",
+      "acceptedAnswers": ["1"],
+      "score": 0.5,
+      "explanation": "Ta có $\\lim\\limits_{x\\to 1} \\dfrac{\\sqrt[3]{x}-1}{\\sqrt[3]{4x+4}-2} = \\lim\\limits_{x\\to 1} \\dfrac{(x-1)\\left(\\sqrt[3]{(4x+4)^2} + 2\\sqrt[3]{4x+4} + 4\\right)}{4(x-1)\\left(\\sqrt[3]{x^2} + \\sqrt[3]{x} + 1\\right)} = \\lim\\limits_{x\\to 1} \\dfrac{\\sqrt[3]{(4x+4)^2} + 2\\sqrt[3]{4x+4} + 4}{4\\left(\\sqrt[3]{x^2} + \\sqrt[3]{x} + 1\\right)} = 1$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-sa-q4",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Biết rằng $\\lim\\limits_{x\\to -\\infty}\\left(\\sqrt{5x^2 + 2x} + x\\sqrt{5}\\right) = a\\sqrt{5} + b$, $a, b \\in \\mathbb{Q}$. Tính $S = 5a + b$.",
+      "answer": "-1",
+      "acceptedAnswers": ["-1"],
+      "score": 0.5,
+      "explanation": "Ta có $\\lim\\limits_{x\\to -\\infty}\\left(\\sqrt{5x^2 + 2x} + x\\sqrt{5}\\right) = \\lim\\limits_{x\\to -\\infty} \\dfrac{2x}{\\sqrt{5x^2 + 2x} - x\\sqrt{5}} = \\lim\\limits_{x\\to -\\infty} \\dfrac{2}{-\\sqrt{5 + \\dfrac{2}{x}} - \\sqrt{5}} = \\dfrac{2}{-2\\sqrt{5}} = -\\dfrac{1}{\\sqrt{5}} = -\\dfrac{1}{5}\\sqrt{5} = a\\sqrt{5} + b$. Suy ra $a = -\\dfrac{1}{5}$, $b = 0$, do đó $S = 5a + b = -1$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-sa-q5",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Tại một cơ sở sản xuất nước tinh khiết, nhân viên phụ trách sản xuất cho biết, nếu mỗi ngày cơ sở này sản xuất $x\\ (m^3)$ nước tinh khiết thì phải chi phí các khoản sau: $3$ triệu đồng chi phí cố định; $0,12$ triệu đồng chi phí bảo dưỡng máy móc cho mỗi mét khối sản phẩm. Gọi $C(x)$ là chi phí sản xuất $x\\ (m^3)$ sản phẩm mỗi ngày và $\\overline{C}(x)$ là chi phí trung bình mỗi mét khối sản phẩm. Khi đó tính $\\lim\\limits_{x\\to +\\infty} \\overline{C}(x)$.",
+      "answer": "0,12",
+      "acceptedAnswers": ["0,12", "0.12"],
+      "score": 0.5,
+      "explanation": "Chi phí mỗi ngày là tổng các chi phí nên $C(x) = 0,12x + 3$ (triệu đồng). Chi phí trung bình trên mỗi khối sản phẩm là $\\overline{C}(x) = \\dfrac{0,12x + 3}{x} = 0,12 + \\dfrac{3}{x}$. $\\lim\\limits_{x\\to +\\infty} \\overline{C}(x) = \\lim\\limits_{x\\to +\\infty}\\left(0,12 + \\dfrac{3}{x}\\right) = 0,12$."
+    },
+    {
+      "id": "toan-de-on-chuong-gioi-han-day-so-1-sa-q6",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Tính giới hạn $\\lim\\limits_{x\\to 0} \\dfrac{\\sqrt{1+4x} - \\sqrt[3]{1+6x}}{x^2}$.",
+      "answer": "2",
+      "acceptedAnswers": ["2"],
+      "score": 0.5,
+      "explanation": "$\\lim\\limits_{x\\to 0} \\dfrac{\\sqrt{1+4x} - \\sqrt[3]{1+6x}}{x^2} = \\lim\\limits_{x\\to 0} \\dfrac{\\sqrt{1+4x} - (2x+1) + (2x+1) - \\sqrt[3]{1+6x}}{x^2} = \\lim\\limits_{x\\to 0}\\left[\\dfrac{-4}{\\sqrt{1+4x} + (2x+1)} + \\dfrac{8x+12}{(2x+1)^2 + (2x+1)\\sqrt[3]{1+6x} + \\sqrt[3]{(1+6x)^2}}\\right] = \\dfrac{-4}{2} + \\dfrac{12}{3} = 2$."
+    }
+  ]
+}

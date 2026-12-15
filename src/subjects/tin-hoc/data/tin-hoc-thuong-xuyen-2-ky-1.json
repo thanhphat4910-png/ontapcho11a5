@@ -543,10 +543,13 @@
       "type": "multiple-choice",
       "content": "Muốn chỉ định chọn các dòng thỏa mãn điều kiện nhất định ta dùng câu truy xuất nào dưới đây?",
       "options": [
-        { "id": "a", "text": "WHERE <điều kiện chọn>" },
-        { "id": "b", "text": "ORDER BY <tên trường>" },
+        { "id": "a", "text": "WHERE &lt;điều kiện chọn&gt;" },
+        { "id": "b", "text": "ORDER BY &lt;tên trường&gt;" },
         { "id": "c", "text": "INNER JOIN" },
-        { "id": "d", "text": "DELETE FROM <tên bảng> WHERE <điều kiện>" }
+        {
+          "id": "d",
+          "text": "DELETE FROM &lt;tên bảng&gt; WHERE &lt;điều kiện&gt;"
+        }
       ],
       "correctOptionId": "a",
       "score": 0.25
@@ -555,15 +558,18 @@
       "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q32",
       "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
       "type": "multiple-choice",
-      "content": "Muốn thêm dữ liệu vào bảng <tên bảng> với giá trị lấy từ <danh sách giá trị> ta dùng câu truy xuất nào dưới đây?",
+      "content": "Muốn thêm dữ liệu vào bảng &lt;tên bảng&gt; với giá trị lấy từ &lt;danh sách giá trị&gt; ta dùng câu truy xuất nào dưới đây?",
       "options": [
         {
           "id": "a",
-          "text": "INSERT INTO <tên bảng> VALUES <danh sách giá trị>"
+          "text": "INSERT INTO &lt;tên bảng&gt; VALUES &lt;danh sách giá trị&gt;"
         },
-        { "id": "b", "text": "ORDER BY <tên trường>" },
+        { "id": "b", "text": "ORDER BY &lt;tên trường&gt;" },
         { "id": "c", "text": "INNER JOIN" },
-        { "id": "d", "text": "DELETE FROM <tên bảng> WHERE <điều kiện>" }
+        {
+          "id": "d",
+          "text": "DELETE FROM &lt;tên bảng&gt; WHERE &lt;điều kiện&gt;"
+        }
       ],
       "correctOptionId": "a",
       "score": 0.25
@@ -572,12 +578,18 @@
       "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q33",
       "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
       "type": "multiple-choice",
-      "content": "Muốn cập nhật <giá trị> cho trường có tên là <tên trường> trong bảng <tên bảng> ta dùng câu truy xuất nào dưới đây?",
+      "content": "Muốn cập nhật &lt;giá trị&gt; cho trường có tên là &lt;tên trường&gt; trong bảng &lt;tên bảng&gt; ta dùng câu truy xuất nào dưới đây?",
       "options": [
-        { "id": "a", "text": "UPDATE <tên bảng> SET <tên trường> = <giá trị>" },
-        { "id": "b", "text": "ORDER BY <tên trường>" },
+        {
+          "id": "a",
+          "text": "UPDATE &lt;tên bảng&gt; SET &lt;tên trường&gt; = &lt;giá trị&gt;"
+        },
+        { "id": "b", "text": "ORDER BY &lt;tên trường&gt;" },
         { "id": "c", "text": "INNER JOIN" },
-        { "id": "d", "text": "DELETE FROM <tên bảng> WHERE <điều kiện>" }
+        {
+          "id": "d",
+          "text": "DELETE FROM &lt;tên bảng&gt; WHERE &lt;điều kiện&gt;"
+        }
       ],
       "correctOptionId": "a",
       "score": 0.25
@@ -588,10 +600,13 @@
       "type": "multiple-choice",
       "content": "Muốn liên kết các bảng theo thứ tự chỉ định ta dùng câu truy xuất nào dưới đây?",
       "options": [
-        { "id": "a", "text": "WHERE <điều kiện chọn>" },
-        { "id": "b", "text": "ORDER BY <tên trường>" },
+        { "id": "a", "text": "WHERE &lt;điều kiện chọn&gt;" },
+        { "id": "b", "text": "ORDER BY &lt;tên trường&gt;" },
         { "id": "c", "text": "INNER JOIN" },
-        { "id": "d", "text": "DELETE FROM <tên bảng> WHERE <điều kiện>" }
+        {
+          "id": "d",
+          "text": "DELETE FROM &lt;tên bảng&gt; WHERE &lt;điều kiện&gt;"
+        }
       ],
       "correctOptionId": "c",
       "score": 0.25
@@ -600,12 +615,15 @@
       "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q35",
       "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
       "type": "multiple-choice",
-      "content": "Muốn xóa các dòng trong bảng <tên bảng> thỏa mãn <điều kiện> ta dùng câu truy xuất nào dưới đây?",
+      "content": "Muốn xóa các dòng trong bảng &lt;tên bảng&gt; thỏa mãn &lt;điều kiện&gt; ta dùng câu truy xuất nào dưới đây?",
       "options": [
-        { "id": "a", "text": "WHERE <điều kiện chọn>" },
-        { "id": "b", "text": "ORDER BY <tên trường>" },
+        { "id": "a", "text": "WHERE &lt;điều kiện chọn&gt;" },
+        { "id": "b", "text": "ORDER BY &lt;tên trường&gt;" },
         { "id": "c", "text": "INNER JOIN" },
-        { "id": "d", "text": "DELETE FROM <tên bảng> WHERE <điều kiện>" }
+        {
+          "id": "d",
+          "text": "DELETE FROM &lt;tên bảng&gt; WHERE &lt;điều kiện&gt;"
+        }
       ],
       "correctOptionId": "d",
       "score": 0.25

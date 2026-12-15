@@ -10,7 +10,6 @@ const SUBJECT_FOLDERS = [
   "lich-su",
   "dia-ly",
   "tin-hoc",
-  "_dummy", // <-- Thêm dòng này để test môn mẫu
 ];
 
 export async function loadSubjects() {

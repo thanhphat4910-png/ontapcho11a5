@@ -14,8 +14,22 @@ export default {
     },
     {
       id: "toan-on-cuoi-ky-thay-hai-2",
-      title: "Đề thi Cuối kì I môn Toán 11",
+      title: "Đề ôn Cuối kì I môn Toán 11",
       path: "./src/subjects/toan/data/toan-on-cuoi-ky-thay-hai-2.json",
+      duration: 45,
+      description: "Cre: Nguyễn Thành Phát",
+    },
+    {
+      id: "toan-de-on-chuong-gioi-han-day-so-1",
+      title: "Đề ôn - Chương Giới hạn dãy số 1",
+      path: "./src/subjects/toan/data/toan-de-on-chuong-gioi-han-day-so-1.json",
+      duration: 45,
+      description: "Cre: Nguyễn Thành Phát",
+    },
+    {
+      id: "toan-de-on-chuong-gioi-han-day-so-2",
+      title: "Đề ôn - Chương Giới hạn dãy số 2",
+      path: "./src/subjects/toan/data/toan-de-on-chuong-gioi-han-day-so-2.json",
       duration: 45,
       description: "Cre: Nguyễn Thành Phát",
     },
