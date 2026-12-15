@@ -1,0 +1,717 @@
+{
+  "id": "tin-hoc-thuong-xuyen-2-ky-1",
+  "title": "Đề kiểm tra thường xuyên 2 kì I môn Tin học",
+  "duration": 45,
+  "questions": [
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q1",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi đăng kí sử dụng dịch vụ lưu trữ thông tin, dữ liệu trực tuyến thì người dùng sẽ được?",
+      "options": [
+        { "id": "a", "text": "Cung cấp các dịch vụ xử lý dữ liệu" },
+        { "id": "b", "text": "Cung cấp phần mềm chỉnh sửa dữ liệu trực tuyến" },
+        { "id": "c", "text": "Cung cấp một không gian nhớ trực tuyến" },
+        { "id": "d", "text": "Đáp án khác" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q2",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ưu điểm của việc lưu trữ thông tin trực tuyến là?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cho phép chia sẻ thư mục, tệp cho người dùng khác"
+        },
+        {
+          "id": "b",
+          "text": "Không cho phép chia sẻ thư mục, tệp cho người dùng khác"
+        },
+        { "id": "c", "text": "Bán được thông tin cho nhau để kiếm tiền" },
+        { "id": "d", "text": "Thích vào thư mục của ai cũng được" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q3",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi nào thì người dùng được cung cấp một ổ đĩa trực tuyến?",
+      "options": [
+        { "id": "a", "text": "Cài đặt hệ điều hành mới" },
+        { "id": "b", "text": "Mua các phần mềm nguồn mở" },
+        {
+          "id": "c",
+          "text": "Sử dụng dịch vụ lưu trữ thư mục và tệp trực tuyến"
+        },
+        { "id": "d", "text": "Cả ba đáp án trên đều sai" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q4",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Mục đích chính của quản lý thông tin là?",
+      "options": [
+        { "id": "a", "text": "Xử lý thông tin để đưa ra các quyết định" },
+        { "id": "b", "text": "Thu thập thông tin" },
+        { "id": "c", "text": "Lưu trữ dữ liệu" },
+        { "id": "d", "text": "Đáp án khác" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q5",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Những bài toán quản lý liên quan tới những lĩnh vực lớn hoặc có nhiều biến động sẽ thường xuất hiện?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Các yêu cầu khai thác thông tin đa dạng khác nhau từ dữ liệu lưu trữ"
+        },
+        { "id": "b", "text": "Các yêu cầu xử lý thông tin phức tạp" },
+        { "id": "c", "text": "Các yêu cầu thu thập thông tin khó thực hiện" },
+        { "id": "d", "text": "Đáp án khác" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q6",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Kĩ thuật lưu trữ dữ liệu nào thường được sử dụng để giải quyết các bài toán quản lí trong thực tế?",
+      "options": [
+        { "id": "a", "text": "Lưu trữ dữ liệu trong các CSDL." },
+        { "id": "b", "text": "Lưu trữ dữ liệu trên thẻ nhớ." },
+        { "id": "c", "text": "Lưu trữ dữ liệu dạng văn bản." },
+        {
+          "id": "d",
+          "text": "Lưu trữ dữ liệu dạng tệp, quản lí bởi hệ điều hành."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q7",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khai thác thông tin từ các dữ liệu lưu trữ là gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Đơn giản là việc truy xuất dữ liệu theo những yêu cầu cụ thể của người dùng."
+        },
+        { "id": "b", "text": "Là việc cập nhật và truy xuất dữ liệu." },
+        {
+          "id": "c",
+          "text": "Là việc tổng hợp, phân tích, sắp xếp, tính toán, thống kê,… từ những dữ liệu đã có để rút ra được những thông tin có giá trị về những đối tượng mà các dữ liệu phản ánh."
+        },
+        { "id": "d", "text": "Là việc in ra giấy toàn bộ dữ liệu lưu trữ." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q8",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Việc lưu trữ dữ liệu không tách rời việc?",
+      "options": [
+        { "id": "a", "text": "Xử lý dữ liệu" },
+        { "id": "b", "text": "Truy xuất dữ liệu" },
+        { "id": "c", "text": "Khai thác thông tin nhờ các phần mềm ứng dụng" },
+        { "id": "d", "text": "Đáp án khác" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q9",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Việc lưu trữ dữ liệu không tách rời việc khai thác thông tin nhờ các phần mềm ứng dụng vì?",
+      "options": [
+        { "id": "a", "text": "Xử lý thông tin là mục đích của việc lưu trữ" },
+        {
+          "id": "b",
+          "text": "Thu thập thông tin là mục đích của việc lưu trữ"
+        },
+        {
+          "id": "c",
+          "text": "Khai thác thông tin là mục đích của việc lưu trữ"
+        },
+        { "id": "d", "text": "Đáp án khác" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q10",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi thay đổi cấu trúc các dòng ghi dữ liệu thì các mô đun phần mềm liên quan như thế nào?",
+      "options": [
+        { "id": "a", "text": "Bắt buộc phải chỉnh sửa theo" },
+        { "id": "b", "text": "Giữ nguyên giá trị" },
+        { "id": "c", "text": "Tùy dữ liệu mà thay đổi" },
+        { "id": "d", "text": "Đáp án khác" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q11",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi quy định mới về điểm có phần lẻ thập phân, dùng dấu phẩy làm dấu ngăn cách phần nguyên và phần thập phân của điểm dẫn tới việc?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Phải dùng dấu phẩy để ngăn cách các thành phần của dòng dữ liệu"
+        },
+        {
+          "id": "b",
+          "text": "Phải dùng dấu khác dấu phẩy để ngăn cách các thành phần của dòng dữ liệu"
+        },
+        {
+          "id": "c",
+          "text": "Phải dùng dấu khác dấu chấm phẩy để ngăn cách các thành phần của dòng dữ liệu"
+        },
+        { "id": "d", "text": "Đáp án khác" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q12",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tình trạng phụ thuộc giữa chương trình và dữ liệu dẫn tới việc?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nếu thay đổi cách lưu trữ dữ liệu phải sửa đổi phần mềm"
+        },
+        {
+          "id": "b",
+          "text": "Nếu thay đổi cách lưu trữ dữ liệu không phải sửa đổi phần mềm"
+        },
+        {
+          "id": "c",
+          "text": "Nếu không thay đổi cách lưu trữ dữ liệu thì phải sửa đổi phần mềm"
+        },
+        { "id": "d", "text": "Đáp án khác" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q13",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tính bảo mật và an toàn của cơ sở dữ liệu là",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cơ sở dữ liệu phải được bảo vệ an toàn, ngăn chặn được những truy xuất trái phép, chống được việc sao chép dữ liệu không hợp lệ"
+        },
+        {
+          "id": "b",
+          "text": "Khả năng mô đun phần mềm ứng dụng không cần phải cập nhật khi thay đổi cách thức tổ chức hoặc lưu trữ dữ liệu"
+        },
+        {
+          "id": "c",
+          "text": "Các giá trị dữ liệu phải thỏa mãn những ràng buộc cụ thể tùy thuộc vào thực tế mà nó phản ánh"
+        },
+        { "id": "d", "text": "Đáp án khác" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q14",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Để lưu trữ dữ liệu không phụ thuộc phần mềm, người ta chọn giải pháp nào sau đây?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tập hợp lưu trữ dữ liệu thành một khối để dễ quản lý."
+        },
+        {
+          "id": "b",
+          "text": "Xây dựng mô hình tổ chức lưu trữ dữ liệu (trên máy tính) và cung cấp giải pháp cập nhật, truy xuất dữ liệu theo mô hình logic của dữ liệu, không phụ thuộc vào các bài toán cụ thể; người làm phần mềm cập nhật, truy xuất dữ liệu không cần viết về tệp lưu trữ dữ liệu cũng như cấu trúc của nó."
+        },
+        { "id": "c", "text": "Lưu trữ dữ liệu dưới dạng các tệp có cấu trúc." },
+        {
+          "id": "d",
+          "text": "Sử dụng mạng máy tính để không đặt chung dữ liệu và phần mềm khai thác dữ liệu trên cùng một máy."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q15",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Điền vào chỗ trống để được khái niệm đúng về cơ sở dữ liệu: Cơ sở dữ liệu là tập hợp dữ liệu có…………… với nhau, được lưu trữ một cách có tổ chức trong hệ thống máy tính.",
+      "options": [
+        { "id": "a", "text": "kế thừa" },
+        { "id": "b", "text": "liên quan" },
+        { "id": "c", "text": "tương quan" },
+        { "id": "d", "text": "quan điểm" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q16",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đâu không phải là thuộc tính của cơ sở dữ liệu?",
+      "options": [
+        { "id": "a", "text": "tính dư thừa" },
+        { "id": "b", "text": "tính cấu trúc" },
+        { "id": "c", "text": "tính độc lập" },
+        { "id": "d", "text": "tính nhất quán" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q17",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trình bày mối quan hệ giữa việc lưu trữ dữ liệu và việc khai thác thông tin nhờ các phần mềm ứng dụng",
+      "options": [
+        {
+          "id": "a",
+          "text": "Việc lưu trữ dữ liệu không tương đương với việc khai thác thông tin nhờ các phần mềm ứng dụng"
+        },
+        {
+          "id": "b",
+          "text": "Việc lưu trữ dữ liệu tương đương với việc khai thác thông tin nhờ các phần mềm ứng dụng"
+        },
+        {
+          "id": "c",
+          "text": "Việc lưu trữ dữ liệu không tách rời với việc khai thác thông tin nhờ các phần mềm ứng dụng"
+        },
+        {
+          "id": "d",
+          "text": "Việc lưu trữ dữ liệu tách rời với việc khai thác thông tin nhờ các phần mềm ứng dụng"
+        }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q18",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nhóm chức năng nào không thuộc chức năng của hệ quản trị CSDL?",
+      "options": [
+        { "id": "a", "text": "Định nghĩa dữ liệu." },
+        { "id": "b", "text": "Xác định vị trí lưu trữ dữ liệu." },
+        { "id": "c", "text": "Cập nhật và truy xuất dữ liệu." },
+        { "id": "d", "text": "Bảo mật và an toàn dữ liệu." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q19",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hệ quản trị cơ sở dữ liệu là",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tập hợp các dữ liệu khác nhau được lưu vào máy tính theo một cấu trúc và logic nhất định"
+        },
+        {
+          "id": "b",
+          "text": "Phần mềm dùng để tạo lập, tìm kiếm, lưu trữ,… cơ sở dữ liệu"
+        },
+        { "id": "c", "text": "Phần mềm quản lý dữ liệu" },
+        { "id": "d", "text": "Đáp án khác" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q20",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một hệ QTCSDL có thể quản trị bao nhiêu CSDL?",
+      "options": [
+        { "id": "a", "text": "Một CSDL" },
+        { "id": "b", "text": "Mười CSDL" },
+        { "id": "c", "text": "Nhiều CSDL" },
+        { "id": "d", "text": "Đáp án khác" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q21",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hệ CSDL là gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Là hệ thống gồm ba thành phần: các phần mềm ứng dụng CSDL, hệ quản trị CSDL và các CSDL."
+        },
+        { "id": "b", "text": "Là tập hợp tất cả các CSDL." },
+        {
+          "id": "c",
+          "text": "Là tập hợp tất cả các CSDL trong một hệ QTCSDL."
+        },
+        { "id": "d", "text": "Là hệ thống các phần mềm ứng dụng CSDL." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q22",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Mô hình tổ chức dữ liệu thành các bảng dữ liệu của các đối tượng có?",
+      "options": [
+        { "id": "a", "text": "Các con chữ giống nhau" },
+        { "id": "b", "text": "Các con số giống nhau" },
+        { "id": "c", "text": "Các kí tự giống nhau" },
+        { "id": "d", "text": "Các thuộc tính giống nhau" }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q23",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cơ sở dữ liệu quan hệ là",
+      "options": [
+        { "id": "a", "text": "CSDL lưu trữ dữ liệu dưới dạng các cột" },
+        {
+          "id": "b",
+          "text": "CSDL lưu trữ dữ liệu dưới dạng các đoạn có quan hệ với nhau"
+        },
+        {
+          "id": "c",
+          "text": "CSDL lưu trữ dữ liệu dưới dạng các bảng có quan hệ với nhau"
+        },
+        { "id": "d", "text": "Đáp án khác" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q24",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho các bảng dữ liệu sau:<br><div style='display:flex; gap:15px; flex-wrap:wrap; font-size:13px; margin:10px 0;'><div><div style='text-align:center; font-weight:bold; margin-bottom:4px;'>Nhạc sĩ</div><table style='border-collapse:collapse; border:1px solid #ccc;'><tr style='background:#ffd966;'><th style='border:1px solid #ccc; padding:3px 6px;'>Aid</th><th style='border:1px solid #ccc; padding:3px 6px;'>TenNS</th></tr><tr><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>1</td><td style='border:1px solid #ccc; padding:3px 6px;'>Đỗ Nhuận</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>2</td><td style='border:1px solid #ccc; padding:3px 6px;'>Văn Cao</td></tr><tr><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>3</td><td style='border:1px solid #ccc; padding:3px 6px;'>Hoàng Việt</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>4</td><td style='border:1px solid #ccc; padding:3px 6px;'>Nguyễn Tài Tuệ</td></tr></table><div style='text-align:center; margin-top:3px;'>a)</div></div><div><div style='text-align:center; font-weight:bold; margin-bottom:4px;'>Ca sĩ</div><table style='border-collapse:collapse; border:1px solid #ccc;'><tr style='background:#f4b183;'><th style='border:1px solid #ccc; padding:3px 6px;'>Sid</th><th style='border:1px solid #ccc; padding:3px 6px;'>TenCS</th></tr><tr style='background:#a9d18e;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>TK</td><td style='border:1px solid #ccc; padding:3px 6px;'>Trần Khánh</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>LD</td><td style='border:1px solid #ccc; padding:3px 6px;'>Lê Dung</td></tr><tr style='background:#a9d18e;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>TN</td><td style='border:1px solid #ccc; padding:3px 6px;'>Tân Nhàn</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>QH</td><td style='border:1px solid #ccc; padding:3px 6px;'>Quốc Hương</td></tr></table><div style='text-align:center; margin-top:3px;'>b)</div></div><div><div style='text-align:center; font-weight:bold; margin-bottom:4px;'>Bản nhạc</div><table style='border-collapse:collapse; border:1px solid #ccc;'><tr style='background:#ffd966;'><th style='border:1px solid #ccc; padding:3px 6px;'>Mid</th><th style='border:1px solid #ccc; padding:3px 6px;'>Aid</th><th style='border:1px solid #ccc; padding:3px 6px;'>TenBN</th></tr><tr style='background:#a9d18e;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0001</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>1</td><td style='border:1px solid #ccc; padding:3px 6px;'>Du kích sông Thao</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0002</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>2</td><td style='border:1px solid #ccc; padding:3px 6px;'>Trường ca sông Lô</td></tr><tr style='background:#a9d18e;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0003</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>3</td><td style='border:1px solid #ccc; padding:3px 6px;'>Tình ca</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0004</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>4</td><td style='border:1px solid #ccc; padding:3px 6px;'>Xa khơi</td></tr><tr style='background:#a9d18e;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0005</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>1</td><td style='border:1px solid #ccc; padding:3px 6px;'>Việt Nam quê hương tôi</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0006</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>2</td><td style='border:1px solid #ccc; padding:3px 6px;'>Tiến về Hà Nội</td></tr></table><div style='text-align:center; margin-top:3px;'>c)</div></div><div><div style='text-align:center; font-weight:bold; margin-bottom:4px;'>Bản thu âm</div><table style='border-collapse:collapse; border:1px solid #ccc;'><tr style='background:#f4b183;'><th style='border:1px solid #ccc; padding:3px 6px;'>Mid</th><th style='border:1px solid #ccc; padding:3px 6px;'>Sid</th></tr><tr style='background:#a9d18e;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0001</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>TK</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0001</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>LD</td></tr><tr style='background:#a9d18e;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0005</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>TK</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0005</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>TN</td></tr><tr style='background:#a9d18e;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0004</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>QH</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0005</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>QH</td></tr></table><div style='text-align:center; margin-top:3px;'>d)</div></div></div>Bảng Bản thu âm và bảng Ca sĩ có chung thuộc tính nào?",
+      "options": [
+        { "id": "a", "text": "Chung thuộc tính Aid" },
+        { "id": "b", "text": "Chung thuộc tính Sid" },
+        { "id": "c", "text": "Chung thuộc tính Mid" },
+        { "id": "d", "text": "Chung thuộc tính TenNS" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q25",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho các bảng dữ liệu sau:<br><div style='display:flex; gap:15px; flex-wrap:wrap; font-size:13px; margin:10px 0;'><div><div style='text-align:center; font-weight:bold; margin-bottom:4px;'>Nhạc sĩ</div><table style='border-collapse:collapse; border:1px solid #ccc;'><tr style='background:#ffd966;'><th style='border:1px solid #ccc; padding:3px 6px;'>Aid</th><th style='border:1px solid #ccc; padding:3px 6px;'>TenNS</th></tr><tr><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>1</td><td style='border:1px solid #ccc; padding:3px 6px;'>Đỗ Nhuận</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>2</td><td style='border:1px solid #ccc; padding:3px 6px;'>Văn Cao</td></tr><tr><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>3</td><td style='border:1px solid #ccc; padding:3px 6px;'>Hoàng Việt</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>4</td><td style='border:1px solid #ccc; padding:3px 6px;'>Nguyễn Tài Tuệ</td></tr></table><div style='text-align:center; margin-top:3px;'>a)</div></div><div><div style='text-align:center; font-weight:bold; margin-bottom:4px;'>Ca sĩ</div><table style='border-collapse:collapse; border:1px solid #ccc;'><tr style='background:#f4b183;'><th style='border:1px solid #ccc; padding:3px 6px;'>Sid</th><th style='border:1px solid #ccc; padding:3px 6px;'>TenCS</th></tr><tr style='background:#a9d18e;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>TK</td><td style='border:1px solid #ccc; padding:3px 6px;'>Trần Khánh</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>LD</td><td style='border:1px solid #ccc; padding:3px 6px;'>Lê Dung</td></tr><tr style='background:#a9d18e;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>TN</td><td style='border:1px solid #ccc; padding:3px 6px;'>Tân Nhàn</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>QH</td><td style='border:1px solid #ccc; padding:3px 6px;'>Quốc Hương</td></tr></table><div style='text-align:center; margin-top:3px;'>b)</div></div><div><div style='text-align:center; font-weight:bold; margin-bottom:4px;'>Bản nhạc</div><table style='border-collapse:collapse; border:1px solid #ccc;'><tr style='background:#ffd966;'><th style='border:1px solid #ccc; padding:3px 6px;'>Mid</th><th style='border:1px solid #ccc; padding:3px 6px;'>Aid</th><th style='border:1px solid #ccc; padding:3px 6px;'>TenBN</th></tr><tr style='background:#a9d18e;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0001</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>1</td><td style='border:1px solid #ccc; padding:3px 6px;'>Du kích sông Thao</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0002</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>2</td><td style='border:1px solid #ccc; padding:3px 6px;'>Trường ca sông Lô</td></tr><tr style='background:#a9d18e;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0003</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>3</td><td style='border:1px solid #ccc; padding:3px 6px;'>Tình ca</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0004</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>4</td><td style='border:1px solid #ccc; padding:3px 6px;'>Xa khơi</td></tr><tr style='background:#a9d18e;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0005</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>1</td><td style='border:1px solid #ccc; padding:3px 6px;'>Việt Nam quê hương tôi</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0006</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>2</td><td style='border:1px solid #ccc; padding:3px 6px;'>Tiến về Hà Nội</td></tr></table><div style='text-align:center; margin-top:3px;'>c)</div></div><div><div style='text-align:center; font-weight:bold; margin-bottom:4px;'>Bản thu âm</div><table style='border-collapse:collapse; border:1px solid #ccc;'><tr style='background:#f4b183;'><th style='border:1px solid #ccc; padding:3px 6px;'>Mid</th><th style='border:1px solid #ccc; padding:3px 6px;'>Sid</th></tr><tr style='background:#a9d18e;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0001</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>TK</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0001</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>LD</td></tr><tr style='background:#a9d18e;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0005</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>TK</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0005</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>TN</td></tr><tr style='background:#a9d18e;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0004</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>QH</td></tr><tr style='background:#d9f2f0;'><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>0005</td><td style='border:1px solid #ccc; padding:3px 6px; text-align:center;'>QH</td></tr></table><div style='text-align:center; margin-top:3px;'>d)</div></div></div>Khoá chính của bảng Ca sĩ và bảng Bản nhạc là?",
+      "options": [
+        { "id": "a", "text": "Sid và Aid" },
+        { "id": "b", "text": "Sid và Mid" },
+        { "id": "c", "text": "Mid và Aid" },
+        { "id": "d", "text": "Sid" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q26",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Mỗi bảng có thể có một hay một nhóm trường mà các giá trị của chúng tại các bản ghi?",
+      "options": [
+        { "id": "a", "text": "Trùng nhau" },
+        { "id": "b", "text": "Không trùng nhau" },
+        { "id": "c", "text": "Cả hai đáp án trên đều đúng" },
+        { "id": "d", "text": "Cả hai đáp án trên đều sai" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q27",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Người ta thường chọn khóa chính có?",
+      "options": [
+        { "id": "a", "text": "Số trường ít nhất" },
+        { "id": "b", "text": "Số trường nhiều nhất" },
+        { "id": "c", "text": "Số trường lạ nhất" },
+        { "id": "d", "text": "Tất cả đều đúng" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q28",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khóa ngoài là?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Khóa có thể có trường hay nhóm các trường làm thành khóa chính ở một bảng khác"
+        },
+        {
+          "id": "b",
+          "text": "Khóa có thể có trường hay nhóm các trường ít dữ liệu nhất"
+        },
+        {
+          "id": "c",
+          "text": "Khóa có thể có trường hay nhóm các trường đặc biệt nhất"
+        },
+        { "id": "d", "text": "Đáp án khác" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q29",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Truy vấn cơ sở dữ liệu là?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Một “bộ lọc” có khả năng thu thập thông tin từ nhiều bảng trong một hệ cơ sở dữ liệu"
+        },
+        {
+          "id": "b",
+          "text": "Một “bộ lọc” có khả năng thiết lập các tiêu chí để hệ quản trị cơ sở dữ liệu thích hợp"
+        },
+        {
+          "id": "c",
+          "text": "Một “bộ lọc” có khả năng thu thập thông tin từ nhiều bảng trong một hệ cơ sở dữ liệu và thiết lập các tiêu chí để hệ quản trị cơ sở dữ liệu thích hợp"
+        },
+        { "id": "d", "text": "Cả ba đáp án trên đều đúng" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q30",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "SQL là?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ngôn ngữ truy vấn định chuẩn cho việc định nghĩa, cập nhật, truy xuất và điều khiển dữ liệu từ các CSDL quan hệ"
+        },
+        { "id": "b", "text": "Ngôn ngữ thực hiện các thuật toán" },
+        { "id": "c", "text": "Ngôn ngữ thực hiện việc thêm, xóa, sửa dữ liệu" },
+        { "id": "d", "text": "Đáp án khác" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q31",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Muốn chỉ định chọn các dòng thỏa mãn điều kiện nhất định ta dùng câu truy xuất nào dưới đây?",
+      "options": [
+        { "id": "a", "text": "WHERE <điều kiện chọn>" },
+        { "id": "b", "text": "ORDER BY <tên trường>" },
+        { "id": "c", "text": "INNER JOIN" },
+        { "id": "d", "text": "DELETE FROM <tên bảng> WHERE <điều kiện>" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q32",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Muốn thêm dữ liệu vào bảng <tên bảng> với giá trị lấy từ <danh sách giá trị> ta dùng câu truy xuất nào dưới đây?",
+      "options": [
+        {
+          "id": "a",
+          "text": "INSERT INTO <tên bảng> VALUES <danh sách giá trị>"
+        },
+        { "id": "b", "text": "ORDER BY <tên trường>" },
+        { "id": "c", "text": "INNER JOIN" },
+        { "id": "d", "text": "DELETE FROM <tên bảng> WHERE <điều kiện>" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q33",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Muốn cập nhật <giá trị> cho trường có tên là <tên trường> trong bảng <tên bảng> ta dùng câu truy xuất nào dưới đây?",
+      "options": [
+        { "id": "a", "text": "UPDATE <tên bảng> SET <tên trường> = <giá trị>" },
+        { "id": "b", "text": "ORDER BY <tên trường>" },
+        { "id": "c", "text": "INNER JOIN" },
+        { "id": "d", "text": "DELETE FROM <tên bảng> WHERE <điều kiện>" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q34",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Muốn liên kết các bảng theo thứ tự chỉ định ta dùng câu truy xuất nào dưới đây?",
+      "options": [
+        { "id": "a", "text": "WHERE <điều kiện chọn>" },
+        { "id": "b", "text": "ORDER BY <tên trường>" },
+        { "id": "c", "text": "INNER JOIN" },
+        { "id": "d", "text": "DELETE FROM <tên bảng> WHERE <điều kiện>" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q35",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Muốn xóa các dòng trong bảng <tên bảng> thỏa mãn <điều kiện> ta dùng câu truy xuất nào dưới đây?",
+      "options": [
+        { "id": "a", "text": "WHERE <điều kiện chọn>" },
+        { "id": "b", "text": "ORDER BY <tên trường>" },
+        { "id": "c", "text": "INNER JOIN" },
+        { "id": "d", "text": "DELETE FROM <tên bảng> WHERE <điều kiện>" }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q36",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dữ liệu cần được tổ chức lưu trữ như thế nào?",
+      "options": [
+        { "id": "a", "text": "Cùng xây dựng phát triển phần mềm" },
+        { "id": "b", "text": "Độc lập với việc xây dựng phát triển phần mềm" },
+        { "id": "c", "text": "Cả hai đáp án trên đều sai" },
+        { "id": "d", "text": "Cả hai đáp án trên đều đúng" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q37",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Để khai thác dữ liệu hiệu quả cần?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sử dụng một hệ quản trị cơ sở dữ liệu đáng tin cậy để giải quyết các khó khăn và đảm bảo tính hiệu quả và bảo mật của dữ liệu"
+        },
+        { "id": "b", "text": "Sử dụng một hệ quản trị cơ sở dữ liệu đa năng" },
+        {
+          "id": "c",
+          "text": "Sử dụng một hệ quản trị cơ sở dữ liệu mới mẻ để giải quyết các khó khăn và đảm bảo tính hiệu quả và bảo mật của dữ liệu"
+        },
+        { "id": "d", "text": "Đáp án khác" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q38",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tính không dư thừa trong CSDL có nghĩa là gì?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CSDL được thiết kế sao cho không có thông tin nào bị bỏ sót."
+        },
+        {
+          "id": "b",
+          "text": "Không có dữ liệu nào bị lưu trữ trùng lặp trong CSDL."
+        },
+        {
+          "id": "c",
+          "text": "CSDL không bao gồm bất kì thông tin nào không cần thiết."
+        },
+        {
+          "id": "d",
+          "text": "Các dữ liệu được phân loại đúng theo mức độ quan trọng."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q39",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một hệ quản trị CSDL không có chức năng nào trong các chức năng dưới đây?",
+      "options": [
+        { "id": "a", "text": "Cung cấp môi trường tạo lập CSDL" },
+        {
+          "id": "b",
+          "text": "Cung cấp môi trường cập nhật và khai thác dữ liệu"
+        },
+        { "id": "c", "text": "Cung cấp công cụ quản lí bộ nhớ" },
+        {
+          "id": "d",
+          "text": "Cung cấp công cụ kiểm soát, điều khiển truy cập vào CSDL."
+        }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "tin-hoc-thuong-xuyen-2-ky-1-mc-q40",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phát biểu nào sau đây là sai về CSDL tập trung?",
+      "options": [
+        { "id": "a", "text": "CSDL tập trung được lưu trữ trên một máy tính." },
+        {
+          "id": "b",
+          "text": "Việc quản lí và cập nhật dữ liệu được thực hiện trên máy chứa CSDL tập trung."
+        },
+        {
+          "id": "c",
+          "text": "Nếu CSDL tập trung gặp sự cố, mọi ứng dụng truy xuất dữ liệu từ nó sẽ không hoạt động được."
+        },
+        {
+          "id": "d",
+          "text": "CSDL được lưu trữ trên nhiều máy tính nhưng có một ứng dụng chung sử dụng dữ liệu trên các máy tính này."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    }
+  ]
+}

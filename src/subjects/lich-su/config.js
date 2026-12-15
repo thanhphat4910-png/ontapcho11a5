@@ -24,7 +24,7 @@ export default {
     {
       id: "lich-su-on-tap-bai-3",
       title:
-        "Ôn tập cuối kì I - Bài 3: SỰ HÌNH THÀNH LIÊN BANG CỘNG HOÀ XÃ HỘI CHỦ NGHĨA XÔ VIẾT",
+        "Ôn tập cuối kì I - Bài 3: Sự hình thành Liên bang Cộng hòa Xã hội Chủ nghĩa Xô viết",
       path: "./src/subjects/lich-su/data/lich-su-on-tap-bai-3.json",
       duration: 45,
       description: "Cre: Đặng Kim Ngân",
@@ -32,7 +32,7 @@ export default {
     {
       id: "lich-su-on-tap-bai-4",
       title:
-        "Ôn tập cuối kì I - BÀI 4: CHỦ NGHĨA XÃ HỘI TỪ SAU CHIẾN TRANH THẾ GIỚI THỨ HAI ĐẾN NAY",
+        "Ôn tập cuối kì I - Bài 4: Chủ nghĩa Xã hội từ sau chiến tranh thế giới thứ hai đến nay",
       path: "./src/subjects/lich-su/data/lich-su-on-tap-bai-4.json",
       duration: 45,
       description: "Cre: Đặng Kim Ngân",

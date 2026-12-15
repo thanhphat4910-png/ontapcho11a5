@@ -12,5 +12,12 @@ export default {
       duration: 45,
       description: "Cre: Nguyễn Thành Phát",
     },
+    {
+      id: "tin-hoc-thuong-xuyen-2-ky-1",
+      title: "Nội dung ôn kiểm tra TX2_HKI",
+      path: "./src/subjects/tin-hoc/data/tin-hoc-thuong-xuyen-2-ky-1.json",
+      duration: 45,
+      description: "Cre: Đặng Cát Tường",
+    },
   ],
 };
