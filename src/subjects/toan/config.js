@@ -33,5 +33,12 @@ export default {
       duration: 45,
       description: "Cre: Nguyễn Thành Phát",
     },
+    {
+      id: "toan-de-on-chuong-song-song-2",
+      title: "Đề ôn - Quan hệ song song",
+      path: "./src/subjects/toan/data/toan-de-on-chuong-song-song.json",
+      duration: 45,
+      description: "Cre: Nguyễn Thành Phát",
+    },
   ],
 };

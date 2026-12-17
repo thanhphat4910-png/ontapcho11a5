@@ -12,5 +12,12 @@ export default {
       duration: 45,
       description: "Cre: Tân gay",
     },
+    {
+      id: "vat-ly-on-tap-tracnghiem",
+      title: "Đề ôn tập trắc nghiệm",
+      path: "./src/subjects/vat-ly/data/vat-ly-on-tap-tracnghiem.json",
+      duration: 45,
+      description: "Cre: bí thư",
+    },
   ],
 };

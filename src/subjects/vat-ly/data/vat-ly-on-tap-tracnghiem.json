@@ -1,0 +1,1283 @@
+{
+  "id": "vat-ly-on-tap-tracnghiem",
+  "title": "Đề ôn tập trắc nghiệm Vật lý 11",
+  "duration": 45,
+  "questions": [
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q1",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sóng truyền trên một sợi dây có một đầu cố định, một đầu tự do. Muốn có sóng dừng trên dây thì chiều dài của sợi dây phải bằng",
+      "options": [
+        { "id": "a", "text": "một số lẻ lần nửa bước sóng." },
+        { "id": "b", "text": "một số chẵn lần một phần tư bước sóng." },
+        { "id": "c", "text": "một số nguyên lần bước sóng." },
+        { "id": "d", "text": "một số lẻ lần một phần tư bước sóng." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q2",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hình ảnh một sợi dây có sóng lan truyền từ $O$ đến $K$ như hình vẽ. Bước sóng trên dây là khoảng cách nào sau đây?",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 200' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='200' rx='12' fill='#ffffff'/><line x1='50' y1='100' x2='546' y2='100' stroke='#222' stroke-width='1.2' stroke-dasharray='5 4'/><polyline points='50.0,100.0 53.1,103.1 56.2,106.3 59.3,109.3 62.4,112.4 65.5,115.3 68.6,118.2 71.7,120.9 74.8,123.5 77.9,126.0 81.0,128.3 84.1,130.4 87.2,132.4 90.3,134.1 93.4,135.6 96.5,137.0 99.6,138.0 102.7,138.9 105.8,139.5 108.9,139.9 112.0,140.0 115.1,139.9 118.2,139.5 121.3,138.9 124.4,138.0 127.5,137.0 130.6,135.6 133.7,134.1 136.8,132.4 139.9,130.4 143.0,128.3 146.1,126.0 149.2,123.5 152.3,120.9 155.4,118.2 158.5,115.3 161.6,112.4 164.7,109.3 167.8,106.3 170.9,103.1 174.0,100.0 177.1,96.9 180.2,93.7 183.3,90.7 186.4,87.6 189.5,84.7 192.6,81.8 195.7,79.1 198.8,76.5 201.9,74.0 205.0,71.7 208.1,69.6 211.2,67.6 214.3,65.9 217.4,64.4 220.5,63.0 223.6,62.0 226.7,61.1 229.8,60.5 232.9,60.1 236.0,60.0 239.1,60.1 242.2,60.5 245.3,61.1 248.4,62.0 251.5,63.0 254.6,64.4 257.7,65.9 260.8,67.6 263.9,69.6 267.0,71.7 270.1,74.0 273.2,76.5 276.3,79.1 279.4,81.8 282.5,84.7 285.6,87.6 288.7,90.7 291.8,93.7 294.9,96.9 298.0,100.0 301.1,103.1 304.2,106.3 307.3,109.3 310.4,112.4 313.5,115.3 316.6,118.2 319.7,120.9 322.8,123.5 325.9,126.0 329.0,128.3 332.1,130.4 335.2,132.4 338.3,134.1 341.4,135.6 344.5,137.0 347.6,138.0 350.7,138.9 353.8,139.5 356.9,139.9 360.0,140.0 363.1,139.9 366.2,139.5 369.3,138.9 372.4,138.0 375.5,137.0 378.6,135.6 381.7,134.1 384.8,132.4 387.9,130.4 391.0,128.3 394.1,126.0 397.2,123.5 400.3,120.9 403.4,118.2 406.5,115.3 409.6,112.4 412.7,109.3 415.8,106.3 418.9,103.1 422.0,100.0 425.1,96.9 428.2,93.7 431.3,90.7 434.4,87.6 437.5,84.7 440.6,81.8 443.7,79.1 446.8,76.5 449.9,74.0 453.0,71.7 456.1,69.6 459.2,67.6 462.3,65.9 465.4,64.4 468.5,63.0 471.6,62.0 474.7,61.1 477.8,60.5 480.9,60.1 484.0,60.0 487.1,60.1 490.2,60.5 493.3,61.1 496.4,62.0 499.5,63.0 502.6,64.4 505.7,65.9 508.8,67.6 511.9,69.6 515.0,71.7 518.1,74.0 521.2,76.5 524.3,79.1 527.4,81.8 530.5,84.7 533.6,87.6 536.7,90.7 539.8,93.7 542.9,96.9 546.0,100.0' fill='none' stroke='#0b4cff' stroke-width='3' stroke-linecap='round'/><circle cx='50' cy='100' r='3' fill='#b00000'/><text x='46' y='86' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>O</text><circle cx='112' cy='140' r='3' fill='#b00000'/><text x='112' y='166' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>A</text><circle cx='174' cy='100' r='3' fill='#b00000'/><text x='184' y='124' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>B</text><circle cx='236' cy='60' r='3' fill='#b00000'/><text x='236' y='46' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>C</text><circle cx='298' cy='100' r='3' fill='#b00000'/><text x='306' y='88' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>D</text><circle cx='360' cy='140' r='3' fill='#b00000'/><text x='360' y='166' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>E</text><circle cx='422' cy='100' r='3' fill='#b00000'/><text x='432' y='124' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>G</text><circle cx='484' cy='60' r='3' fill='#b00000'/><text x='484' y='46' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>H</text><circle cx='546' cy='100' r='3' fill='#b00000'/><text x='550' y='126' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>K</text></svg>",
+      "options": [
+        { "id": "a", "text": "$OB$." },
+        { "id": "b", "text": "$CG$." },
+        { "id": "c", "text": "$BD$." },
+        { "id": "d", "text": "$AE$." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q3",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tất cả các sóng điện từ đều có cùng",
+      "options": [
+        { "id": "a", "text": "tốc độ khi truyền trong chân không." },
+        { "id": "b", "text": "tần số khi truyền trong môi trường chân không." },
+        {
+          "id": "c",
+          "text": "tốc độ khi truyền trong một môi trường nhất định."
+        },
+        {
+          "id": "d",
+          "text": "chu kì khi truyền trong một môi trường nhất định."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q4",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Điều kiện để hai sóng cơ khi gặp nhau, giao thoa được với nhau là hai sóng phải xuất phát từ hai nguồn dao động có",
+      "options": [
+        {
+          "id": "a",
+          "text": "cùng biên độ và có hiệu số pha không đổi theo thời gian."
+        },
+        { "id": "b", "text": "cùng tần số, cùng phương." },
+        { "id": "c", "text": "cùng pha ban đầu và cùng biên độ." },
+        {
+          "id": "d",
+          "text": "cùng phương, cùng tần số và có hiệu số pha không đổi theo thời gian."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q5",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi đến các trạm dừng để đón hoặc trả khách, xe buýt chỉ tạm dừng mà không tắt máy. Hành khách ngồi trên xe nhận thấy thân xe bị “rung”. Dao động của thân xe khi đó là",
+      "options": [
+        { "id": "a", "text": "dao động duy trì." },
+        { "id": "b", "text": "dao động cưỡng bức." },
+        { "id": "c", "text": "dao động tự do." },
+        { "id": "d", "text": "dao động tắt dần." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q6",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong chân không, các bức xạ có bước sóng tăng dần theo thứ tự <b>đúng</b> là",
+      "options": [
+        {
+          "id": "a",
+          "text": "ánh sáng nhìn thấy, tia tử ngoại, tia $X$, tia gamma, sóng vô tuyến và tia hồng ngoại."
+        },
+        {
+          "id": "b",
+          "text": "tia gamma, tia $X$, tia tử ngoại, ánh sáng nhìn thấy, tia hồng ngoại và sóng vô tuyến."
+        },
+        {
+          "id": "c",
+          "text": "sóng vô tuyến, tia hồng ngoại, ánh sáng nhìn thấy, tia tử ngoại, tia $X$ và tia gamma."
+        },
+        {
+          "id": "d",
+          "text": "tia hồng ngoại, ánh sáng nhìn thấy, tia tử ngoại, tia $X$, tia gamma và sóng vô tuyến."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q7",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hình vẽ dưới đây mô tả sóng truyền trên một lò xo. Nhận định nào sau đây là <b>đúng</b> về loại sóng truyền trên lò xo?",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 580 280' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='580' height='280' rx='12' fill='#ffffff'/><defs><marker id='arr7' markerWidth='10' markerHeight='8' refX='8' refY='4' orient='auto-start-reverse' markerUnits='userSpaceOnUse'><path d='M0,0 L10,4 L0,8 z' fill='#222'/></marker></defs><line x1='540' y1='25' x2='540' y2='260' stroke='#222' stroke-width='3'/><line x1='541' y1='32' x2='552' y2='22' stroke='#222' stroke-width='1'/><line x1='541' y1='52' x2='552' y2='42' stroke='#222' stroke-width='1'/><line x1='541' y1='72' x2='552' y2='62' stroke='#222' stroke-width='1'/><line x1='541' y1='92' x2='552' y2='82' stroke='#222' stroke-width='1'/><line x1='541' y1='112' x2='552' y2='102' stroke='#222' stroke-width='1'/><line x1='541' y1='132' x2='552' y2='122' stroke='#222' stroke-width='1'/><line x1='541' y1='152' x2='552' y2='142' stroke='#222' stroke-width='1'/><line x1='541' y1='172' x2='552' y2='162' stroke='#222' stroke-width='1'/><line x1='541' y1='192' x2='552' y2='182' stroke='#222' stroke-width='1'/><line x1='541' y1='212' x2='552' y2='202' stroke='#222' stroke-width='1'/><line x1='541' y1='232' x2='552' y2='222' stroke='#222' stroke-width='1'/><line x1='541' y1='252' x2='552' y2='242' stroke='#222' stroke-width='1'/><line x1='80' y1='48' x2='82' y2='66' stroke='#333' stroke-width='1.2'/><line x1='86.4' y1='48' x2='88.4' y2='66' stroke='#333' stroke-width='1.2'/><line x1='91.904' y1='48' x2='93.904' y2='66' stroke='#333' stroke-width='1.2'/><line x1='97.1706' y1='48' x2='99.1706' y2='66' stroke='#333' stroke-width='1.2'/><line x1='103.174' y1='48' x2='105.174' y2='66' stroke='#333' stroke-width='1.2'/><line x1='110.019' y1='48' x2='112.019' y2='66' stroke='#333' stroke-width='1.2'/><line x1='117.822' y1='48' x2='119.822' y2='66' stroke='#333' stroke-width='1.2'/><line x1='126.717' y1='48' x2='128.717' y2='66' stroke='#333' stroke-width='1.2'/><line x1='136.857' y1='48' x2='138.857' y2='66' stroke='#333' stroke-width='1.2'/><line x1='148.417' y1='48' x2='150.417' y2='66' stroke='#333' stroke-width='1.2'/><line x1='161.595' y1='48' x2='163.595' y2='66' stroke='#333' stroke-width='1.2'/><line x1='174.072' y1='48' x2='176.072' y2='66' stroke='#333' stroke-width='1.2'/><line x1='184.802' y1='48' x2='186.802' y2='66' stroke='#333' stroke-width='1.2'/><line x1='194.03' y1='48' x2='196.03' y2='66' stroke='#333' stroke-width='1.2'/><line x1='201.965' y1='48' x2='203.965' y2='66' stroke='#333' stroke-width='1.2'/><line x1='208.79' y1='48' x2='210.79' y2='66' stroke='#333' stroke-width='1.2'/><line x1='214.66' y1='48' x2='216.66' y2='66' stroke='#333' stroke-width='1.2'/><line x1='219.707' y1='48' x2='221.707' y2='66' stroke='#333' stroke-width='1.2'/><line x1='225.366' y1='48' x2='227.366' y2='66' stroke='#333' stroke-width='1.2'/><line x1='231.818' y1='48' x2='233.818' y2='66' stroke='#333' stroke-width='1.2'/><line x1='239.172' y1='48' x2='241.172' y2='66' stroke='#333' stroke-width='1.2'/><line x1='247.556' y1='48' x2='249.556' y2='66' stroke='#333' stroke-width='1.2'/><line x1='257.114' y1='48' x2='259.114' y2='66' stroke='#333' stroke-width='1.2'/><line x1='268.01' y1='48' x2='270.01' y2='66' stroke='#333' stroke-width='1.2'/><line x1='280.431' y1='48' x2='282.431' y2='66' stroke='#333' stroke-width='1.2'/><line x1='293.771' y1='48' x2='295.771' y2='66' stroke='#333' stroke-width='1.2'/><line x1='305.243' y1='48' x2='307.243' y2='66' stroke='#333' stroke-width='1.2'/><line x1='315.109' y1='48' x2='317.109' y2='66' stroke='#333' stroke-width='1.2'/><line x1='323.594' y1='48' x2='325.594' y2='66' stroke='#333' stroke-width='1.2'/><line x1='330.891' y1='48' x2='332.891' y2='66' stroke='#333' stroke-width='1.2'/><line x1='337.166' y1='48' x2='339.166' y2='66' stroke='#333' stroke-width='1.2'/><line x1='342.563' y1='48' x2='344.563' y2='66' stroke='#333' stroke-width='1.2'/><line x1='347.921' y1='48' x2='349.921' y2='66' stroke='#333' stroke-width='1.2'/><line x1='354.03' y1='48' x2='356.03' y2='66' stroke='#333' stroke-width='1.2'/><line x1='360.995' y1='48' x2='362.995' y2='66' stroke='#333' stroke-width='1.2'/><line x1='368.934' y1='48' x2='370.934' y2='66' stroke='#333' stroke-width='1.2'/><line x1='377.985' y1='48' x2='379.985' y2='66' stroke='#333' stroke-width='1.2'/><line x1='388.303' y1='48' x2='390.303' y2='66' stroke='#333' stroke-width='1.2'/><line x1='400.065' y1='48' x2='402.065' y2='66' stroke='#333' stroke-width='1.2'/><line x1='413.465' y1='48' x2='415.465' y2='66' stroke='#333' stroke-width='1.2'/><line x1='425.68' y1='48' x2='427.68' y2='66' stroke='#333' stroke-width='1.2'/><line x1='436.185' y1='48' x2='438.185' y2='66' stroke='#333' stroke-width='1.2'/><line x1='445.219' y1='48' x2='447.219' y2='66' stroke='#333' stroke-width='1.2'/><line x1='452.988' y1='48' x2='454.988' y2='66' stroke='#333' stroke-width='1.2'/><line x1='459.67' y1='48' x2='461.67' y2='66' stroke='#333' stroke-width='1.2'/><line x1='465.416' y1='48' x2='467.416' y2='66' stroke='#333' stroke-width='1.2'/><line x1='470.474' y1='48' x2='472.474' y2='66' stroke='#333' stroke-width='1.2'/><line x1='476.241' y1='48' x2='478.241' y2='66' stroke='#333' stroke-width='1.2'/><line x1='482.814' y1='48' x2='484.814' y2='66' stroke='#333' stroke-width='1.2'/><line x1='490.308' y1='48' x2='492.308' y2='66' stroke='#333' stroke-width='1.2'/><line x1='498.852' y1='48' x2='500.852' y2='66' stroke='#333' stroke-width='1.2'/><line x1='508.591' y1='48' x2='510.591' y2='66' stroke='#333' stroke-width='1.2'/><line x1='519.694' y1='48' x2='521.694' y2='66' stroke='#333' stroke-width='1.2'/><line x1='532.351' y1='48' x2='534.351' y2='66' stroke='#333' stroke-width='1.2'/><path d='M28,75 Q36,39 64,41 L80,51 L66,57 L80,63 L62,79 Z' fill='#e8e8e8' stroke='#222' stroke-width='1.3'/><line x1='50' y1='26' x2='20' y2='26' stroke='#222' stroke-width='1.8' marker-end='url(#arr7)'/><line x1='66' y1='26' x2='96' y2='26' stroke='#222' stroke-width='1.8' marker-end='url(#arr7)'/><text x='320' y='95' font-family='Times New Roman, serif' font-size='18' fill='#111' text-anchor='middle'>Hình a</text><path d='M80,210 C115.0,210 115.0,130 150,130 C182.5,130 182.5,220 215,220 C247.5,220 247.5,130 280,130 C312.5,130 312.5,220 345,220 C377.5,220 377.5,130 410,130 C442.5,130 442.5,220 475,220 C507.5,220 507.5,135 540,135' fill='none' stroke='#444' stroke-width='10' stroke-dasharray='2 2'/><path d='M28,228 Q36,192 64,194 L80,204 L66,210 L80,216 L62,232 Z' fill='#e8e8e8' stroke='#222' stroke-width='1.3'/><line x1='30' y1='215' x2='30' y2='145' stroke='#222' stroke-width='1.8' marker-start='url(#arr7)' marker-end='url(#arr7)'/><text x='320' y='265' font-family='Times New Roman, serif' font-size='18' fill='#111' text-anchor='middle'>Hình b</text></svg>",
+      "options": [
+        { "id": "a", "text": "Cả hai hình đều thể hiện sóng dọc." },
+        {
+          "id": "b",
+          "text": "<b>Hình a</b> thể hiện sóng ngang, <b>Hình b</b> thể hiện sóng dọc."
+        },
+        { "id": "c", "text": "Cả hai hình đều thể hiện sóng ngang." },
+        {
+          "id": "d",
+          "text": "<b>Hình a</b> thể hiện sóng dọc, <b>Hình b</b> thể hiện sóng ngang."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q8",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Kênh thời sự - chính trị - tổng hợp của đài phát thanh Đồng Tháp được phát sóng trên tần số $f = 98{,}4$ MHz, truyền trong chân không với tốc độ $c = 3\\cdot10^8$ m/s. Bước sóng của sóng này là",
+      "options": [
+        { "id": "a", "text": "3,05 m." },
+        { "id": "b", "text": "3,05 km." },
+        { "id": "c", "text": "30,5 m." },
+        { "id": "d", "text": "30,5 km." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q9",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Chu kì dao động là",
+      "options": [
+        { "id": "a", "text": "số dao động toàn phần mà vật thực hiện được." },
+        {
+          "id": "b",
+          "text": "số dao động toàn phần mà vật thực hiện trong một giây."
+        },
+        {
+          "id": "c",
+          "text": "thời gian vật thực hiện một dao động toàn phần."
+        },
+        { "id": "d", "text": "thời gian chuyển động của vật." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q10",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Điều kiện để hai sóng cơ khi gặp nhau, giao thoa được với nhau là hai sóng phải xuất phát từ hai nguồn dao động cùng phương, cùng tần số và có độ lệch pha",
+      "options": [
+        { "id": "a", "text": "không đổi theo thời gian." },
+        { "id": "b", "text": "giảm đều theo thời gian." },
+        { "id": "c", "text": "tăng đều theo thời gian." },
+        { "id": "d", "text": "lúc đầu tăng dần, lúc sau giảm dần." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q11",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hiện tượng sóng dừng trên dây trong một thí nghiệm được mô tả như hình vẽ. Kể cả hai đầu dây $A$ và $F$, số bụng sóng và nút sóng lần lượt là",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 170' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='170' rx='12' fill='#ffffff'/><line x1='30' y1='20' x2='30' y2='155' stroke='#222' stroke-width='4'/><line x1='578' y1='20' x2='578' y2='155' stroke='#222' stroke-width='4'/><line x1='30' y1='85' x2='60' y2='85' stroke='#222' stroke-width='6'/><polygon points='60,68 110,65 110,105 60,105' fill='#555' stroke='#222'/><path d='M110,85 c30,45.3 60,45.3 90,0 c30,45.3 60,45.3 90,0 c30,45.3 60,45.3 90,0 c30,45.3 60,45.3 90,0 c30,45.3 60,45.3 90,0' fill='none' stroke='#1a2ecb' stroke-width='1.8'/><path d='M110,85 c30,-45.3 60,-45.3 90,0 c30,-45.3 60,-45.3 90,0 c30,-45.3 60,-45.3 90,0 c30,-45.3 60,-45.3 90,0 c30,-45.3 60,-45.3 90,0' fill='none' stroke='#1a2ecb' stroke-width='1.8'/><path d='M110,85 c30,32.6 60,32.6 90,0 c30,32.6 60,32.6 90,0 c30,32.6 60,32.6 90,0 c30,32.6 60,32.6 90,0 c30,32.6 60,32.6 90,0' fill='none' stroke='#1a2ecb' stroke-width='0.9' stroke-dasharray='7 3'/><path d='M110,85 c30,-32.6 60,-32.6 90,0 c30,-32.6 60,-32.6 90,0 c30,-32.6 60,-32.6 90,0 c30,-32.6 60,-32.6 90,0 c30,-32.6 60,-32.6 90,0' fill='none' stroke='#1a2ecb' stroke-width='0.9' stroke-dasharray='7 3'/><path d='M110,85 c30,20.4 60,20.4 90,0 c30,20.4 60,20.4 90,0 c30,20.4 60,20.4 90,0 c30,20.4 60,20.4 90,0 c30,20.4 60,20.4 90,0' fill='none' stroke='#1a2ecb' stroke-width='0.9' stroke-dasharray='7 3'/><path d='M110,85 c30,-20.4 60,-20.4 90,0 c30,-20.4 60,-20.4 90,0 c30,-20.4 60,-20.4 90,0 c30,-20.4 60,-20.4 90,0 c30,-20.4 60,-20.4 90,0' fill='none' stroke='#1a2ecb' stroke-width='0.9' stroke-dasharray='7 3'/><path d='M110,85 c30,9.1 60,9.1 90,0 c30,9.1 60,9.1 90,0 c30,9.1 60,9.1 90,0 c30,9.1 60,9.1 90,0 c30,9.1 60,9.1 90,0' fill='none' stroke='#1a2ecb' stroke-width='0.9' stroke-dasharray='7 3'/><path d='M110,85 c30,-9.1 60,-9.1 90,0 c30,-9.1 60,-9.1 90,0 c30,-9.1 60,-9.1 90,0 c30,-9.1 60,-9.1 90,0 c30,-9.1 60,-9.1 90,0' fill='none' stroke='#1a2ecb' stroke-width='0.9' stroke-dasharray='7 3'/><line x1='110' y1='85' x2='560' y2='85' stroke='#1a2ecb' stroke-width='1'/><circle cx='200' cy='85' r='3' fill='#b00000'/><circle cx='290' cy='85' r='3' fill='#b00000'/><circle cx='380' cy='85' r='3' fill='#b00000'/><circle cx='470' cy='85' r='3' fill='#b00000'/><circle cx='110' cy='85' r='3' fill='#b00000'/><circle cx='560' cy='85' r='3' fill='#b00000'/><circle cx='155' cy='85' r='3' fill='#b00000'/><circle cx='335' cy='85' r='3' fill='#b00000'/><text x='108' y='52' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>A</text><text x='155' y='105' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>B</text><text x='200' y='60' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>C</text><text x='290' y='60' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>D</text><text x='335' y='105' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>E</text><text x='562' y='60' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>F</text></svg>",
+      "options": [
+        { "id": "a", "text": "5 và 4." },
+        { "id": "b", "text": "4 và 5." },
+        { "id": "c", "text": "5 và 6." },
+        { "id": "d", "text": "6 và 5." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q12",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong thí nghiệm Young về giao thoa, ánh sáng đơn sắc có bước sóng $\\lambda$, khoảng cách giữa hai khe là $a$, khoảng cách từ hai khe đến màn là $D$. Công thức tính khoảng vân là",
+      "options": [
+        { "id": "a", "text": "$i = \\dfrac{a}{\\lambda D}$." },
+        { "id": "b", "text": "$i = \\dfrac{\\lambda a}{D}$." },
+        { "id": "c", "text": "$i = \\dfrac{aD}{\\lambda}$." },
+        { "id": "d", "text": "$i = \\dfrac{\\lambda D}{a}$." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q13",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đồ thị li độ theo thời gian của vật dao động điều hòa là một",
+      "options": [
+        { "id": "a", "text": "đoạn thẳng." },
+        { "id": "b", "text": "đường thẳng." },
+        { "id": "c", "text": "đường hình sin." },
+        { "id": "d", "text": "đường tròn." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q14",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dao động cơ học là",
+      "options": [
+        {
+          "id": "a",
+          "text": "chuyển động có giới hạn trong không gian của vật quanh vị trí cân bằng."
+        },
+        {
+          "id": "b",
+          "text": "chuyển động có giới hạn trong không gian của vật với tốc độ không đổi."
+        },
+        {
+          "id": "c",
+          "text": "chuyển động không đổi chiều của vật trên một đoạn thẳng."
+        },
+        {
+          "id": "d",
+          "text": "chuyển động không đổi chiều của vật trên một đường tròn."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q15",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một vật dao động dưới tác dụng của ngoại lực biến thiên điều hoà $F = F_0\\sin(\\omega t + \\varphi)$. Hiện tượng cộng hưởng xảy ra khi",
+      "options": [
+        {
+          "id": "a",
+          "text": "tần số của lực cưỡng bức bằng tần số riêng của hệ."
+        },
+        {
+          "id": "b",
+          "text": "chu kỳ của lực cưỡng bức nhỏ hơn chu kỳ riêng của hệ."
+        },
+        {
+          "id": "c",
+          "text": "tần số của lực cưỡng bức nhỏ hơn tần số riêng của hệ."
+        },
+        {
+          "id": "d",
+          "text": "chu kỳ của lực cưỡng bức lớn hơn chu kỳ riêng của hệ."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q16",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Phát biểu nào sau đây <b>sai</b>? Sóng điện từ và sóng cơ",
+      "options": [
+        { "id": "a", "text": "đều tuân theo quy luật phản xạ." },
+        { "id": "b", "text": "đều mang năng lượng." },
+        { "id": "c", "text": "đều truyền được trong chân không." },
+        { "id": "d", "text": "đều tuân theo quy luật giao thoa." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q17",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đại lượng đo bằng lượng năng lượng sóng truyền qua một đơn vị diện tích vuông góc với phương truyền sóng trong một đơn vị thời gian là",
+      "options": [
+        { "id": "a", "text": "cường độ sóng." },
+        { "id": "b", "text": "biên độ sóng." },
+        { "id": "c", "text": "bước sóng." },
+        { "id": "d", "text": "tần số sóng." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q18",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sóng ngang là",
+      "options": [
+        {
+          "id": "a",
+          "text": "sóng trong đó các phần tử của môi trường dao động theo phương trùng với phương truyền sóng."
+        },
+        { "id": "b", "text": "sóng truyền theo trục hoành của trục tọa độ." },
+        {
+          "id": "c",
+          "text": "sóng trong đó các phần tử của môi trường dao động theo phương vuông góc với phương truyền sóng."
+        },
+        { "id": "d", "text": "sóng lan truyền theo phương nằm ngang." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q19",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sóng dọc truyền được trong các môi trường",
+      "options": [
+        { "id": "a", "text": "rắn và lỏng" },
+        { "id": "b", "text": "lỏng và khí" },
+        { "id": "c", "text": "rắn, lỏng và khí" },
+        { "id": "d", "text": "rắn, lỏng, khí và chân không." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q20",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Điều kiện để hai sóng cơ khi gặp nhau, giao thoa được với nhau là hai sóng phải xuất phát từ hai nguồn dao động có",
+      "options": [
+        {
+          "id": "a",
+          "text": "cùng biên độ và có hiệu số pha không đổi theo thời gian."
+        },
+        { "id": "b", "text": "cùng tần số, cùng phương." },
+        { "id": "c", "text": "cùng pha ban đầu và cùng biên độ." },
+        {
+          "id": "d",
+          "text": "cùng phương, cùng tần số và có hiệu số pha không đổi theo thời gian."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q21",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong thí nghiệm Young về giao thoa ánh sáng khoảng cách giữa hai khe là $a$, khoảng cách từ mặt phẳng chứa hai khe đến màn quan sát là $D$, khoảng vân là $i$. Bước sóng ánh sáng chiếu vào hai khe là",
+      "options": [
+        { "id": "a", "text": "$\\lambda = \\dfrac{D}{ai}$" },
+        { "id": "b", "text": "$\\lambda = \\dfrac{aD}{i}$" },
+        { "id": "c", "text": "$\\lambda = \\dfrac{ai}{D}$" },
+        { "id": "d", "text": "$\\lambda = \\dfrac{iD}{a}$" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q22",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sóng truyền trên một sợi dây có một đầu cố định, một đầu tự do. Muốn có sóng dừng trên dây thì chiều dài của sợi dây phải bằng",
+      "options": [
+        { "id": "a", "text": "một số lẻ lần nửa bước sóng." },
+        { "id": "b", "text": "một số chẵn lần một phần tư bước sóng." },
+        { "id": "c", "text": "một số nguyên lần bước sóng." },
+        { "id": "d", "text": "một số lẻ lần một phần tư bước sóng." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q23",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi nói về sóng dừng. Phát biểu nào sau đây là <b>đúng</b>?",
+      "options": [
+        { "id": "a", "text": "Những điểm luôn đứng yên gọi là nút sóng." },
+        { "id": "b", "text": "Những điểm luôn đứng yên gọi là bụng sóng." },
+        {
+          "id": "c",
+          "text": "Những điểm luôn dao động với biên độ cực đại gọi là nút sóng."
+        },
+        {
+          "id": "d",
+          "text": "Những điểm luôn dao động với biên độ cực tiểu gọi là bụng sóng."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q24",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong các dụng cụ sau đây, dụng cụ nào được sử dụng trong thí nghiệm đo tốc độ truyền âm?",
+      "options": [
+        { "id": "a", "text": "Loa điện động." },
+        { "id": "b", "text": "Cân điện tử." },
+        { "id": "c", "text": "Nhiệt kế." },
+        { "id": "d", "text": "Lực kế." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q25",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tần số góc của dao động là đại lượng đặc trưng cho",
+      "options": [
+        { "id": "a", "text": "tốc độ biến thiên của dao động." },
+        { "id": "b", "text": "trạng thái của vật trong quá trình dao động." },
+        { "id": "c", "text": "tốc độ biến thiên của vận tốc." },
+        { "id": "d", "text": "tốc độ biến thiên của pha dao động." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q26",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đồ thị mô tả sự thay đổi động năng theo li độ của quả cầu có khối lượng 0,4 kg trong một con lắc lò xo treo thẳng đứng. Xác định thế năng của con lắc lò xo khi quả cầu ở vị trí có li độ 2 cm",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 370' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='370' rx='12' fill='#ffffff'/><defs><marker id='arrW' markerWidth='10' markerHeight='8' refX='8' refY='4' orient='auto-start-reverse' markerUnits='userSpaceOnUse'><path d='M0,0 L10,4 L0,8 z' fill='#222'/></marker></defs><line x1='80' y1='320' x2='80' y2='80' stroke='#d8d8d8' stroke-width='1'/><line x1='135' y1='320' x2='135' y2='80' stroke='#d8d8d8' stroke-width='1'/><line x1='190' y1='320' x2='190' y2='80' stroke='#d8d8d8' stroke-width='1'/><line x1='245' y1='320' x2='245' y2='80' stroke='#d8d8d8' stroke-width='1'/><line x1='300' y1='320' x2='300' y2='80' stroke='#d8d8d8' stroke-width='1'/><line x1='355' y1='320' x2='355' y2='80' stroke='#d8d8d8' stroke-width='1'/><line x1='410' y1='320' x2='410' y2='80' stroke='#d8d8d8' stroke-width='1'/><line x1='465' y1='320' x2='465' y2='80' stroke='#d8d8d8' stroke-width='1'/><line x1='520' y1='320' x2='520' y2='80' stroke='#d8d8d8' stroke-width='1'/><line x1='80' y1='260' x2='520' y2='260' stroke='#d8d8d8' stroke-width='1'/><line x1='80' y1='200' x2='520' y2='200' stroke='#d8d8d8' stroke-width='1'/><line x1='80' y1='140' x2='520' y2='140' stroke='#d8d8d8' stroke-width='1'/><line x1='80' y1='80' x2='520' y2='80' stroke='#d8d8d8' stroke-width='1'/><line x1='50' y1='320' x2='560' y2='320' stroke='#222' stroke-width='1.5' marker-end='url(#arrW)'/><line x1='300' y1='340' x2='300' y2='35' stroke='#222' stroke-width='1.5' marker-end='url(#arrW)'/><polyline points='80.0,320.0 84.4,310.5 88.8,301.2 93.2,292.1 97.6,283.1 102.0,274.4 106.4,265.9 110.8,257.5 115.2,249.3 119.6,241.4 124.0,233.6 128.4,226.0 132.8,218.6 137.2,211.4 141.6,204.4 146.0,197.6 150.4,191.0 154.8,184.5 159.2,178.3 163.6,172.3 168.0,166.4 172.4,160.7 176.8,155.3 181.2,150.0 185.6,144.9 190.0,140.0 194.4,135.3 198.8,130.8 203.2,126.5 207.6,122.3 212.0,118.4 216.4,114.7 220.8,111.1 225.2,107.7 229.6,104.6 234.0,101.6 238.4,98.8 242.8,96.2 247.2,93.8 251.6,91.6 256.0,89.6 260.4,87.8 264.8,86.1 269.2,84.7 273.6,83.5 278.0,82.4 282.4,81.5 286.8,80.9 291.2,80.4 295.6,80.1 300.0,80.0 304.4,80.1 308.8,80.4 313.2,80.9 317.6,81.5 322.0,82.4 326.4,83.5 330.8,84.7 335.2,86.1 339.6,87.8 344.0,89.6 348.4,91.6 352.8,93.8 357.2,96.2 361.6,98.8 366.0,101.6 370.4,104.6 374.8,107.7 379.2,111.1 383.6,114.7 388.0,118.4 392.4,122.3 396.8,126.5 401.2,130.8 405.6,135.3 410.0,140.0 414.4,144.9 418.8,150.0 423.2,155.3 427.6,160.7 432.0,166.4 436.4,172.3 440.8,178.3 445.2,184.5 449.6,191.0 454.0,197.6 458.4,204.4 462.8,211.4 467.2,218.6 471.6,226.0 476.0,233.6 480.4,241.4 484.8,249.3 489.2,257.5 493.6,265.9 498.0,274.4 502.4,283.1 506.8,292.1 511.2,301.2 515.6,310.5 520.0,320.0' fill='none' stroke='#0b4cff' stroke-width='3' stroke-linecap='round'/><line x1='80' y1='316' x2='80' y2='324' stroke='#222' stroke-width='1.5'/><text x='80' y='342' font-family='Times New Roman, serif' font-size='17' fill='#111' text-anchor='middle'>-4</text><line x1='190' y1='316' x2='190' y2='324' stroke='#222' stroke-width='1.5'/><text x='190' y='342' font-family='Times New Roman, serif' font-size='17' fill='#111' text-anchor='middle'>-2</text><line x1='300' y1='316' x2='300' y2='324' stroke='#222' stroke-width='1.5'/><text x='290' y='342' font-family='Times New Roman, serif' font-size='17' fill='#111' text-anchor='middle'>0</text><line x1='410' y1='316' x2='410' y2='324' stroke='#222' stroke-width='1.5'/><text x='410' y='342' font-family='Times New Roman, serif' font-size='17' fill='#111' text-anchor='middle'>2</text><line x1='520' y1='316' x2='520' y2='324' stroke='#222' stroke-width='1.5'/><text x='520' y='342' font-family='Times New Roman, serif' font-size='17' fill='#111' text-anchor='middle'>4</text><line x1='296' y1='260' x2='304' y2='260' stroke='#222' stroke-width='1.5'/><text x='316' y='256' font-family='Times New Roman, serif' font-size='17' fill='#111' text-anchor='start'>20</text><line x1='296' y1='200' x2='304' y2='200' stroke='#222' stroke-width='1.5'/><text x='316' y='196' font-family='Times New Roman, serif' font-size='17' fill='#111' text-anchor='start'>40</text><line x1='296' y1='140' x2='304' y2='140' stroke='#222' stroke-width='1.5'/><text x='316' y='136' font-family='Times New Roman, serif' font-size='17' fill='#111' text-anchor='start'>60</text><line x1='296' y1='80' x2='304' y2='80' stroke='#222' stroke-width='1.5'/><text x='316' y='76' font-family='Times New Roman, serif' font-size='17' fill='#111' text-anchor='start'>80</text><text x='312' y='40' font-family='Times New Roman, serif' font-size='18' fill='#111' text-anchor='start'>W<tspan font-size='13' dy='4'>đ</tspan><tspan dy='-4'>(mJ)</tspan></text><text x='560' y='344' font-family='Times New Roman, serif' font-size='18' fill='#111' text-anchor='middle'>x(cm)</text></svg>",
+      "options": [
+        { "id": "a", "text": "60 mJ." },
+        { "id": "b", "text": "20 mJ." },
+        { "id": "c", "text": "80 mJ." },
+        { "id": "d", "text": "100 mJ." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q27",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ứng dụng nào dưới đây dựa trên lợi ích của hiện tượng cộng hưởng?",
+      "options": [
+        { "id": "a", "text": "Hộp đàn guitar." },
+        { "id": "b", "text": "Thiết bị đóng cửa tự động." },
+        {
+          "id": "c",
+          "text": "Máy kiểm tra hành lí của hành khách đi máy bay."
+        },
+        { "id": "d", "text": "Bộ phận giảm xóc của xe máy, ô tô." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q28",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sóng dọc là sóng trong đó",
+      "options": [
+        {
+          "id": "a",
+          "text": "các phần tử môi trường dao động theo phương ngang."
+        },
+        {
+          "id": "b",
+          "text": "các phần tử môi trường dao động theo phương thẳng đứng."
+        },
+        {
+          "id": "c",
+          "text": "các phần tử môi trường dao động theo phương vuông góc với phương truyền sóng."
+        },
+        {
+          "id": "d",
+          "text": "các phần tử môi trường dao động dọc theo phương truyền sóng."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q29",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Để phân loại sóng dọc, sóng ngang người ta căn cứ vào yếu tố nào sau đây?",
+      "options": [
+        { "id": "a", "text": "Vận tốc truyền sóng và bước sóng." },
+        {
+          "id": "b",
+          "text": "Phương dao động của các phần tử môi trường với phương truyền sóng."
+        },
+        {
+          "id": "c",
+          "text": "Phương dao động của các phần tử môi trường và vận tốc truyền sóng."
+        },
+        { "id": "d", "text": "Phương trình sóng và bước sóng." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q30",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ngay từ những năm 1960, các nghiên cứu khoa học đã cho chúng ta thấy rằng các loài động vật có vú ở biển như <b>cá heo</b> thường di chuyển và định vị con mồi bằng cách phát ra sóng siêu âm theo nguyên tắc sonar (được minh họa như hình). Kĩ thuật sonar sử dụng tính chất nào của sóng?",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 220' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='220' rx='12' fill='#ffffff'/><defs><marker id='arrS' markerWidth='10' markerHeight='8' refX='8' refY='4' orient='auto-start-reverse' markerUnits='userSpaceOnUse'><path d='M0,0 L10,4 L0,8 z' fill='#222'/></marker></defs><path d='M30,75 Q55,100 68,112 Q120,72 180,75 Q205,82 215,100 L245,112 Q215,122 195,125 Q150,145 68,122 Q55,138 30,150 Q42,115 30,75 Z' fill='#9aa7b8' stroke='#222' stroke-width='1.5'/><path d='M125,85 L140,62 L160,78 Z M150,135 L135,165 L175,135 Z' fill='#8593a6' stroke='#222'/><circle cx='208' cy='100' r='2.5' fill='#111'/><path d='M270,55 Q298,115 270,175' fill='none' stroke='#1a2ecb' stroke-width='1.6'/><path d='M314,55 Q342,115 314,175' fill='none' stroke='#1a2ecb' stroke-width='1.6'/><path d='M358,55 Q386,115 358,175' fill='none' stroke='#1a2ecb' stroke-width='1.6'/><path d='M402,55 Q430,115 402,175' fill='none' stroke='#1a2ecb' stroke-width='1.6'/><path d='M446,55 Q474,115 446,175' fill='none' stroke='#1a2ecb' stroke-width='1.6'/><path d='M490,55 Q518,115 490,175' fill='none' stroke='#1a2ecb' stroke-width='1.6'/><path d='M277,55 Q249,115 277,175' fill='none' stroke='#e11d48' stroke-width='1.6' stroke-dasharray='5 4'/><path d='M321,55 Q293,115 321,175' fill='none' stroke='#e11d48' stroke-width='1.6' stroke-dasharray='5 4'/><path d='M365,55 Q337,115 365,175' fill='none' stroke='#e11d48' stroke-width='1.6' stroke-dasharray='5 4'/><path d='M409,55 Q381,115 409,175' fill='none' stroke='#e11d48' stroke-width='1.6' stroke-dasharray='5 4'/><path d='M453,55 Q425,115 453,175' fill='none' stroke='#e11d48' stroke-width='1.6' stroke-dasharray='5 4'/><path d='M500,115 Q525,95 555,112 L575,98 L570,115 L575,132 L555,118 Q525,135 500,115 Z' fill='#ccd3dd' stroke='#222'/><circle cx='510' cy='112' r='2' fill='#111'/><line x1='330' y1='30' x2='420' y2='30' stroke='#222' stroke-width='3' marker-end='url(#arrS)'/><line x1='420' y1='200' x2='330' y2='200' stroke='#222' stroke-width='3' marker-end='url(#arrS)'/></svg>",
+      "options": [
+        { "id": "a", "text": "Giao thoa." },
+        { "id": "b", "text": "Nhiễu xạ." },
+        { "id": "c", "text": "Khúc xạ." },
+        { "id": "d", "text": "Phản xạ." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q31",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Bước sóng là khoảng cách giữa hai điểm",
+      "options": [
+        {
+          "id": "a",
+          "text": "gần nhau nhất mà dao động tại hai điểm đó cùng pha."
+        },
+        {
+          "id": "b",
+          "text": "trên cùng một phương truyền sóng mà dao động tại hai điểm đó cùng pha."
+        },
+        {
+          "id": "c",
+          "text": "trên cùng một phương truyền sóng mà dao động tại hai điểm đó ngược pha."
+        },
+        {
+          "id": "d",
+          "text": "gần nhau nhất trên cùng một phương truyền sóng mà dao động tại hai điểm đó cùng pha."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q32",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cường độ sóng là",
+      "options": [
+        {
+          "id": "a",
+          "text": "năng lượng sóng truyền qua một đơn vị diện tích vuông góc với phương truyền sóng trong một đơn vị thời gian."
+        },
+        {
+          "id": "b",
+          "text": "năng lượng sóng truyền qua một đơn vị diện tích trong một đơn vị thời gian."
+        },
+        {
+          "id": "c",
+          "text": "năng lượng sóng truyền qua một đơn vị diện tích vuông góc với phương truyền sóng."
+        },
+        {
+          "id": "d",
+          "text": "năng lượng sóng truyền đi trong không gian trong một đơn vị thời gian."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q33",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hình bên là đồ thị li độ - khoảng cách của một sóng truyền dọc trên một sợi dây tại một thời điểm xác định. Tốc độ truyền sóng trên dây bằng 100 cm/s. Bước sóng trên dây là:",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 285' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='285' rx='12' fill='#ffffff'/><defs><marker id='arrU' markerWidth='10' markerHeight='8' refX='8' refY='4' orient='auto-start-reverse' markerUnits='userSpaceOnUse'><path d='M0,0 L10,4 L0,8 z' fill='#222'/></marker></defs><line x1='80' y1='265' x2='80' y2='30' stroke='#222' stroke-width='1.5' marker-end='url(#arrU)'/><line x1='80' y1='140' x2='585' y2='140' stroke='#222' stroke-width='1.5' marker-end='url(#arrU)'/><line x1='80' y1='70' x2='492.5' y2='70' stroke='#222' stroke-width='1.2' stroke-dasharray='5 4'/><line x1='80' y1='210' x2='417.5' y2='210' stroke='#222' stroke-width='1.2' stroke-dasharray='5 4'/><polyline points='80.0,140.0 82.9,148.5 85.8,156.9 88.7,165.0 91.6,172.8 94.5,180.0 97.4,186.7 100.3,192.7 103.2,197.9 106.2,202.2 109.1,205.7 112.0,208.1 114.9,209.6 117.8,210.0 120.7,209.4 123.6,207.7 126.5,205.1 129.4,201.5 132.3,197.0 135.2,191.6 138.1,185.5 141.0,178.7 143.9,171.3 146.8,163.5 149.8,155.3 152.7,146.9 155.6,138.4 158.5,129.9 161.4,121.5 164.3,113.5 167.2,105.8 170.1,98.6 173.0,92.1 175.9,86.2 178.8,81.2 181.7,77.0 184.6,73.8 187.5,71.5 190.4,70.3 193.3,70.0 196.2,70.9 199.2,72.7 202.1,75.5 205.0,79.3 207.9,84.0 210.8,89.5 213.7,95.8 216.6,102.7 219.5,110.2 222.4,118.1 225.3,126.3 228.2,134.8 231.1,143.3 234.0,151.8 236.9,160.1 239.8,168.1 242.8,175.6 245.7,182.7 248.6,189.1 251.5,194.8 254.4,199.7 257.3,203.7 260.2,206.7 263.1,208.8 266.0,209.9 268.9,209.9 271.8,208.9 274.7,206.8 277.6,203.8 280.5,199.8 283.4,195.0 286.3,189.3 289.2,182.9 292.2,175.9 295.1,168.3 298.0,160.3 300.9,152.0 303.8,143.6 306.7,135.1 309.6,126.6 312.5,118.4 315.4,110.4 318.3,103.0 321.2,96.0 324.1,89.7 327.0,84.2 329.9,79.5 332.8,75.6 335.8,72.8 338.7,70.9 341.6,70.1 344.5,70.2 347.4,71.5 350.3,73.7 353.2,76.9 356.1,81.0 359.0,86.1 361.9,91.9 364.8,98.4 367.7,105.6 370.6,113.2 373.5,121.3 376.4,129.6 379.3,138.1 382.2,146.6 385.2,155.0 388.1,163.2 391.0,171.0 393.9,178.4 396.8,185.3 399.7,191.4 402.6,196.8 405.5,201.3 408.4,205.0 411.3,207.7 414.2,209.3 417.1,210.0 420.0,209.6 422.9,208.2 425.8,205.8 428.8,202.4 431.7,198.0 434.6,192.9 437.5,186.9 440.4,180.3 443.3,173.0 446.2,165.3 449.1,157.1 452.0,148.8 454.9,140.3 457.8,131.8 460.7,123.4 463.6,115.3 466.5,107.5 469.4,100.2 472.3,93.5 475.3,87.5 478.2,82.3 481.1,77.9 484.0,74.4 486.9,71.9 489.8,70.5 492.7,70.0 495.6,70.6 498.5,72.2 501.4,74.8 504.3,78.4 507.2,82.9 510.1,88.2 513.0,94.3 515.9,101.1 518.8,108.5 521.8,116.3 524.7,124.5 527.6,132.9 530.5,141.4 533.4,149.9 536.3,158.2 539.2,166.3 542.1,174.0 545.0,181.1' fill='none' stroke='#0b4cff' stroke-width='3' stroke-linecap='round'/><line x1='267.5' y1='233' x2='267.5' y2='247' stroke='#222' stroke-width='1.5'/><line x1='417.5' y1='233' x2='417.5' y2='247' stroke='#222' stroke-width='1.5'/><line x1='267.5' y1='240' x2='417.5' y2='240' stroke='#222' stroke-width='1.5'/><text x='342.5' y='265' font-family='Times New Roman, serif' font-size='18' fill='#111' text-anchor='middle'>8,0 cm</text><text x='72' y='76' font-family='Times New Roman, serif' font-size='17' fill='#111' text-anchor='end'>3,0</text><text x='72' y='216' font-family='Times New Roman, serif' font-size='17' fill='#111' text-anchor='end'>−3,0</text><text x='70' y='146' font-family='Times New Roman, serif' font-size='18' fill='#111' text-anchor='end'>O</text><text x='92' y='36' font-family='Times New Roman, serif' font-size='18' fill='#111' text-anchor='start'>u(cm)</text><text x='565' y='165' font-family='Times New Roman, serif' font-size='18' fill='#111' text-anchor='middle'>x(cm)</text></svg>",
+      "options": [
+        { "id": "a", "text": "8 cm" },
+        { "id": "b", "text": "16 cm" },
+        { "id": "c", "text": "12,5 cm" },
+        { "id": "d", "text": "80 cm" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q34",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Thứ tự sắp xếp tăng dần của tần số trong thang sóng điện từ là:",
+      "options": [
+        {
+          "id": "a",
+          "text": "tia Rơn-ghen - tia tử ngoại - tia hồng ngoại - ánh sáng nhìn thấy - vi sóng - sóng vô tuyến."
+        },
+        {
+          "id": "b",
+          "text": "tia Rơn-ghen - tia tử ngoại - ánh sáng nhìn thấy - tia hồng ngoại - vi sóng - sóng vô tuyến."
+        },
+        {
+          "id": "c",
+          "text": "sóng vô tuyến - vi sóng - tia hồng ngoại - ánh sáng nhìn thấy - tia tử ngoại - tia Rơn-ghen."
+        },
+        {
+          "id": "d",
+          "text": "sóng vô tuyến - vi sóng - ánh sáng nhìn thấy - tia hồng ngoại - tia tử ngoại - tia Rơn-ghen."
+        }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q35",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Để xảy ra hiện tượng giao thoa thì hai nguồn sóng phải",
+      "options": [
+        {
+          "id": "a",
+          "text": "dao động cùng phương, cùng tần số và có độ lệch pha không đổi theo thời gian."
+        },
+        {
+          "id": "b",
+          "text": "dao động cùng biên độ, cùng tần số và có độ lệch pha không đổi theo thời gian."
+        },
+        { "id": "c", "text": "dao động cùng phương, cùng tần số và cùng pha." },
+        {
+          "id": "d",
+          "text": "dao động cùng phương, cùng biên độ và có độ lệch pha không đổi theo thời gian."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q36",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một thí nghiệm khảo sát hiện tượng sóng dừng trên dây được thực hiện như Hình 9.2. Các điểm trên dây có biên độ dao động lớn nhất là",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 255' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='255' rx='12' fill='#ffffff'/><polyline points='90.0,85.0 93.2,83.1 96.5,81.2 99.8,79.4 103.0,77.6 106.2,75.8 109.5,74.1 112.8,72.5 116.0,70.9 119.2,69.4 122.5,68.0 125.8,66.8 129.0,65.6 132.2,64.5 135.5,63.6 138.8,62.8 142.0,62.2 145.2,61.7 148.5,61.3 151.8,61.1 155.0,61.0 158.2,61.1 161.5,61.3 164.8,61.7 168.0,62.2 171.2,62.8 174.5,63.6 177.8,64.5 181.0,65.6 184.2,66.8 187.5,68.0 190.8,69.4 194.0,70.9 197.2,72.5 200.5,74.1 203.8,75.8 207.0,77.6 210.2,79.4 213.5,81.2 216.8,83.1 220.0,85.0 223.2,86.9 226.5,88.8 229.8,90.6 233.0,92.4 236.2,94.2 239.5,95.9 242.8,97.5 246.0,99.1 249.2,100.6 252.5,102.0 255.8,103.2 259.0,104.4 262.2,105.5 265.5,106.4 268.8,107.2 272.0,107.8 275.2,108.3 278.5,108.7 281.8,108.9 285.0,109.0 288.2,108.9 291.5,108.7 294.8,108.3 298.0,107.8 301.2,107.2 304.5,106.4 307.8,105.5 311.0,104.4 314.2,103.2 317.5,102.0 320.8,100.6 324.0,99.1 327.2,97.5 330.5,95.9 333.8,94.2 337.0,92.4 340.2,90.6 343.5,88.8 346.8,86.9 350.0,85.0 353.2,83.1 356.5,81.2 359.8,79.4 363.0,77.6 366.2,75.8 369.5,74.1 372.8,72.5 376.0,70.9 379.2,69.4 382.5,68.0 385.8,66.8 389.0,65.6 392.2,64.5 395.5,63.6 398.8,62.8 402.0,62.2 405.2,61.7 408.5,61.3 411.8,61.1 415.0,61.0 418.2,61.1 421.5,61.3 424.8,61.7 428.0,62.2 431.2,62.8 434.5,63.6 437.8,64.5 441.0,65.6 444.2,66.8 447.5,68.0 450.8,69.4 454.0,70.9 457.2,72.5 460.5,74.1 463.8,75.8 467.0,77.6 470.2,79.4 473.5,81.2 476.8,83.1 480.0,85.0' fill='none' stroke='#1a2ecb' stroke-width='2' stroke-linecap='round'/><polyline points='90.0,85.0 93.2,86.9 96.5,88.8 99.8,90.6 103.0,92.4 106.2,94.2 109.5,95.9 112.8,97.5 116.0,99.1 119.2,100.6 122.5,102.0 125.8,103.2 129.0,104.4 132.2,105.5 135.5,106.4 138.8,107.2 142.0,107.8 145.2,108.3 148.5,108.7 151.8,108.9 155.0,109.0 158.2,108.9 161.5,108.7 164.8,108.3 168.0,107.8 171.2,107.2 174.5,106.4 177.8,105.5 181.0,104.4 184.2,103.2 187.5,102.0 190.8,100.6 194.0,99.1 197.2,97.5 200.5,95.9 203.8,94.2 207.0,92.4 210.2,90.6 213.5,88.8 216.8,86.9 220.0,85.0 223.2,83.1 226.5,81.2 229.8,79.4 233.0,77.6 236.2,75.8 239.5,74.1 242.8,72.5 246.0,70.9 249.2,69.4 252.5,68.0 255.8,66.8 259.0,65.6 262.2,64.5 265.5,63.6 268.8,62.8 272.0,62.2 275.2,61.7 278.5,61.3 281.8,61.1 285.0,61.0 288.2,61.1 291.5,61.3 294.8,61.7 298.0,62.2 301.2,62.8 304.5,63.6 307.8,64.5 311.0,65.6 314.2,66.8 317.5,68.0 320.8,69.4 324.0,70.9 327.2,72.5 330.5,74.1 333.8,75.8 337.0,77.6 340.2,79.4 343.5,81.2 346.8,83.1 350.0,85.0 353.2,86.9 356.5,88.8 359.8,90.6 363.0,92.4 366.2,94.2 369.5,95.9 372.8,97.5 376.0,99.1 379.2,100.6 382.5,102.0 385.8,103.2 389.0,104.4 392.2,105.5 395.5,106.4 398.8,107.2 402.0,107.8 405.2,108.3 408.5,108.7 411.8,108.9 415.0,109.0 418.2,108.9 421.5,108.7 424.8,108.3 428.0,107.8 431.2,107.2 434.5,106.4 437.8,105.5 441.0,104.4 444.2,103.2 447.5,102.0 450.8,100.6 454.0,99.1 457.2,97.5 460.5,95.9 463.8,94.2 467.0,92.4 470.2,90.6 473.5,88.8 476.8,86.9 480.0,85.0' fill='none' stroke='#1a2ecb' stroke-width='2' stroke-linecap='round' stroke-dasharray='5 4'/><circle cx='74' cy='103' r='22' fill='none' stroke='#222' stroke-width='2'/><circle cx='74' cy='103' r='4' fill='#222'/><line x1='74' y1='103' x2='115' y2='103' stroke='#222' stroke-width='4'/><line x1='90' y1='85' x2='66' y2='83' stroke='#222' stroke-width='1.5'/><line x1='66' y1='83' x2='53' y2='100' stroke='#222' stroke-width='1.5'/><line x1='53' y1='100' x2='53' y2='200' stroke='#222' stroke-width='1.5'/><polygon points='40,200 66,200 66,235 40,235' fill='#ddd' stroke='#222'/><line x1='40' y1='212' x2='66' y2='212' stroke='#222' stroke-width='1.5'/><line x1='40' y1='224' x2='66' y2='224' stroke='#222' stroke-width='1.5'/><polygon points='495,73 570,73 570,97 495,97' fill='#ddd' stroke='#222' stroke-width='1.5'/><line x1='480' y1='85' x2='495' y2='85' stroke='#222' stroke-width='4'/><line x1='560' y1='45' x2='560' y2='73' stroke='#222' stroke-width='7'/><line x1='560' y1='97' x2='560' y2='130' stroke='#222' stroke-width='7'/><circle cx='90' cy='85' r='3' fill='#b00000'/><circle cx='220' cy='85' r='3' fill='#b00000'/><circle cx='285' cy='61' r='3' fill='#b00000'/><circle cx='285' cy='109' r='3' fill='#b00000'/><circle cx='350' cy='85' r='3' fill='#b00000'/><circle cx='480' cy='85' r='3' fill='#b00000'/><text x='80' y='65' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>A</text><text x='220' y='62' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>M</text><text x='285' y='47' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>N</text><text x='285' y='135' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>P</text><text x='350' y='120' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>Q</text><text x='478' y='63' font-family='Times New Roman, serif' font-size='20' fill='#111' text-anchor='middle' font-style='italic' font-weight='bold'>B</text><text x='300' y='235' font-family='Times New Roman, serif' font-size='18' fill='#111' text-anchor='middle' font-style='italic'>Hình 9.2</text></svg>",
+      "options": [
+        { "id": "a", "text": "N và P." },
+        { "id": "b", "text": "M và N." },
+        { "id": "c", "text": "P và Q." },
+        { "id": "d", "text": "N và Q." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q37",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sóng ngang là sóng có các phần tử môi trường dao động",
+      "options": [
+        { "id": "a", "text": "theo phương trùng với phương truyền sóng." },
+        { "id": "b", "text": "luôn theo phương ngang." },
+        { "id": "c", "text": "theo phương vuông góc với phương truyền sóng." },
+        { "id": "d", "text": "luôn theo phương thẳng đứng." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q38",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho một sóng cơ có tần số $f$ truyền trong môi trường với tốc độ là $v$. Bước sóng của sóng này được tính bằng công thức nào sau đây?",
+      "options": [
+        { "id": "a", "text": "$\\lambda = \\dfrac{v}{f}$." },
+        { "id": "b", "text": "$\\lambda = v.f$." },
+        { "id": "c", "text": "$\\lambda = \\dfrac{f}{v}$." },
+        { "id": "d", "text": "$\\lambda = \\dfrac{1}{v.f}$." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q39",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong thí nghiệm Y-âng về giao thoa ánh sáng, nguồn phát ánh sáng đơn sắc có bước sóng $\\lambda$, khoảng cách giữa hai khe là $a$, khoảng cách từ màn chứa hai khe đến màn quan sát là $D$. Khoảng vân trên màn được xác định bằng công thức nào sau đây?",
+      "options": [
+        { "id": "a", "text": "$i = \\dfrac{\\lambda D}{a}$." },
+        { "id": "b", "text": "$i = \\dfrac{\\lambda a}{D}$." },
+        { "id": "c", "text": "$i = \\dfrac{aD}{\\lambda}$." },
+        { "id": "d", "text": "$i = \\dfrac{D}{\\lambda a}$." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q40",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một người đang dùng điện thoại di động để thực hiện cuộc gọi. Sóng điện từ nào sau đây dùng để thực hiện cuộc gọi?",
+      "options": [
+        { "id": "a", "text": "Tia gamma." },
+        { "id": "b", "text": "Tia tử ngoại." },
+        { "id": "c", "text": "Tia X." },
+        { "id": "d", "text": "Sóng vô tuyến." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q41",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong hiện tượng giao thoa sóng trên mặt nước, cực đại giao thoa là các điểm tại đó hai sóng gặp nhau ở đó dao động",
+      "options": [
+        { "id": "a", "text": "ngược pha." },
+        { "id": "b", "text": "cùng pha." },
+        { "id": "c", "text": "lệch pha $\\dfrac{\\pi}{2}$." },
+        { "id": "d", "text": "lệch pha $\\dfrac{\\pi}{4}$." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q42",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Điều kiện để hai sóng cơ khi gặp nhau, giao thoa được với nhau là hai sóng phải xuất phát từ hai nguồn dao động cùng phương, cùng tần số và có độ lệch pha",
+      "options": [
+        { "id": "a", "text": "không đổi theo thời gian." },
+        { "id": "b", "text": "tăng đều theo thời gian." },
+        { "id": "c", "text": "giảm đều theo thời gian." },
+        { "id": "d", "text": "lúc đầu tăng dần, lúc sau giảm dần." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q43",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho một sợi dây đàn hồi chiều dài $L$ có hai đầu cố định. Trên dây có sóng tới và sóng phản xạ truyền đi với bước sóng $\\lambda$. Điều kiện để có sóng dừng trên sợi dây là",
+      "options": [
+        {
+          "id": "a",
+          "text": "$L = (2n+1)\\dfrac{\\lambda}{2}$ với $n = 0, 1, 2 \\ldots$"
+        },
+        {
+          "id": "b",
+          "text": "$L = n\\dfrac{\\lambda}{2}$ với $n = 1, 2, 3 \\ldots$"
+        },
+        {
+          "id": "c",
+          "text": "$L = (2n+1)\\dfrac{\\lambda}{4}$ với $n = 0, 1, 2 \\ldots$"
+        },
+        { "id": "d", "text": "$L = n\\lambda$ với $n = 1, 2, 3 \\ldots$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q44",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trên một sợi dây đàn hồi đang có sóng dừng, khoảng cách giữa hai nút sóng liên tiếp bằng",
+      "options": [
+        { "id": "a", "text": "một bước sóng." },
+        { "id": "b", "text": "hai bước sóng." },
+        { "id": "c", "text": "một phần tư bước sóng." },
+        { "id": "d", "text": "một nửa bước sóng." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q45",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Với $\\lambda_1; \\lambda_2; \\lambda_3$ lần lượt là bước sóng của các bức xạ màu cam, màu tím và màu lục thì",
+      "options": [
+        { "id": "a", "text": "$\\lambda_2 < \\lambda_1 < \\lambda_3$" },
+        { "id": "b", "text": "$\\lambda_1 > \\lambda_3 > \\lambda_2$" },
+        { "id": "c", "text": "$\\lambda_3 < \\lambda_2 < \\lambda_1$" },
+        { "id": "d", "text": "$\\lambda_1 > \\lambda_2 > \\lambda_3$" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q46",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hình dạng sóng truyền theo chiều dương trục Ox ở một thời điểm có dạng như hình vẽ, ngay sau thời điểm đó chiều chuyển động của các điểm A, B, C, D là",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 370' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='370' rx='12' fill='#ffffff'/><defs><marker id='a46' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#222'/></marker></defs><line x1='70' y1='80' x2='535' y2='80' stroke='#777' stroke-width='1.2' stroke-dasharray='6 4'/><line x1='70' y1='300' x2='535' y2='300' stroke='#777' stroke-width='1.2' stroke-dasharray='6 4'/><line x1='70' y1='345' x2='70' y2='40' stroke='#222' stroke-width='1.8' marker-end='url(#a46)'/><line x1='70' y1='190' x2='575' y2='190' stroke='#222' stroke-width='1.8' marker-end='url(#a46)'/><polyline points='70.0,80.0 71.7,80.2 73.3,80.6 75.0,81.4 76.7,82.4 78.3,83.7 80.0,85.4 81.7,87.3 83.3,89.5 85.0,92.0 86.7,94.7 88.3,97.7 90.0,101.0 91.7,104.5 93.3,108.3 95.0,112.2 96.7,116.4 98.3,120.8 100.0,125.3 101.7,130.1 103.3,135.0 105.0,140.1 106.7,145.3 108.3,150.6 110.0,156.0 111.7,161.5 113.3,167.1 115.0,172.8 116.7,178.5 118.3,184.2 120.0,190.0 121.7,195.8 123.3,201.5 125.0,207.2 126.7,212.9 128.3,218.5 130.0,224.0 131.7,229.4 133.3,234.7 135.0,239.9 136.7,245.0 138.3,249.9 140.0,254.7 141.7,259.2 143.3,263.6 145.0,267.8 146.7,271.7 148.3,275.5 150.0,279.0 151.7,282.3 153.3,285.3 155.0,288.0 156.7,290.5 158.3,292.7 160.0,294.6 161.7,296.3 163.3,297.6 165.0,298.6 166.7,299.4 168.3,299.8 170.0,300.0 171.7,299.8 173.3,299.4 175.0,298.6 176.7,297.6 178.3,296.3 180.0,294.6 181.7,292.7 183.3,290.5 185.0,288.0 186.7,285.3 188.3,282.3 190.0,279.0 191.7,275.5 193.3,271.7 195.0,267.8 196.7,263.6 198.3,259.2 200.0,254.7 201.7,249.9 203.3,245.0 205.0,239.9 206.7,234.7 208.3,229.4 210.0,224.0 211.7,218.5 213.3,212.9 215.0,207.2 216.7,201.5 218.3,195.8 220.0,190.0 221.7,184.2 223.3,178.5 225.0,172.8 226.7,167.1 228.3,161.5 230.0,156.0 231.7,150.6 233.3,145.3 235.0,140.1 236.7,135.0 238.3,130.1 240.0,125.3 241.7,120.8 243.3,116.4 245.0,112.2 246.7,108.3 248.3,104.5 250.0,101.0 251.7,97.7 253.3,94.7 255.0,92.0 256.7,89.5 258.3,87.3 260.0,85.4 261.7,83.7 263.3,82.4 265.0,81.4 266.7,80.6 268.3,80.2 270.0,80.0 271.7,80.2 273.3,80.6 275.0,81.4 276.7,82.4 278.3,83.7 280.0,85.4 281.7,87.3 283.3,89.5 285.0,92.0 286.7,94.7 288.3,97.7 290.0,101.0 291.7,104.5 293.3,108.3 295.0,112.2 296.7,116.4 298.3,120.8 300.0,125.3 301.7,130.1 303.3,135.0 305.0,140.1 306.7,145.3 308.3,150.6 310.0,156.0 311.7,161.5 313.3,167.1 315.0,172.8 316.7,178.5 318.3,184.2 320.0,190.0 321.7,195.8 323.3,201.5 325.0,207.2 326.7,212.9 328.3,218.5 330.0,224.0 331.7,229.4 333.3,234.7 335.0,239.9 336.7,245.0 338.3,249.9 340.0,254.7 341.7,259.2 343.3,263.6 345.0,267.8 346.7,271.7 348.3,275.5 350.0,279.0 351.7,282.3 353.3,285.3 355.0,288.0 356.7,290.5 358.3,292.7 360.0,294.6 361.7,296.3 363.3,297.6 365.0,298.6 366.7,299.4 368.3,299.8 370.0,300.0 371.7,299.8 373.3,299.4 375.0,298.6 376.7,297.6 378.3,296.3 380.0,294.6 381.7,292.7 383.3,290.5 385.0,288.0 386.7,285.3 388.3,282.3 390.0,279.0 391.7,275.5 393.3,271.7 395.0,267.8 396.7,263.6 398.3,259.2 400.0,254.7 401.7,249.9 403.3,245.0 405.0,239.9 406.7,234.7 408.3,229.4 410.0,224.0 411.7,218.5 413.3,212.9 415.0,207.2 416.7,201.5 418.3,195.8 420.0,190.0 421.7,184.2 423.3,178.5 425.0,172.8 426.7,167.1 428.3,161.5 430.0,156.0 431.7,150.6 433.3,145.3 435.0,140.1 436.7,135.0 438.3,130.1 440.0,125.3 441.7,120.8 443.3,116.4 445.0,112.2 446.7,108.3 448.3,104.5 450.0,101.0 451.7,97.7 453.3,94.7 455.0,92.0 456.7,89.5 458.3,87.3 460.0,85.4 461.7,83.7 463.3,82.4 465.0,81.4 466.7,80.6 468.3,80.2 470.0,80.0 471.7,80.2 473.3,80.6 475.0,81.4 476.7,82.4 478.3,83.7 480.0,85.4 481.7,87.3 483.3,89.5 485.0,92.0 486.7,94.7 488.3,97.7 490.0,101.0 491.7,104.5 493.3,108.3 495.0,112.2 496.7,116.4 498.3,120.8 500.0,125.3 501.7,130.1 503.3,135.0 505.0,140.1 506.7,145.3 508.3,150.6 510.0,156.0 511.7,161.5 513.3,167.1 515.0,172.8 516.7,178.5 518.3,184.2 520.0,190.0 521.7,195.8 523.3,201.5 525.0,207.2 526.7,212.9 528.3,218.5 530.0,224.0 531.7,229.4 533.3,234.7 535.0,239.9 536.7,245.0 538.3,249.9 540.0,254.7 541.7,259.2 543.3,263.6 545.0,267.8 546.7,271.7 548.3,275.5 550.0,279.0 551.7,282.3 553.3,285.3 555.0,288.0 556.7,290.5 558.3,292.7 560.0,294.6 561.7,296.3 563.3,297.6 565.0,298.6 566.7,299.4 568.3,299.8 570.0,300.0' fill='none' stroke='#0b4cff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><circle cx='102.0' cy='131.1' r='4' fill='#b00000'/><text x='110' y='127.059' font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111'>A</text><circle cx='238.0' cy='131.1' r='4' fill='#b00000'/><text x='216' y='127.059' font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111'>B</text><circle cx='320.0' cy='190.0' r='4' fill='#b00000'/><text x='328' y='182' font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111'>C</text><circle cx='408.0' cy='230.5' r='4' fill='#b00000'/><text x='418' y='242.494' font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111'>D</text><text x='80' y='45' font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111'>u(cm)</text><text x='530' y='175' font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111'>x(cm)</text><text x='45' y='86' font-family='Times New Roman, serif' font-size='18'  fill='#111'>5</text><text x='48' y='196' font-family='Times New Roman, serif' font-size='18'  fill='#111'>0</text><text x='34' y='306' font-family='Times New Roman, serif' font-size='18'  fill='#111'>−5</text></svg>",
+      "options": [
+        { "id": "a", "text": "Điểm A và C đi xuống còn điểm B và D đi lên." },
+        { "id": "b", "text": "Điểm A và C đi lên còn điểm B và D đi xuống." },
+        { "id": "c", "text": "Điểm C và D đi xuống còn A và B đi lên." },
+        { "id": "d", "text": "Điểm B và C đi xuống còn A và D đi lên." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q47",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hai sóng như thế nào có thể giao thoa với nhau?",
+      "options": [
+        { "id": "a", "text": "Hai sóng cùng chu kỳ và biên độ." },
+        {
+          "id": "b",
+          "text": "Hai sóng cùng phương, cùng tần số, độ lệch pha không đổi theo thời gian."
+        },
+        {
+          "id": "c",
+          "text": "Hai sóng cùng tần số, hiệu lộ trình không đổi theo thời gian."
+        },
+        { "id": "d", "text": "Hai sóng cùng bước sóng, biên độ." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q48",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi sóng hình thành trên lò xo như hình 5.3, mỗi vòng trên lò xo sẽ",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 220' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='560' height='220' rx='12' fill='#ffffff'/><path d='M30,30 L55,30 L105,95 L110,165 L90,150 L80,105 L30,55 Z' fill='#f0c9a8' stroke='#222'/><polyline points='108.0,145.0 112.5,95.0 117.0,145.0 121.5,95.0 126.0,145.0 130.5,95.0 135.0,145.0 139.5,95.0 144.0,145.0 148.5,95.0 153.0,145.0 157.5,95.0 162.0,145.0 164.0,95.0 166.0,145.0 168.0,95.0 170.0,145.0 172.0,95.0 174.0,145.0 176.0,95.0 178.0,145.0 180.0,95.0 182.0,145.0 184.0,95.0 186.0,145.0 188.0,95.0 190.0,145.0 192.0,95.0 194.0,145.0 196.0,95.0 198.0,145.0 200.0,95.0 202.0,145.0 206.5,95.0 211.0,145.0 215.5,95.0 220.0,145.0 224.5,95.0 229.0,145.0 233.5,95.0 238.0,145.0 242.5,95.0 247.0,145.0 251.5,95.0 256.0,145.0 260.5,95.0 265.0,145.0 269.5,95.0 274.0,145.0 278.5,95.0 283.0,145.0 287.5,95.0 292.0,145.0 296.5,95.0 301.0,145.0 305.5,95.0 310.0,145.0 314.5,95.0 319.0,145.0 323.5,95.0 328.0,145.0 332.5,95.0 337.0,145.0 341.5,95.0 346.0,145.0 350.5,95.0 355.0,145.0 359.5,95.0 364.0,145.0 368.5,95.0 373.0,145.0 377.5,95.0 382.0,145.0 386.5,95.0 391.0,145.0 395.5,95.0 400.0,145.0 404.5,95.0 409.0,145.0 413.5,95.0 418.0,145.0 422.5,95.0 427.0,145.0 431.5,95.0 436.0,145.0 438.0,95.0 440.0,145.0 442.0,95.0 444.0,145.0 446.0,95.0 448.0,145.0 450.0,95.0 452.0,145.0 454.0,95.0 456.0,145.0 458.0,95.0 460.0,145.0 462.0,95.0 464.0,145.0 466.0,95.0 468.0,145.0 470.0,95.0 472.0,145.0 474.0,95.0 476.0,145.0 478.0,95.0 480.0,120.0' fill='none' stroke='#444' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'/><rect x='480' y='65' width='24' height='115' rx='4' fill='#ccc' stroke='#222'/><text x='115' y='80' font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111'>B</text><text x='455' y='80' font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111'>A</text><text x='300' y='205' font-family='Times New Roman, serif' font-size='18' text-anchor='middle' fill='#111'>Hình 5.3</text></svg>",
+      "options": [
+        { "id": "a", "text": "chuyển động dọc theo trục lò xo từ B đến A." },
+        {
+          "id": "b",
+          "text": "dao động theo phương vuông góc với trục lò xo, qua lại quanh một vị trí cố định."
+        },
+        { "id": "c", "text": "chuyển động dọc theo trục lò xo từ A đến B." },
+        {
+          "id": "d",
+          "text": "dao động theo phương dọc theo trục lò xo, qua lại quanh một vị trí cố định."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q49",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dao động điều hòa là",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dao động tuần hoàn mà li độ của vật dao động là một hàm cosin (hoặc sin) theo thời gian."
+        },
+        {
+          "id": "b",
+          "text": "Chuyển động tuần hoàn trong không gian, lặp đi lặp lại xung quanh một vị trí cố định."
+        },
+        {
+          "id": "c",
+          "text": "Dao động có năng lượng thay đổi theo thời gian."
+        },
+        {
+          "id": "d",
+          "text": "Dao động được lặp đi lặp lại như cũ sau những khoảng thời gian không xác định."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q50",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hiện tượng cộng hưởng xảy ra khi",
+      "options": [
+        {
+          "id": "a",
+          "text": "tần số của ngoại lực cưỡng bức nhỏ hơn tần số riêng của hệ."
+        },
+        {
+          "id": "b",
+          "text": "chu kì của ngoại lực cưỡng bức hỏ hơn chu kì riêng của hệ."
+        },
+        {
+          "id": "c",
+          "text": "tần số góc của lực cưỡng bức bằng tần số góc riêng của hệ."
+        },
+        {
+          "id": "d",
+          "text": "biên độ của ngoại lực cưỡng bức bằng biên độ dao động riêng của hệ."
+        }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q51",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Dao động có biên độ giảm dần theo thời gian gọi là",
+      "options": [
+        { "id": "a", "text": "dao động tắt dần." },
+        { "id": "b", "text": "dao động tuần hoàn." },
+        { "id": "c", "text": "dao động cưỡng bức." },
+        { "id": "d", "text": "dao động điều hòa." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q52",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi có sóng ngang truyền qua, các phần tử vật chất của môi trường dao động",
+      "options": [
+        { "id": "a", "text": "theo phương song song với phương truyền sóng." },
+        { "id": "b", "text": "cùng pha với nhau." },
+        { "id": "c", "text": "theo phương vuông góc với phương truyền sóng." },
+        { "id": "d", "text": "với các tần số khác nhau." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q53",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Bước sóng là khoảng cách giữa hai điểm",
+      "options": [
+        {
+          "id": "a",
+          "text": "trên cùng một phương truyền sóng mà dao động tại hai điểm đó ngược pha."
+        },
+        {
+          "id": "b",
+          "text": "gần nhau nhất trên cùng một phương truyền sóng mà dao động tại hai điểm đó cùng pha."
+        },
+        {
+          "id": "c",
+          "text": "gần nhau nhất mà dao động tại hai điểm đó cùng pha."
+        },
+        {
+          "id": "d",
+          "text": "trên cùng một phương truyền sóng mà dao động tại hai điểm đó cùng pha."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q54",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sóng điện từ.",
+      "options": [
+        { "id": "a", "text": "là sóng dọc hoặc sóng ngang." },
+        { "id": "b", "text": "là điện từ trường lan truyền trong không gian." },
+        {
+          "id": "c",
+          "text": "có thành phần điện trường và thành phần từ trường tại một điểm dao động cùng phương."
+        },
+        { "id": "d", "text": "không truyền được trong chân không." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q55",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hiện tượng cộng hưởng chỉ xảy ra với",
+      "options": [
+        { "id": "a", "text": "dao động tắt dần." },
+        { "id": "b", "text": "dao động cưỡng bức." },
+        { "id": "c", "text": "dao động điều hoà." },
+        { "id": "d", "text": "dao động duy trì." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q56",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong chân không, các bức xạ có bước sóng giảm dần theo thứ tự đúng là:",
+      "options": [
+        {
+          "id": "a",
+          "text": "ánh sáng nhìn thấy; tia tử ngoại; tia X; tia gamma; sóng vô tuyến và tia hồng ngoại."
+        },
+        {
+          "id": "b",
+          "text": "sóng vô tuyến; tia hồng ngoại; ánh sáng nhìn thấy; tia tử ngoại; tia X và tia gamma."
+        },
+        {
+          "id": "c",
+          "text": "tia gamma; tia X; tia tử ngoại; ánh sáng nhìn thấy; tia hồng ngoại và sóng vô tuyến."
+        },
+        {
+          "id": "d",
+          "text": "tia hồng ngoại; ánh sáng nhìn thấy; tia tử ngoại; tia X; tia gamma và sóng vô tuyến."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q57",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một vật dao động điều hòa, khi vật đi từ vị trí biên về vị trí cân bằng thì",
+      "options": [
+        { "id": "a", "text": "Động năng và thế năng đều tăng." },
+        { "id": "b", "text": "Cơ năng của vật giảm dần." },
+        { "id": "c", "text": "Thế năng chuyển hóa thành động năng." },
+        { "id": "d", "text": "Động năng chuyển hóa thành thế năng." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q58",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Điều kiện để có hiện tượng giao thoa của sóng cơ:",
+      "options": [
+        {
+          "id": "a",
+          "text": "hai sóng gặp nhau có cùng biên độ, cùng tốc độ giao nhau."
+        },
+        {
+          "id": "b",
+          "text": "hai sóng gặp nhau có cùng phương, cùng tần số và có độ lệch pha không đổi theo thời gian."
+        },
+        {
+          "id": "c",
+          "text": "hai sóng gặp nhau có cùng phương, cùng bước sóng giao thoa nhau."
+        },
+        { "id": "d", "text": "hai sóng gặp nhau chuyển động ngược chiều nhau." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q59",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trên một sợi dây đang có sóng dừng ổn định, khoảng cách giữa một nút sóng và một bụng sóng liên tiếp là",
+      "options": [
+        { "id": "a", "text": "Một bước sóng." },
+        { "id": "b", "text": "Hai bước sóng." },
+        { "id": "c", "text": "Nửa bước sóng." },
+        { "id": "d", "text": "Một phần tư bước sóng." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q60",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Điều kiện để có sóng dừng trên một dây có hai đầu dây là hai nút sóng là",
+      "options": [
+        { "id": "a", "text": "chiều dài dây bằng một phần tư bước sóng." },
+        {
+          "id": "b",
+          "text": "chiều dài dây bằng một số nguyên lần nửa bước sóng."
+        },
+        { "id": "c", "text": "bước sóng luôn luôn đúng bằng chiều dài dây." },
+        { "id": "d", "text": "bước sóng bằng một số lẻ lần chiều dài dây." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q61",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một vật dao động điều hòa có phương trình $x = A\\cos(\\omega t + \\varphi)$. Pha ban đầu $\\varphi$ đóng vai trò quyết định yếu tố nào sau đây tại thời điểm $t = 0$.",
+      "options": [
+        { "id": "a", "text": "Biên độ và tấn số của dao động." },
+        {
+          "id": "b",
+          "text": "Vị trí ban đầu (li độ và chiều chuyển động) của vật tại thời điểm $t = 0$"
+        },
+        { "id": "c", "text": "Chu kì của dao động" },
+        { "id": "d", "text": "Gia tốc cực đại của dao động" }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q62",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một sóng đang truyền từ trái sang phải trên một dây đàn hồi như hình vẽ. Xét hai phần tử M và N trên dây. Tại thời điểm đang xét",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 240' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='240' rx='12' fill='#ffffff'/><defs><marker id='a62' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#e11d48'/></marker></defs><path d='M110,200 Q270,70 430,200 Z' fill='#999' fill-opacity='0.2'/><polyline points='30.0,200.0 150.0,200.0 150.0,200.0 154.0,199.6 158.0,198.6 162.0,196.8 166.0,194.4 170.0,191.3 174.0,187.6 178.0,183.3 182.0,178.5 186.0,173.2 190.0,167.5 194.0,161.4 198.0,155.1 202.0,148.5 206.0,141.8 210.0,135.0 214.0,128.2 218.0,121.5 222.0,114.9 226.0,108.6 230.0,102.5 234.0,96.8 238.0,91.5 242.0,86.7 246.0,82.4 250.0,78.7 254.0,75.6 258.0,73.2 262.0,71.4 266.0,70.4 270.0,70.0 274.0,70.4 278.0,71.4 282.0,73.2 286.0,75.6 290.0,78.7 294.0,82.4 298.0,86.7 302.0,91.5 306.0,96.8 310.0,102.5 314.0,108.6 318.0,114.9 322.0,121.5 326.0,128.2 330.0,135.0 334.0,141.8 338.0,148.5 342.0,155.1 346.0,161.4 350.0,167.5 354.0,173.2 358.0,178.5 362.0,183.3 366.0,187.6 370.0,191.3 374.0,194.4 378.0,196.8 382.0,198.6 386.0,199.6 390.0,200.0 570.0,200.0' fill='none' stroke='#0b4cff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><circle cx='270.0' cy='70.0' r='4' fill='#b00000'/><circle cx='310.0' cy='102.5' r='4' fill='#b00000'/><text x='262' y='58' font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111'>M</text><text x='322' y='96.5' font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111'>N</text><line x1='360' y1='135' x2='450' y2='135' stroke='#e11d48' stroke-width='3.5' marker-end='url(#a62)'/><text x='468' y='143' font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111'>v</text><line x1='468' y1='124' x2='481' y2='124' stroke='#111' stroke-width='1.5' /><path d='M477,121 L483,124 L477,127' fill='none' stroke='#111'/></svg>",
+      "options": [
+        { "id": "a", "text": "M và N đều chuyển động hướng lên." },
+        { "id": "b", "text": "M và N đều chuyển động hướng xuống." },
+        {
+          "id": "c",
+          "text": "M chuyển động hướng lên và N chuyển động hướng xuống."
+        },
+        {
+          "id": "d",
+          "text": "M chuyển động hướng xuống và N chuyển động hướng lên."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q63",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tất cả các sóng điện từ đều có cùng",
+      "options": [
+        { "id": "a", "text": "tốc độ khi truyền trong chân không." },
+        { "id": "b", "text": "tần số khi truyền trong môi trường chân không." },
+        {
+          "id": "c",
+          "text": "tốc độ khi truyền trong một môi trường nhất định."
+        },
+        {
+          "id": "d",
+          "text": "chu kì khi truyền trong một môi trường nhất định."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q64",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong một chu kỳ dao động điều hòa, giai đoạn mà vật chuyển động nhanh dần là giai đoạn vật đi từ:",
+      "options": [
+        { "id": "a", "text": "Từ vị trí cân bằng ra biên" },
+        {
+          "id": "b",
+          "text": "Từ vị trí cân bằng theo chiều dương ra vị trí có li độ $x = \\dfrac{A}{2}$"
+        },
+        { "id": "c", "text": "Từ vị trí biên dương sang biên âm" },
+        { "id": "d", "text": "Từ vị trí biên về vị trí cân bằng" }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q65",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khi đến các trạm dừng để đón hoặc trả khách, xe buýt chỉ tạm dừng mà không tắt máy. Hành khách ngồi trên xe nhận thấy thân xe bị “rung”. Dao động của thân xe khi đó là",
+      "options": [
+        { "id": "a", "text": "dao động duy trì." },
+        { "id": "b", "text": "dao động cưỡng bức." },
+        { "id": "c", "text": "dao động tự do." },
+        { "id": "d", "text": "dao động tắt dần." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q66",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trong chân không, các bức xạ có bước sóng tăng dần theo thứ tự đúng là",
+      "options": [
+        {
+          "id": "a",
+          "text": "ánh sáng nhìn thấy, tia tử ngoại, tia $X$, tia gamma, sóng vô tuyến và tia hồng ngoại."
+        },
+        {
+          "id": "b",
+          "text": "tia gamma, tia $X$, tia tử ngoại, ánh sáng nhìn thấy, tia hồng ngoại và sóng vô tuyến."
+        },
+        {
+          "id": "c",
+          "text": "sóng vô tuyến, tia hồng ngoại, ánh sáng nhìn thấy, tia tử ngoại, tia $X$ và tia gamma."
+        },
+        {
+          "id": "d",
+          "text": "tia hồng ngoại, ánh sáng nhìn thấy, tia tử ngoại, tia $X$, tia gamma và sóng vô tuyến."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q67",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hình vẽ dưới đây mô tả sóng truyền trên một lò xo. Nhận định nào sau đây là <b>đúng</b> về loại sóng truyền trên lò xo?",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 330' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='330' rx='12' fill='#ffffff'/><defs><marker id='a67' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#222'/></marker></defs><path d='M50,60 Q85,47 95,67 L81,75 L95,83 Q85,103 50,93 Z' fill='#f0c9a8' stroke='#222'/><line x1='45' y1='35' x2='90' y2='35' stroke='#222' stroke-width='1.8' marker-end='url(#a67)' marker-start='url(#a67)'/><polyline points='93.0,86.0 97.5,64.0 102.0,86.0 106.5,64.0 111.0,86.0 115.5,64.0 120.0,86.0 124.5,64.0 129.0,86.0 133.5,64.0 138.0,86.0 142.5,64.0 147.0,86.0 151.5,64.0 156.0,86.0 158.0,64.0 160.0,86.0 162.0,64.0 164.0,86.0 166.0,64.0 168.0,86.0 170.0,64.0 172.0,86.0 174.0,64.0 176.0,86.0 178.0,64.0 180.0,86.0 182.0,64.0 184.0,86.0 186.0,64.0 188.0,86.0 190.0,64.0 192.0,86.0 196.5,64.0 201.0,86.0 205.5,64.0 210.0,86.0 214.5,64.0 219.0,86.0 223.5,64.0 228.0,86.0 232.5,64.0 237.0,86.0 241.5,64.0 246.0,86.0 250.5,64.0 255.0,86.0 259.5,64.0 264.0,86.0 268.5,64.0 273.0,86.0 277.5,64.0 282.0,86.0 286.5,64.0 291.0,86.0 293.0,64.0 295.0,86.0 297.0,64.0 299.0,86.0 301.0,64.0 303.0,86.0 305.0,64.0 307.0,86.0 309.0,64.0 311.0,86.0 313.0,64.0 315.0,86.0 317.0,64.0 319.0,86.0 321.0,64.0 323.0,86.0 325.0,64.0 327.0,86.0 329.0,64.0 331.0,86.0 335.5,64.0 340.0,86.0 344.5,64.0 349.0,86.0 353.5,64.0 358.0,86.0 362.5,64.0 367.0,86.0 371.5,64.0 376.0,86.0 380.5,64.0 385.0,86.0 389.5,64.0 394.0,86.0 398.5,64.0 403.0,86.0 407.5,64.0 412.0,86.0 416.5,64.0 421.0,86.0 425.5,64.0 430.0,86.0 432.0,64.0 434.0,86.0 436.0,64.0 438.0,86.0 440.0,64.0 442.0,86.0 444.0,64.0 446.0,86.0 448.0,64.0 450.0,86.0 452.0,64.0 454.0,86.0 456.0,64.0 458.0,86.0 460.0,64.0 462.0,86.0 464.0,64.0 466.0,86.0 468.0,64.0 470.0,86.0 472.0,64.0 474.0,86.0 478.5,64.0 483.0,86.0 487.5,64.0 492.0,86.0 496.5,64.0 501.0,86.0 505.5,64.0 510.0,86.0 514.5,64.0 519.0,86.0 523.5,64.0 528.0,86.0 532.5,64.0 537.0,86.0 541.5,64.0 546.0,86.0 550.5,64.0 555.0,86.0 559.5,64.0 560.0,75.0' fill='none' stroke='#444' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'/><text x='330' y='115' font-family='Times New Roman, serif' font-size='20' text-anchor='middle' fill='#111'>Hình a</text><polyline points='95.0,220.0 98.0,212.3 101.0,204.8 104.0,197.6 107.0,190.9 110.0,184.6 113.0,179.1 116.0,174.4 119.0,170.6 122.0,167.7 125.0,165.8 128.0,165.0 131.0,165.3 134.0,166.6 137.0,169.0 140.0,172.4 143.0,176.7 146.0,181.8 149.0,187.7 152.0,194.2 155.0,201.2 158.0,208.6 161.0,216.2 164.0,223.8 167.0,231.4 170.0,238.8 173.0,245.8 176.0,252.3 179.0,258.2 182.0,263.3 185.0,267.6 188.0,271.0 191.0,273.4 194.0,274.7 197.0,275.0 200.0,274.2 203.0,272.3 206.0,269.4 209.0,265.6 212.0,260.9 215.0,255.4 218.0,249.1 221.0,242.4 224.0,235.2 227.0,227.7 230.0,220.0 233.0,212.3 236.0,204.8 239.0,197.6 242.0,190.9 245.0,184.6 248.0,179.1 251.0,174.4 254.0,170.6 257.0,167.7 260.0,165.8 263.0,165.0 266.0,165.3 269.0,166.6 272.0,169.0 275.0,172.4 278.0,176.7 281.0,181.8 284.0,187.7 287.0,194.2 290.0,201.2 293.0,208.6 296.0,216.2 299.0,223.8 302.0,231.4 305.0,238.8 308.0,245.8 311.0,252.3 314.0,258.2 317.0,263.3 320.0,267.6 323.0,271.0 326.0,273.4 329.0,274.7 332.0,275.0 335.0,274.2 338.0,272.3 341.0,269.4 344.0,265.6 347.0,260.9 350.0,255.4 353.0,249.1 356.0,242.4 359.0,235.2 362.0,227.7 365.0,220.0 368.0,212.3 371.0,204.8 374.0,197.6 377.0,190.9 380.0,184.6 383.0,179.1 386.0,174.4 389.0,170.6 392.0,167.7 395.0,165.8 398.0,165.0 401.0,165.3 404.0,166.6 407.0,169.0 410.0,172.4 413.0,176.7 416.0,181.8 419.0,187.7 422.0,194.2 425.0,201.2 428.0,208.6 431.0,216.2 434.0,223.8 437.0,231.4 440.0,238.8 443.0,245.8 446.0,252.3 449.0,258.2 452.0,263.3 455.0,267.6 458.0,271.0 461.0,273.4 464.0,274.7 467.0,275.0 470.0,274.2 473.0,272.3 476.0,269.4 479.0,265.6 482.0,260.9 485.0,255.4 488.0,249.1 491.0,242.4 494.0,235.2 497.0,227.7 500.0,220.0 503.0,212.3 506.0,204.8 509.0,197.6 512.0,190.9 515.0,184.6 518.0,179.1 521.0,174.4 524.0,170.6 527.0,167.7 530.0,165.8 533.0,165.0 536.0,165.3 539.0,166.6 542.0,169.0 545.0,172.4 548.0,176.7 551.0,181.8 554.0,187.7 557.0,194.2 560.0,201.2' fill='none' stroke='#777' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/><polyline points='95.0,220.0 98.0,212.3 101.0,204.8 104.0,197.6 107.0,190.9 110.0,184.6 113.0,179.1 116.0,174.4 119.0,170.6 122.0,167.7 125.0,165.8 128.0,165.0 131.0,165.3 134.0,166.6 137.0,169.0 140.0,172.4 143.0,176.7 146.0,181.8 149.0,187.7 152.0,194.2 155.0,201.2 158.0,208.6 161.0,216.2 164.0,223.8 167.0,231.4 170.0,238.8 173.0,245.8 176.0,252.3 179.0,258.2 182.0,263.3 185.0,267.6 188.0,271.0 191.0,273.4 194.0,274.7 197.0,275.0 200.0,274.2 203.0,272.3 206.0,269.4 209.0,265.6 212.0,260.9 215.0,255.4 218.0,249.1 221.0,242.4 224.0,235.2 227.0,227.7 230.0,220.0 233.0,212.3 236.0,204.8 239.0,197.6 242.0,190.9 245.0,184.6 248.0,179.1 251.0,174.4 254.0,170.6 257.0,167.7 260.0,165.8 263.0,165.0 266.0,165.3 269.0,166.6 272.0,169.0 275.0,172.4 278.0,176.7 281.0,181.8 284.0,187.7 287.0,194.2 290.0,201.2 293.0,208.6 296.0,216.2 299.0,223.8 302.0,231.4 305.0,238.8 308.0,245.8 311.0,252.3 314.0,258.2 317.0,263.3 320.0,267.6 323.0,271.0 326.0,273.4 329.0,274.7 332.0,275.0 335.0,274.2 338.0,272.3 341.0,269.4 344.0,265.6 347.0,260.9 350.0,255.4 353.0,249.1 356.0,242.4 359.0,235.2 362.0,227.7 365.0,220.0 368.0,212.3 371.0,204.8 374.0,197.6 377.0,190.9 380.0,184.6 383.0,179.1 386.0,174.4 389.0,170.6 392.0,167.7 395.0,165.8 398.0,165.0 401.0,165.3 404.0,166.6 407.0,169.0 410.0,172.4 413.0,176.7 416.0,181.8 419.0,187.7 422.0,194.2 425.0,201.2 428.0,208.6 431.0,216.2 434.0,223.8 437.0,231.4 440.0,238.8 443.0,245.8 446.0,252.3 449.0,258.2 452.0,263.3 455.0,267.6 458.0,271.0 461.0,273.4 464.0,274.7 467.0,275.0 470.0,274.2 473.0,272.3 476.0,269.4 479.0,265.6 482.0,260.9 485.0,255.4 488.0,249.1 491.0,242.4 494.0,235.2 497.0,227.7 500.0,220.0 503.0,212.3 506.0,204.8 509.0,197.6 512.0,190.9 515.0,184.6 518.0,179.1 521.0,174.4 524.0,170.6 527.0,167.7 530.0,165.8 533.0,165.0 536.0,165.3 539.0,166.6 542.0,169.0 545.0,172.4 548.0,176.7 551.0,181.8 554.0,187.7 557.0,194.2 560.0,201.2' fill='none' stroke='#333' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M50,205 Q85,192 95,212 L81,220 L95,228 Q85,248 50,238 Z' fill='#f0c9a8' stroke='#222'/><line x1='70' y1='165' x2='70' y2='275' stroke='#222' stroke-width='1.8' marker-end='url(#a67)' marker-start='url(#a67)'/><line x1='562' y1='45' x2='562' y2='295' stroke='#222' stroke-width='5' /><text x='330' y='310' font-family='Times New Roman, serif' font-size='20' text-anchor='middle' fill='#111'>Hình b</text></svg>",
+      "options": [
+        { "id": "a", "text": "Cả hai hình đều thể hiện sóng dọc." },
+        {
+          "id": "b",
+          "text": "Hình a thể hiện sóng ngang, Hình b thể hiện sóng dọc."
+        },
+        { "id": "c", "text": "Cả hai hình đều thể hiện sóng ngang." },
+        {
+          "id": "d",
+          "text": "Hình a thể hiện sóng dọc, Hình b thể hiện sóng ngang."
+        }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q68",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Chu kì dao động là",
+      "options": [
+        { "id": "a", "text": "số dao động toàn phần mà vật thực hiện được." },
+        {
+          "id": "b",
+          "text": "số dao động toàn phần mà vật thực hiện trong một giây."
+        },
+        {
+          "id": "c",
+          "text": "thời gian vật thực hiện một dao động toàn phần."
+        },
+        { "id": "d", "text": "thời gian chuyển động của vật." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q69",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Điều kiện để hai sóng cơ khi gặp nhau, giao thoa được với nhau là hai sóng phải xuất phát từ hai nguồn dao động cùng phương, cùng tần số và có độ lệch pha",
+      "options": [
+        { "id": "a", "text": "không đổi theo thời gian." },
+        { "id": "b", "text": "giảm đều theo thời gian." },
+        { "id": "c", "text": "tăng đều theo thời gian." },
+        { "id": "d", "text": "lúc đầu tăng dần, lúc sau giảm dần." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q70",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một vật dao động điều hòa có đồ thị động năng theo li độ $x$ như hình vẽ. Thế năng nhỏ nhất tại",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 340' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='520' height='340' rx='12' fill='#ffffff'/><defs><marker id='a70' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#222'/></marker></defs><line x1='80' y1='50.6' x2='80' y2='300' stroke='#d8d8d8' stroke-width='1' /><line x1='125' y1='50.6' x2='125' y2='300' stroke='#d8d8d8' stroke-width='1' /><line x1='170' y1='50.6' x2='170' y2='300' stroke='#d8d8d8' stroke-width='1' /><line x1='215' y1='50.6' x2='215' y2='300' stroke='#d8d8d8' stroke-width='1' /><line x1='260' y1='50.6' x2='260' y2='300' stroke='#d8d8d8' stroke-width='1' /><line x1='305' y1='50.6' x2='305' y2='300' stroke='#d8d8d8' stroke-width='1' /><line x1='350' y1='50.6' x2='350' y2='300' stroke='#d8d8d8' stroke-width='1' /><line x1='395' y1='50.6' x2='395' y2='300' stroke='#d8d8d8' stroke-width='1' /><line x1='440' y1='50.6' x2='440' y2='300' stroke='#d8d8d8' stroke-width='1' /><line x1='62' y1='242' x2='458' y2='242' stroke='#d8d8d8' stroke-width='1' /><line x1='62' y1='184' x2='458' y2='184' stroke='#d8d8d8' stroke-width='1' /><line x1='62' y1='126' x2='458' y2='126' stroke='#d8d8d8' stroke-width='1' /><line x1='62' y1='68' x2='458' y2='68' stroke='#d8d8d8' stroke-width='1' /><line x1='40' y1='300' x2='490' y2='300' stroke='#222' stroke-width='1.8' marker-end='url(#a70)'/><line x1='260' y1='300' x2='260' y2='35' stroke='#222' stroke-width='1.8' marker-end='url(#a70)'/><polyline points='80.0,300.0 84.5,288.5 89.0,277.4 93.5,266.5 98.0,255.9 102.5,245.6 107.0,235.6 111.5,225.9 116.0,216.5 120.5,207.3 125.0,198.5 129.5,189.9 134.0,181.7 138.5,173.7 143.0,166.0 147.5,158.6 152.0,151.5 156.5,144.7 161.0,138.2 165.5,131.9 170.0,126.0 174.5,120.3 179.0,115.0 183.5,109.9 188.0,105.1 192.5,100.6 197.0,96.4 201.5,92.5 206.0,88.9 210.5,85.5 215.0,82.5 219.5,79.7 224.0,77.3 228.5,75.1 233.0,73.2 237.5,71.6 242.0,70.3 246.5,69.3 251.0,68.6 255.5,68.1 260.0,68.0 264.5,68.1 269.0,68.6 273.5,69.3 278.0,70.3 282.5,71.6 287.0,73.2 291.5,75.1 296.0,77.3 300.5,79.7 305.0,82.5 309.5,85.5 314.0,88.9 318.5,92.5 323.0,96.4 327.5,100.6 332.0,105.1 336.5,109.9 341.0,115.0 345.5,120.3 350.0,126.0 354.5,131.9 359.0,138.2 363.5,144.7 368.0,151.5 372.5,158.6 377.0,166.0 381.5,173.7 386.0,181.7 390.5,189.9 395.0,198.5 399.5,207.3 404.0,216.5 408.5,225.9 413.0,235.6 417.5,245.6 422.0,255.9 426.5,266.5 431.0,277.4 435.5,288.5 440.0,300.0' fill='none' stroke='#0b4cff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><circle cx='104.1' cy='242.0' r='4' fill='#b00000'/><text x='78.1154' y='238' font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111'>M</text><circle cx='170.0' cy='126.0' r='4' fill='#b00000'/><text x='146' y='122' font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111'>N</text><circle cx='260.0' cy='68.0' r='4' fill='#b00000'/><text x='238' y='60' font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111'>P</text><circle cx='387.3' cy='184.0' r='4' fill='#b00000'/><text x='397.279' y='184' font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111'>Q</text><text x='260' y='26' font-family='Times New Roman, serif' font-size='20' text-anchor='middle' font-style='italic' font-weight='bold' fill='#111'>Động năng</text><text x='253' y='322' font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111'>O</text><text x='478' y='322' font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111'>x</text></svg>",
+      "options": [
+        { "id": "a", "text": "M." },
+        { "id": "b", "text": "Q." },
+        { "id": "c", "text": "P." },
+        { "id": "d", "text": "N" }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "vat-ly-on-tap-tracnghiem-mc-q71",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Gọi $i$ là khoảng vân, khoảng cách từ vân sáng thứ 2 đến vân tối thứ 2 là",
+      "options": [
+        { "id": "a", "text": "$0{,}5i$." },
+        { "id": "b", "text": "$4{,}5i$." },
+        { "id": "c", "text": "$1{,}5i$." },
+        { "id": "d", "text": "$4i$." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    }
+  ]
+}
