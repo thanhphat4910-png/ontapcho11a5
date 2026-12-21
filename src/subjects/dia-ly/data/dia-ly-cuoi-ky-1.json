@@ -1,0 +1,1070 @@
+{
+  "id": "dia-ly-cuoi-ky-1",
+  "title": "ÔN TẬP KIỂM TRA CUỐI HỌC KÌ I",
+  "duration": 45,
+  "questions": [
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q1",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hiệp ước nào sau đây đánh dấu sự thành lập chính thức của Liên minh châu Âu (EU) vào năm 1993?",
+      "options": [
+        { "id": "a", "text": "Hiệp ước Ma-xtrích." },
+        { "id": "b", "text": "Hiệp ước Li-xbon." },
+        { "id": "c", "text": "Hiệp ước Rô-ma." },
+        { "id": "d", "text": "Hiệp ước Am-xtéc-đam." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q2",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tính đến năm 2021, Liên minh châu Âu (EU) có bao nhiêu quốc gia thành viên?",
+      "options": [
+        { "id": "a", "text": "25." },
+        { "id": "b", "text": "26." },
+        { "id": "c", "text": "27." },
+        { "id": "d", "text": "28." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q3",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Trụ sở của Liên minh châu Âu (EU) hiện nay được đặt tại thành phố nào sau đây?",
+      "options": [
+        { "id": "a", "text": "Pa-ri (Pháp)." },
+        { "id": "b", "text": "Béc-lin (Đức)." },
+        { "id": "c", "text": "Brúc-xen (Bỉ)." },
+        { "id": "d", "text": "Am-xtéc-đam (Hà Lan)." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q4",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cơ quan quyền lực cao nhất của EU, gồm 27 nguyên thủ các nước thành viên là",
+      "options": [
+        { "id": "a", "text": "Hội đồng châu Âu." },
+        { "id": "b", "text": "Nghị viện châu Âu." },
+        { "id": "c", "text": "Uỷ ban châu Âu." },
+        { "id": "d", "text": "Hội đồng Liên minh châu Âu." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q5",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cơ quan điều hành, đại diện cho lợi ích chung của EU có nhiệm vụ đề xuất và giám sát thực hiện các dự luật là",
+      "options": [
+        { "id": "a", "text": "Hội đồng châu Âu." },
+        { "id": "b", "text": "Nghị viện châu Âu." },
+        { "id": "c", "text": "Uỷ ban châu Âu." },
+        { "id": "d", "text": "Toà án Công lí EU." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q6",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ba trụ cột của EU theo Hiệp ước Ma-xtrích (1993) bao gồm: Cộng đồng châu Âu, hợp tác về tư pháp và nội vụ, và",
+      "options": [
+        { "id": "a", "text": "chính sách đối ngoại và an ninh chung." },
+        { "id": "b", "text": "liên minh tiền tệ và thuế quan chung." },
+        { "id": "c", "text": "phát triển bền vững và chuyển đổi số." },
+        { "id": "d", "text": "thị trường nội địa và tự do đi lại." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q7",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Những quốc gia có vai trò sáng lập Liên minh châu Âu (EU) là",
+      "options": [
+        { "id": "a", "text": "I-ta-li-a, Pháp, Phần Lan, Đức, Thuỵ Điển." },
+        { "id": "b", "text": "Pháp, Đức, I-ta-li-a, Bỉ, Hà Lan, Lúc-xăm-bua." },
+        { "id": "c", "text": "Đức, Pháp, Tây Ban Nha, Bồ Đào Nha." },
+        { "id": "d", "text": "Đức, Anh, Pháp, Thuỵ Sĩ, Phần Lan, Bỉ." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q8",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hiệp ước nào sau đây được kí kết vào năm 2009 nhằm sửa đổi, bổ sung các hiệp ước trước đó để giúp EU hoạt động dân chủ và hiệu quả hơn?",
+      "options": [
+        { "id": "a", "text": "Hiệp ước Rô-ma." },
+        { "id": "b", "text": "Hiệp ước Ma-xtrích." },
+        { "id": "c", "text": "Hiệp ước Li-xbon." },
+        { "id": "d", "text": "Hiệp ước Am-xtéc-đam." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q9",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cơ quan nào của Liên minh châu Âu (EU) có vai trò chính là thông qua các đạo luật, chính sách và phối hợp hành động giữa các quốc gia thành viên?",
+      "options": [
+        { "id": "a", "text": "Hội đồng châu Âu." },
+        { "id": "b", "text": "Hội đồng Liên minh châu Âu." },
+        { "id": "c", "text": "Uỷ ban châu Âu." },
+        { "id": "d", "text": "Nghị viện châu Âu." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q10",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Bốn quyền tự do lưu thông của thị trường chung EU bao gồm: tự do di chuyển, tự do lưu thông dịch vụ, tự do lưu thông hàng hoá và",
+      "options": [
+        { "id": "a", "text": "tự do lưu thông tiền vốn." },
+        { "id": "b", "text": "tự do cư trú vô thời hạn." },
+        { "id": "c", "text": "tự do miễn giảm thuế quan." },
+        { "id": "d", "text": "tự do khai thác tài nguyên." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q11",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Mức độ cao nhất trong hợp tác khu vực của Liên minh châu Âu được thể hiện qua việc hình thành",
+      "options": [
+        { "id": "a", "text": "khu vực mậu dịch tự do." },
+        { "id": "b", "text": "liên minh thuế quan chung." },
+        { "id": "c", "text": "thị trường nội địa chung." },
+        { "id": "d", "text": "liên minh kinh tế và tiền tệ." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q12",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Lĩnh vực hợp tác công nghệ mũi nhọn trong chuyển đổi kĩ thuật số của EU hiện nay không bao gồm",
+      "options": [
+        { "id": "a", "text": "trí tuệ nhân tạo (AI)." },
+        { "id": "b", "text": "điện toán đám mây." },
+        { "id": "c", "text": "công nghệ lượng tử." },
+        { "id": "d", "text": "khai thác than đá." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q13",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đồng tiền chung của Liên minh châu Âu (Ơ-rô) được chính thức đưa vào sử dụng trong các giao dịch thanh toán từ năm nào sau đây?",
+      "options": [
+        { "id": "a", "text": "Năm 1993." },
+        { "id": "b", "text": "Năm 1995." },
+        { "id": "c", "text": "Năm 1999." },
+        { "id": "d", "text": "Năm 2004." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q14",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Quốc gia nào sau đây về mặt địa lí thuộc khu vực Tây Nam Á nhưng đã gia nhập EU từ năm 2004?",
+      "options": [
+        { "id": "a", "text": "Thổ Nhĩ Kỳ." },
+        { "id": "b", "text": "Cộng hoà Síp." },
+        { "id": "c", "text": "Man-ta." },
+        { "id": "d", "text": "I-xra-en." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q15",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Quốc gia nào sau đây đã chính thức rời khỏi Liên minh châu Âu (EU) vào tháng 1 – 2020?",
+      "options": [
+        { "id": "a", "text": "Na Uy." },
+        { "id": "b", "text": "Thuỵ Sĩ." },
+        { "id": "c", "text": "Anh." },
+        { "id": "d", "text": "Ai-len." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q16",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Từ ngày 1/1/2026, khu vực sử dụng đồng tiền chung Ơ-rô gồm bao nhiêu quốc gia thành viên EU?",
+      "options": [
+        { "id": "a", "text": "19." },
+        { "id": "b", "text": "21." },
+        { "id": "c", "text": "25." },
+        { "id": "d", "text": "27." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q17",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cơ quan nào của EU đại diện cho công dân EU và có nhiệm vụ lập pháp, giám sát hoạt động, quản lí tài chính?",
+      "options": [
+        { "id": "a", "text": "Hội đồng châu Âu." },
+        { "id": "b", "text": "Uỷ ban châu Âu." },
+        { "id": "c", "text": "Nghị viện châu Âu." },
+        { "id": "d", "text": "Ngân hàng Trung ương châu Âu." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q18",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Sản phẩm công nghiệp nào sau đây của EU chiếm tỉ trọng xuất khẩu cao nhất thế giới (69,3% thị phần toàn cầu năm 2021)?",
+      "options": [
+        { "id": "a", "text": "Dược phẩm." },
+        { "id": "b", "text": "Máy bay." },
+        { "id": "c", "text": "Ô tô." },
+        { "id": "d", "text": "Máy công cụ." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q19",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho bảng số liệu:<br><b>Số thành viên và số dân của EU, giai đoạn 2004 – 2021</b><br><table style='border-collapse:collapse; margin:10px auto; font-size:15px;' border='1' cellpadding='6' cellspacing='0'><tr><th style='padding:6px 10px; background:#f0f0f0;'>Năm</th><th style='padding:6px 10px; background:#f0f0f0;'>Số thành viên (quốc gia)</th><th style='padding:6px 10px; background:#f0f0f0;'>Số dân (triệu người)</th></tr><tr><td style='padding:6px 10px; text-align:center;'>2004</td><td style='padding:6px 10px; text-align:center;'>25</td><td style='padding:6px 10px; text-align:center;'>434,1</td></tr><tr><td style='padding:6px 10px; text-align:center;'>2007</td><td style='padding:6px 10px; text-align:center;'>27</td><td style='padding:6px 10px; text-align:center;'>438,5</td></tr><tr><td style='padding:6px 10px; text-align:center;'>2013</td><td style='padding:6px 10px; text-align:center;'>28</td><td style='padding:6px 10px; text-align:center;'>442,5</td></tr><tr><td style='padding:6px 10px; text-align:center;'>2021</td><td style='padding:6px 10px; text-align:center;'>27</td><td style='padding:6px 10px; text-align:center;'>447,1</td></tr></table><i>(Nguồn: Liên minh châu Âu và Ngân hàng Thế giới, 2022)</i><br>Theo bảng số liệu, để thể hiện số thành viên và số dân của EU qua các năm, dạng biểu đồ nào thích hợp nhất?",
+      "options": [
+        { "id": "a", "text": "Đường." },
+        { "id": "b", "text": "Miền." },
+        { "id": "c", "text": "Kết hợp." },
+        { "id": "d", "text": "Cột chồng." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q20",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho bảng số liệu:<br><b>Quy mô GDP, đầu tư ra nước ngoài và số dân của EU và thế giới năm 2025</b><br><table style='border-collapse:collapse; margin:10px auto; font-size:15px;' border='1' cellpadding='6' cellspacing='0'><tr><th style='padding:6px 10px; background:#f0f0f0;'>Chỉ tiêu</th><th style='padding:6px 10px; background:#f0f0f0;'>EU</th><th style='padding:6px 10px; background:#f0f0f0;'>Thế giới</th></tr><tr><td style='padding:6px 10px;'>GDP theo giá hiện hành (tỉ USD)</td><td style='padding:6px 10px; text-align:center;'>21 298,0</td><td style='padding:6px 10px; text-align:center;'>118 485,0</td></tr><tr><td style='padding:6px 10px;'>Đầu tư ra nước ngoài (tỉ USD)</td><td style='padding:6px 10px; text-align:center;'>415,2</td><td style='padding:6px 10px; text-align:center;'>1 620,0</td></tr><tr><td style='padding:6px 10px;'>Số dân (triệu người)</td><td style='padding:6px 10px; text-align:center;'>450,4</td><td style='padding:6px 10px; text-align:center;'>8 160,0</td></tr></table><i>(Nguồn: IMF, UNCTAD và Liên hợp quốc, 2026)</i><br>Căn cứ vào bảng số liệu trên, nhận xét nào sau đây đúng về vị thế kinh tế của EU năm 2025?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tỉ lệ đầu tư ra nước ngoài trên GDP của EU thấp hơn mức trung bình toàn thế giới."
+        },
+        {
+          "id": "b",
+          "text": "Giá trị đầu tư ra nước ngoài bình quân đầu người của EU thấp hơn 4 lần thế giới."
+        },
+        {
+          "id": "c",
+          "text": "GDP bình quân đầu người của EU cao gấp hơn 3,2 lần mức trung bình của thế giới."
+        },
+        {
+          "id": "d",
+          "text": "EU chỉ chiếm 5,5% dân số thế giới nên đóng góp dưới 15% tổng GDP toàn cầu."
+        }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q21",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho bảng số liệu:<br><b>Trị giá xuất khẩu của EU và thế giới ở một số mặt hàng công nghiệp năm 2021</b><br><i>(Đơn vị: tỉ USD)</i><br><table style='border-collapse:collapse; margin:10px auto; font-size:15px;' border='1' cellpadding='6' cellspacing='0'><tr><th style='padding:6px 10px; background:#f0f0f0;'>Mặt hàng</th><th style='padding:6px 10px; background:#f0f0f0;'>EU</th><th style='padding:6px 10px; background:#f0f0f0;'>Thế giới</th></tr><tr><td style='padding:6px 10px;'>Máy bay</td><td style='padding:6px 10px; text-align:center;'>109,5</td><td style='padding:6px 10px; text-align:center;'>158,0</td></tr><tr><td style='padding:6px 10px;'>Dược phẩm</td><td style='padding:6px 10px; text-align:center;'>228,4</td><td style='padding:6px 10px; text-align:center;'>363,1</td></tr><tr><td style='padding:6px 10px;'>Máy công cụ</td><td style='padding:6px 10px; text-align:center;'>31,4</td><td style='padding:6px 10px; text-align:center;'>57,0</td></tr><tr><td style='padding:6px 10px;'>Ô tô</td><td style='padding:6px 10px; text-align:center;'>198,8</td><td style='padding:6px 10px; text-align:center;'>400,0</td></tr></table><i>(Nguồn: Tổ chức Thương mại Thế giới – WTO, 2022)</i><br>Căn cứ vào bảng số liệu trên, nhận xét nào sau đây đúng về hoạt động xuất khẩu các mặt hàng công nghiệp của EU năm 2021?",
+      "options": [
+        {
+          "id": "a",
+          "text": "EU chiếm hơn 65% tổng trị giá xuất khẩu dược phẩm của toàn thế giới."
+        },
+        {
+          "id": "b",
+          "text": "Tổng trị giá xuất khẩu bốn mặt hàng trên của EU đạt trên 580 tỉ USD."
+        },
+        {
+          "id": "c",
+          "text": "Tỉ trọng xuất khẩu máy bay của EU trong thế giới cao hơn tỉ trọng xuất khẩu ô tô gần 20%."
+        },
+        {
+          "id": "d",
+          "text": "Trong bốn mặt hàng trên, trị giá xuất khẩu máy công cụ của EU chiếm tỉ trọng thấp nhất so với thế giới."
+        }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q22",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho bảng số liệu:<br><b>Quy mô của Liên minh châu Âu (EU) giai đoạn 1993 – 2021</b><br><table style='border-collapse:collapse; margin:10px auto; font-size:15px;' border='1' cellpadding='6' cellspacing='0'><tr><th style='padding:6px 10px; background:#f0f0f0;'>Năm</th><th style='padding:6px 10px; background:#f0f0f0;'>Số thành viên (quốc gia)</th><th style='padding:6px 10px; background:#f0f0f0;'>Số dân (triệu người)</th><th style='padding:6px 10px; background:#f0f0f0;'>GDP (tỉ USD)</th></tr><tr><td style='padding:6px 10px; text-align:center;'>1993</td><td style='padding:6px 10px; text-align:center;'>12</td><td style='padding:6px 10px; text-align:center;'>424,3</td><td style='padding:6px 10px; text-align:center;'>7 500,0</td></tr><tr><td style='padding:6px 10px; text-align:center;'>2013</td><td style='padding:6px 10px; text-align:center;'>28</td><td style='padding:6px 10px; text-align:center;'>442,5</td><td style='padding:6px 10px; text-align:center;'>15 300,0</td></tr><tr><td style='padding:6px 10px; text-align:center;'>2021</td><td style='padding:6px 10px; text-align:center;'>27</td><td style='padding:6px 10px; text-align:center;'>447,1</td><td style='padding:6px 10px; text-align:center;'>17 200,0</td></tr></table><i>(Nguồn: Liên minh châu Âu và Ngân hàng Thế giới, 2022)</i><br>Căn cứ vào bảng số liệu trên, nhận xét nào sau đây đúng về sự phát triển của Liên minh châu Âu (EU) giai đoạn 1993 – 2021?",
+      "options": [
+        {
+          "id": "a",
+          "text": "GDP bình quân đầu người của EU năm 2021 tăng gấp hơn 3 lần so với năm 1993."
+        },
+        {
+          "id": "b",
+          "text": "Giai đoạn 2013 – 2021, số thành viên giảm nhưng GDP bình quân đầu người của EU vẫn tăng thêm hơn 3 800 USD/người."
+        },
+        {
+          "id": "c",
+          "text": "Quy mô GDP bình quân trên mỗi quốc gia thành viên năm 2021 tăng thêm 60,9 tỉ USD so với năm 2013."
+        },
+        {
+          "id": "d",
+          "text": "Giai đoạn 1993 – 2021, số thành viên tăng nhanh hơn nhiều so với tốc độ tăng quy mô GDP."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q23",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho bảng số liệu:<br><b>Tổng diện tích tự nhiên và diện tích rừng của một số quốc gia Đông Nam Á năm 2025</b><br><i>(Đơn vị: nghìn km²)</i><br><table style='border-collapse:collapse; margin:10px auto; font-size:15px;' border='1' cellpadding='6' cellspacing='0'><tr><th style='padding:6px 10px; background:#f0f0f0;'>Quốc gia</th><th style='padding:6px 10px; background:#f0f0f0;'>Lào</th><th style='padding:6px 10px; background:#f0f0f0;'>Ma-lai-xi-a</th><th style='padding:6px 10px; background:#f0f0f0;'>Thái Lan</th><th style='padding:6px 10px; background:#f0f0f0;'>Việt Nam</th></tr><tr><td style='padding:6px 10px;'>Tổng diện tích tự nhiên</td><td style='padding:6px 10px; text-align:center;'>236,8</td><td style='padding:6px 10px; text-align:center;'>330,3</td><td style='padding:6px 10px; text-align:center;'>513,1</td><td style='padding:6px 10px; text-align:center;'>331,3</td></tr><tr><td style='padding:6px 10px;'>Diện tích rừng</td><td style='padding:6px 10px; text-align:center;'>165,8</td><td style='padding:6px 10px; text-align:center;'>191,2</td><td style='padding:6px 10px; text-align:center;'>198,5</td><td style='padding:6px 10px; text-align:center;'>148,7</td></tr></table><i>(Nguồn: FAO và ASEANstats, 2026)</i><br>Căn cứ vào bảng số liệu trên, nhận xét nào sau đây đúng về tài nguyên rừng của các quốc gia năm 2025?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tỉ lệ che phủ rừng của Lào cao hơn Thái Lan trên 31%."
+        },
+        {
+          "id": "b",
+          "text": "Việt Nam có diện tích rừng nhỏ nhất nên tỉ lệ che phủ rừng thấp nhất."
+        },
+        {
+          "id": "c",
+          "text": "Diện tích không có rừng của Ma-lai-xi-a lớn hơn của Việt Nam."
+        },
+        {
+          "id": "d",
+          "text": "Tỉ lệ che phủ rừng trung bình của cả bốn quốc gia đạt trên 52%."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q24",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Giải pháp chủ yếu nào sau đây giúp các quốc gia Đông Nam Á lục địa khắc phục tình trạng thiếu nước sản xuất vào mùa khô và lũ lụt vào mùa mưa?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Xây dựng hệ thống hồ chứa thuỷ lợi, trồng và bảo vệ rừng đầu nguồn."
+        },
+        {
+          "id": "b",
+          "text": "Chuyển đổi toàn bộ diện tích trồng lúa nước sang trồng cây công nghiệp."
+        },
+        {
+          "id": "c",
+          "text": "Khai thác tối đa nguồn nước ngầm ở các đồng bằng châu thổ ven biển."
+        },
+        {
+          "id": "d",
+          "text": "Hạn chế phát triển giao thông đường sông và thuỷ điện ở vùng trung du."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q25",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Vì sao việc khai thác và sử dụng tài nguyên biển ở Đông Nam Á hiện nay phải gắn liền với bảo vệ môi trường và an ninh quốc phòng?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vùng biển có nhiều đảo, quần đảo đan xen và hệ sinh thái biển dễ bị tổn thương."
+        },
+        {
+          "id": "b",
+          "text": "Toàn bộ vùng biển Đông Nam Á không có tiềm năng về dầu khí và hải sản."
+        },
+        {
+          "id": "c",
+          "text": "Tất cả các quốc gia đều có đường bờ biển kéo dài qua nhiều vĩ độ."
+        },
+        {
+          "id": "d",
+          "text": "Hoạt động vận tải biển quốc tế qua khu vực đang ngày càng suy giảm mạnh."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q26",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Giải pháp chủ yếu nào sau đây giúp các quốc gia Đông Nam Á hải đảo giảm thiểu thiệt hại do động đất, sóng thần và bão nhiệt đới gây ra?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Xây dựng hệ thống cảnh báo sớm thiên tai, quy hoạch dân cư an toàn và trồng rừng ngập mặn ven biển."
+        },
+        {
+          "id": "b",
+          "text": "Di chuyển toàn bộ các khu công nghiệp và đô thị lớn từ vùng ven biển vào sâu trong nội địa."
+        },
+        {
+          "id": "c",
+          "text": "Ngừng khai thác tất cả các hoạt động kinh tế biển và đánh bắt hải sản xa bờ quanh năm."
+        },
+        {
+          "id": "d",
+          "text": "Chuyển đổi toàn bộ diện tích đất trồng lúa ven biển sang phát triển du lịch nghỉ dưỡng."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q27",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Quy mô dân số và tỉ lệ dân thành thị của một số quốc gia Đông Nam Á, năm 2024. Căn cứ vào biểu đồ, nhận xét nào sau đây đúng về tình hình dân số và đô thị hoá của các quốc gia năm 2024?",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><defs><marker id='c1a' markerWidth='10' markerHeight='10' refX='8' refY='4' orient='auto'><path d='M0 0L9 4L0 8Z' fill='#222'/></marker></defs><g font-family='Times New Roman, serif'><line x1='70' y1='320' x2='535' y2='320' stroke='#222' stroke-width='1.5'/><line x1='70' y1='320' x2='70' y2='45' stroke='#222' stroke-width='1.5' marker-end='url(#c1a)'/><text x='30' y='28' text-anchor='start' font-size='18' fill='#111' font-weight='bold'>Triệu người</text><line x1='65' y1='320' x2='70' y2='320' stroke='#222' stroke-width='1.5'/><text x='60' y='326' text-anchor='end' font-size='18' fill='#111'>0</text><line x1='65' y1='276' x2='70' y2='276' stroke='#222' stroke-width='1.5'/><text x='60' y='282' text-anchor='end' font-size='18' fill='#111'>20</text><line x1='65' y1='232' x2='70' y2='232' stroke='#222' stroke-width='1.5'/><text x='60' y='238' text-anchor='end' font-size='18' fill='#111'>40</text><line x1='65' y1='188' x2='70' y2='188' stroke='#222' stroke-width='1.5'/><text x='60' y='194' text-anchor='end' font-size='18' fill='#111'>60</text><line x1='65' y1='144' x2='70' y2='144' stroke='#222' stroke-width='1.5'/><text x='60' y='150' text-anchor='end' font-size='18' fill='#111'>80</text><line x1='65' y1='100' x2='70' y2='100' stroke='#222' stroke-width='1.5'/><text x='60' y='106' text-anchor='end' font-size='18' fill='#111'>100</text><line x1='65' y1='56' x2='70' y2='56' stroke='#222' stroke-width='1.5'/><text x='60' y='62' text-anchor='end' font-size='18' fill='#111'>120</text><line x1='530' y1='320' x2='530' y2='45' stroke='#222' stroke-width='1.5' marker-end='url(#c1a)'/><text x='570' y='28' text-anchor='end' font-size='18' fill='#111' font-weight='bold'>%</text><line x1='530' y1='320' x2='535' y2='320' stroke='#222' stroke-width='1.5'/><text x='542' y='326' text-anchor='start' font-size='18' fill='#111'>0</text><line x1='530' y1='232' x2='535' y2='232' stroke='#222' stroke-width='1.5'/><text x='542' y='238' text-anchor='start' font-size='18' fill='#111'>30</text><line x1='530' y1='144' x2='535' y2='144' stroke='#222' stroke-width='1.5'/><text x='542' y='150' text-anchor='start' font-size='18' fill='#111'>60</text><line x1='530' y1='56' x2='535' y2='56' stroke='#222' stroke-width='1.5'/><text x='542' y='62' text-anchor='start' font-size='18' fill='#111'>90</text><text x='590' y='342' text-anchor='end' font-size='17' fill='#111' font-weight='bold'>Quốc gia</text><path d='M110 320V193.5H155V320Z' fill='#1a2ecb' stroke='#222'/><text x='132' y='186' text-anchor='middle' font-size='18' fill='#111'>57,5</text><path d='M155 320V229.1H200V320Z' fill='#e11d48' stroke='#222'/><text x='177' y='222' text-anchor='middle' font-size='18' fill='#111'>31</text><text x='155' y='342' text-anchor='middle' font-size='18' fill='#111'>Mi-an-ma</text><path d='M250 320V162.3H295V320Z' fill='#1a2ecb' stroke='#222'/><text x='272' y='155' text-anchor='middle' font-size='18' fill='#111'>71,7</text><path d='M295 320V160.7H340V320Z' fill='#e11d48' stroke='#222'/><text x='317' y='154' text-anchor='middle' font-size='18' fill='#111'>54,3</text><text x='295' y='342' text-anchor='middle' font-size='18' fill='#111'>Thái Lan</text><path d='M390 320V68.3H435V320Z' fill='#1a2ecb' stroke='#222'/><text x='412' y='61' text-anchor='middle' font-size='18' fill='#111'>114,4</text><path d='M435 320V161.6H480V320Z' fill='#e11d48' stroke='#222'/><text x='457' y='155' text-anchor='middle' font-size='18' fill='#111'>54</text><text x='435' y='342' text-anchor='middle' font-size='18' fill='#111'>Phi-lip-pin</text><path d='M150 366h14v14h-14Z' fill='#1a2ecb'/><text x='172' y='379' text-anchor='start' font-size='18' fill='#111'>Số dân</text><path d='M360 366h14v14h-14Z' fill='#e11d48'/><text x='382' y='379' text-anchor='start' font-size='18' fill='#111'>Tỉ lệ dân thành thị</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Số dân thành thị của Thái Lan nhiều hơn số dân thành thị của Phi-lip-pin."
+        },
+        {
+          "id": "b",
+          "text": "Số dân thành thị của Phi-lip-pin nhiều hơn số dân nông thôn của Thái Lan trên 23 triệu người."
+        },
+        {
+          "id": "c",
+          "text": "Trong ba quốc gia trên, Mi-an-ma có số dân nông thôn ít nhất."
+        },
+        {
+          "id": "d",
+          "text": "Tỉ lệ dân thành thị trung bình của cả ba quốc gia trên đạt dưới 45%."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q28",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Diện tích và dân số của một số quốc gia Đông Nam Á, năm 2024. Căn cứ vào biểu đồ, nhận xét nào sau đây đúng về diện tích và dân số của các quốc gia năm 2024?",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><defs><marker id='c2a' markerWidth='10' markerHeight='10' refX='8' refY='4' orient='auto'><path d='M0 0L9 4L0 8Z' fill='#222'/></marker></defs><g font-family='Times New Roman, serif'><line x1='70' y1='320' x2='535' y2='320' stroke='#222' stroke-width='1.5'/><line x1='70' y1='320' x2='70' y2='45' stroke='#222' stroke-width='1.5' marker-end='url(#c2a)'/><text x='30' y='28' text-anchor='start' font-size='18' fill='#111' font-weight='bold'>Nghìn km<tspan font-size='12' dy='-6'>2</tspan></text><line x1='65' y1='320' x2='70' y2='320' stroke='#222' stroke-width='1.5'/><text x='60' y='326' text-anchor='end' font-size='18' fill='#111'>0</text><line x1='65' y1='260' x2='70' y2='260' stroke='#222' stroke-width='1.5'/><text x='60' y='266' text-anchor='end' font-size='18' fill='#111'>100</text><line x1='65' y1='200' x2='70' y2='200' stroke='#222' stroke-width='1.5'/><text x='60' y='206' text-anchor='end' font-size='18' fill='#111'>200</text><line x1='65' y1='140' x2='70' y2='140' stroke='#222' stroke-width='1.5'/><text x='60' y='146' text-anchor='end' font-size='18' fill='#111'>300</text><line x1='65' y1='80' x2='70' y2='80' stroke='#222' stroke-width='1.5'/><text x='60' y='86' text-anchor='end' font-size='18' fill='#111'>400</text><line x1='530' y1='320' x2='530' y2='45' stroke='#222' stroke-width='1.5' marker-end='url(#c2a)'/><text x='570' y='28' text-anchor='end' font-size='18' fill='#111' font-weight='bold'>Triệu người</text><line x1='530' y1='320' x2='535' y2='320' stroke='#222' stroke-width='1.5'/><text x='542' y='326' text-anchor='start' font-size='18' fill='#111'>0</text><line x1='530' y1='276' x2='535' y2='276' stroke='#222' stroke-width='1.5'/><text x='542' y='282' text-anchor='start' font-size='18' fill='#111'>20</text><line x1='530' y1='232' x2='535' y2='232' stroke='#222' stroke-width='1.5'/><text x='542' y='238' text-anchor='start' font-size='18' fill='#111'>40</text><line x1='530' y1='188' x2='535' y2='188' stroke='#222' stroke-width='1.5'/><text x='542' y='194' text-anchor='start' font-size='18' fill='#111'>60</text><line x1='530' y1='144' x2='535' y2='144' stroke='#222' stroke-width='1.5'/><text x='542' y='150' text-anchor='start' font-size='18' fill='#111'>80</text><line x1='530' y1='100' x2='535' y2='100' stroke='#222' stroke-width='1.5'/><text x='542' y='106' text-anchor='start' font-size='18' fill='#111'>100</text><line x1='530' y1='56' x2='535' y2='56' stroke='#222' stroke-width='1.5'/><text x='542' y='62' text-anchor='start' font-size='18' fill='#111'>120</text><text x='590' y='342' text-anchor='end' font-size='17' fill='#111' font-weight='bold'>Quốc gia</text><path d='M110 320V214.1H155V320Z' fill='#1a2ecb' stroke='#222'/><text x='132' y='207' text-anchor='middle' font-size='18' fill='#111'>176.5</text><path d='M155 320V283.5H200V320Z' fill='#e11d48' stroke='#222'/><text x='177' y='276' text-anchor='middle' font-size='18' fill='#111'>16.6</text><text x='155' y='342' text-anchor='middle' font-size='18' fill='#111'>Cam-pu-chia</text><path d='M250 320V122.8H295V320Z' fill='#1a2ecb' stroke='#222'/><text x='272' y='116' text-anchor='middle' font-size='18' fill='#111'>328.6</text><path d='M295 320V244.8H340V320Z' fill='#e11d48' stroke='#222'/><text x='317' y='238' text-anchor='middle' font-size='18' fill='#111'>34.2</text><text x='295' y='342' text-anchor='middle' font-size='18' fill='#111'>Ma-lai-xi-a</text><path d='M390 320V141.1H435V320Z' fill='#1a2ecb' stroke='#222'/><text x='412' y='134' text-anchor='middle' font-size='18' fill='#111'>298.2</text><path d='M435 320V68.3H480V320Z' fill='#e11d48' stroke='#222'/><text x='457' y='61' text-anchor='middle' font-size='18' fill='#111'>114.4</text><text x='435' y='342' text-anchor='middle' font-size='18' fill='#111'>Phi-lip-pin</text><path d='M150 366h14v14h-14Z' fill='#1a2ecb'/><text x='172' y='379' text-anchor='start' font-size='18' fill='#111'>Diện tích</text><path d='M360 366h14v14h-14Z' fill='#e11d48'/><text x='382' y='379' text-anchor='start' font-size='18' fill='#111'>Dân số</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mật độ dân số của Phi-lip-pin cao gấp hơn 3,5 lần mật độ dân số của Cam-pu-chia."
+        },
+        {
+          "id": "b",
+          "text": "Trong ba quốc gia trên, Ma-lai-xi-a chiếm tỉ trọng lớn nhất về diện tích nhưng chiếm tỉ trọng nhỏ nhất về số dân."
+        },
+        {
+          "id": "c",
+          "text": "Mật độ dân số của Ma-lai-xi-a cao hơn mật độ dân số của Cam-pu-chia trên 20 người/km²."
+        },
+        {
+          "id": "d",
+          "text": "Mật độ dân số trung bình của cả ba quốc gia trên đạt trên 205 người/km²."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q29",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cây công nghiệp nhiệt đới nào sau đây được trồng nhiều ở In-đô-nê-xi-a và Ma-lai-xi-a, đưa hai nước này trở thành những nhà xuất khẩu hàng đầu thế giới?",
+      "options": [
+        { "id": "a", "text": "Cọ dầu." },
+        { "id": "b", "text": "Chè." },
+        { "id": "c", "text": "Bông." },
+        { "id": "d", "text": "Đậu tương." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q30",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Quốc gia nào ở Đông Nam Á có trình độ phát triển kinh tế cao nhất khu vực (thuộc nhóm nước phát triển)?",
+      "options": [
+        { "id": "a", "text": "Xin-ga-po." },
+        { "id": "b", "text": "Thái Lan." },
+        { "id": "c", "text": "Ma-lai-xi-a." },
+        { "id": "d", "text": "Bru-nây." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q31",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đối tác thương mại lớn nhất của khu vực Đông Nam Á là",
+      "options": [
+        { "id": "a", "text": "Nga." },
+        { "id": "b", "text": "Trung Quốc." },
+        { "id": "c", "text": "Ấn Độ." },
+        { "id": "d", "text": "Ô-xtrây-li-a." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q32",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hai quốc gia xuất khẩu lúa gạo hàng đầu ở Đông Nam Á và trên thế giới là",
+      "options": [
+        { "id": "a", "text": "Thái Lan và Việt Nam." },
+        { "id": "b", "text": "In-đô-nê-xi-a và Phi-líp-pin." },
+        { "id": "c", "text": "Ma-lai-xi-a và Mi-an-ma." },
+        { "id": "d", "text": "Cam-pu-chia và Lào." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q33",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cảng biển nhộn nhịp bậc nhất thế giới ở Đông Nam Á là",
+      "options": [
+        { "id": "a", "text": "Hải Phòng." },
+        { "id": "b", "text": "Y-an-gun." },
+        { "id": "c", "text": "Băng Cốc." },
+        { "id": "d", "text": "Xin-ga-po." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q34",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tuyến đường bộ kết nối Việt Nam, Lào, Thái Lan, Mi-an-ma là",
+      "options": [
+        { "id": "a", "text": "hành lang Đông – Tây." },
+        { "id": "b", "text": "đường Hồ Chí Minh." },
+        { "id": "c", "text": "đường cao tốc Côn Minh – Hà Nội." },
+        { "id": "d", "text": "đường cao tốc Bắc – Nam." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q35",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Ngành thuỷ sản của Đông Nam Á phát triển mạnh nhờ lợi thế chủ yếu nào sau đây?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Giáp biển rộng, nhiều ngư trường lớn và mạng lưới sông ngòi dày đặc."
+        },
+        {
+          "id": "b",
+          "text": "Hệ thống tàu đánh bắt xa bờ hiện đại nhất thế giới."
+        },
+        {
+          "id": "c",
+          "text": "Khí hậu ôn đới mát mẻ quanh năm, ít chịu ảnh hưởng của bão."
+        },
+        {
+          "id": "d",
+          "text": "Thị trường tiêu thụ nội địa có mức thu nhập cao nhất châu Á."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q36",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Công nghiệp khai khoáng của Đông Nam Á phát triển dựa trên các loại khoáng sản chủ yếu nào?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dầu mỏ, khí tự nhiên, than đá, thiếc, sắt, đồng."
+        },
+        { "id": "b", "text": "Kim cương, vàng, bạch kim, u-ra-ni-um, bô-xít." },
+        { "id": "c", "text": "A-pa-tít, đá quý, ni-ken, crôm, man-gan." },
+        {
+          "id": "d",
+          "text": "Phốt-pho-rít, kali, muối mỏ, đá vôi, cát thuỷ tinh."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q37",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Các ngành công nghiệp sản xuất hàng tiêu dùng và chế biến thực phẩm của Đông Nam Á phát triển mạnh chủ yếu nhờ",
+      "options": [
+        {
+          "id": "a",
+          "text": "nguồn lao động dồi dào, nguyên liệu tại chỗ phong phú và thị trường rộng."
+        },
+        {
+          "id": "b",
+          "text": "trình độ tự động hoá đạt mức tuyệt đối ở tất cả các quốc gia."
+        },
+        {
+          "id": "c",
+          "text": "nguồn vốn đầu tư nội địa rất lớn và công nghệ nguồn hiện đại."
+        },
+        {
+          "id": "d",
+          "text": "không phải cạnh tranh với hàng hoá nhập khẩu từ bên ngoài."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q38",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Đặc điểm nào sau đây đúng với ngành chăn nuôi ở khu vực Đông Nam Á hiện nay?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Đã trở thành ngành sản xuất chính, chiếm tỉ trọng lớn nhất trong nông nghiệp."
+        },
+        {
+          "id": "b",
+          "text": "Đang phát triển theo hướng sản xuất hàng hoá, quy mô trang trại công nghiệp."
+        },
+        {
+          "id": "c",
+          "text": "Chỉ tập trung phát triển chăn nuôi gia súc lớn ở các vùng đồng bằng châu thổ."
+        },
+        {
+          "id": "d",
+          "text": "Hoàn toàn không chịu ảnh hưởng bởi dịch bệnh và biến động thị trường."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q39",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Lĩnh vực dịch vụ nào đóng vai trò ngày càng quan trọng, thúc đẩy quá trình hội nhập kinh tế quốc tế của Đông Nam Á?",
+      "options": [
+        { "id": "a", "text": "Ngoại thương và giao thông vận tải." },
+        { "id": "b", "text": "Bưu chính viễn thông nội địa." },
+        { "id": "c", "text": "Dịch vụ công cộng và hành chính." },
+        { "id": "d", "text": "Ngân hàng bán lẻ tại nông thôn." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q40",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Các trung tâm tài chính, ngân hàng hàng đầu ở khu vực Đông Nam Á là",
+      "options": [
+        {
+          "id": "a",
+          "text": "Xin-ga-po, Băng Cốc, Cu-a-la Lăm-pơ, Gia-các-ta."
+        },
+        { "id": "b", "text": "Viêng Chăn, Phnôm Pênh, Y-an-gun, Đi-li." },
+        {
+          "id": "c",
+          "text": "Ma-ni-la, Hà Nội, Ban-đa Xê-ri Bê-ga-oan, Viêng Chăn."
+        },
+        {
+          "id": "d",
+          "text": "Thành phố Hồ Chí Minh, Phnôm Pênh, Y-an-gun, Ma-ni-la."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q41",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Quốc gia nào có ngành du lịch phát triển hàng đầu trong khu vực Đông Nam Á?",
+      "options": [
+        { "id": "a", "text": "Thái Lan." },
+        { "id": "b", "text": "Lào." },
+        { "id": "c", "text": "Mi-an-ma." },
+        { "id": "d", "text": "Bru-nây." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q42",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Hàng xuất khẩu chủ lực của nhiều nước Đông Nam Á hiện nay gồm",
+      "options": [
+        {
+          "id": "a",
+          "text": "nông sản nhiệt đới, khoáng sản, hàng dệt may, giày dép, sản phẩm điện tử."
+        },
+        {
+          "id": "b",
+          "text": "máy bay dân dụng, tàu vũ trụ, thiết bị y tế chính xác, dược phẩm."
+        },
+        {
+          "id": "c",
+          "text": "lúa mì, thịt bò, sữa, sản phẩm từ gỗ ôn đới, hoá chất cơ bản."
+        },
+        {
+          "id": "d",
+          "text": "máy công cụ hạng nặng, rô-bốt công nghiệp, phần mềm trí tuệ nhân tạo."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q43",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Quốc gia có trữ lượng dầu mỏ và khí tự nhiên lớn, đóng vai trò trụ cột của nền kinh tế là",
+      "options": [
+        { "id": "a", "text": "Bru-nây." },
+        { "id": "b", "text": "Cam-pu-chia." },
+        { "id": "c", "text": "Lào." },
+        { "id": "d", "text": "Phi-líp-pin." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q44",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho bảng số liệu:<br><b>Trị giá xuất, nhập khẩu hàng hoá và dịch vụ của khu vực Đông Nam Á</b><br><i>(Đơn vị: tỉ USD)</i><br><table style='border-collapse:collapse; margin:10px auto; font-size:15px;' border='1' cellpadding='6' cellspacing='0'><tr><th style='padding:6px 10px; background:#f0f0f0;'>Năm</th><th style='padding:6px 10px; background:#f0f0f0;'>2010</th><th style='padding:6px 10px; background:#f0f0f0;'>2015</th><th style='padding:6px 10px; background:#f0f0f0;'>2020</th></tr><tr><td style='padding:6px 10px;'>Xuất khẩu</td><td style='padding:6px 10px; text-align:center;'>1 244,9</td><td style='padding:6px 10px; text-align:center;'>1 506,0</td><td style='padding:6px 10px; text-align:center;'>1 676,3</td></tr><tr><td style='padding:6px 10px;'>Nhập khẩu</td><td style='padding:6px 10px; text-align:center;'>1 119,4</td><td style='padding:6px 10px; text-align:center;'>1 381,5</td><td style='padding:6px 10px; text-align:center;'>1 526,6</td></tr></table><i>(Nguồn: Ngân hàng Thế giới, 2022)</i><br>Theo bảng số liệu, để thể hiện trị giá xuất khẩu, nhập khẩu và cán cân xuất nhập khẩu của Đông Nam Á giai đoạn 2010 – 2020, dạng biểu đồ thích hợp nhất là",
+      "options": [
+        { "id": "a", "text": "Tròn." },
+        { "id": "b", "text": "Kết hợp." },
+        { "id": "c", "text": "Miền." },
+        { "id": "d", "text": "Đường." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q45",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Nguyên nhân chủ yếu làm cho quy mô GDP và trình độ phát triển kinh tế giữa các quốc gia Đông Nam Á có sự chênh lệch lớn là do",
+      "options": [
+        {
+          "id": "a",
+          "text": "sự khác nhau về nguồn lực phát triển, điểm xuất phát và chính sách mở cửa hội nhập."
+        },
+        {
+          "id": "b",
+          "text": "vị trí địa lí của các nước hải đảo hoàn toàn tách biệt với thị trường thế giới."
+        },
+        {
+          "id": "c",
+          "text": "các nước lục địa không có tài nguyên khoáng sản và nguồn lao động tại chỗ."
+        },
+        {
+          "id": "d",
+          "text": "khí hậu ở một số quốc gia quá khắc nghiệt không thể sản xuất nông nghiệp."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q46",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Việc thu hút mạnh vốn đầu tư trực tiếp nước ngoài (FDI) đã tác động như thế nào đến công nghiệp của các nước Đông Nam Á?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thúc đẩy chuyển dịch cơ cấu theo hướng hiện đại, tăng tỉ trọng công nghiệp chế biến."
+        },
+        {
+          "id": "b",
+          "text": "Làm giảm hoàn toàn sự phụ thuộc vào thị trường xuất khẩu bên ngoài khu vực."
+        },
+        {
+          "id": "c",
+          "text": "Xoá bỏ hoàn toàn tình trạng ô nhiễm môi trường tại các khu công nghiệp."
+        },
+        {
+          "id": "d",
+          "text": "Đưa tất cả các nước Đông Nam Á trở thành nước công nghiệp phát triển."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q47",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho bảng số liệu:<br><b>Quy mô GDP và cơ cấu GDP phân theo khu vực kinh tế của một số quốc gia Đông Nam Á, năm 2024</b><br><table style='border-collapse:collapse; margin:10px auto; font-size:14px;' border='1' cellpadding='5' cellspacing='0'><tr><th style='padding:5px 8px; background:#f0f0f0;'>Quốc gia</th><th style='padding:5px 8px; background:#f0f0f0;'>In-đô-nê-xi-a</th><th style='padding:5px 8px; background:#f0f0f0;'>Ma-lai-xi-a</th><th style='padding:5px 8px; background:#f0f0f0;'>Thái Lan</th><th style='padding:5px 8px; background:#f0f0f0;'>Việt Nam</th></tr><tr><td style='padding:5px 8px;'>Tổng GDP (tỉ USD)</td><td style='padding:5px 8px; text-align:center;'>1 396,3</td><td style='padding:5px 8px; text-align:center;'>422,2</td><td style='padding:5px 8px; text-align:center;'>526,4</td><td style='padding:5px 8px; text-align:center;'>476,3</td></tr><tr><td style='padding:5px 8px;'>Nông nghiệp, lâm nghiệp và thuỷ sản (%)</td><td style='padding:5px 8px; text-align:center;'>12,6</td><td style='padding:5px 8px; text-align:center;'>7,9</td><td style='padding:5px 8px; text-align:center;'>8,6</td><td style='padding:5px 8px; text-align:center;'>11,9</td></tr><tr><td style='padding:5px 8px;'>Công nghiệp và xây dựng (%)</td><td style='padding:5px 8px; text-align:center;'>40,4</td><td style='padding:5px 8px; text-align:center;'>37,5</td><td style='padding:5px 8px; text-align:center;'>34,2</td><td style='padding:5px 8px; text-align:center;'>37,6</td></tr><tr><td style='padding:5px 8px;'>Dịch vụ (%)</td><td style='padding:5px 8px; text-align:center;'>42,8</td><td style='padding:5px 8px; text-align:center;'>53,4</td><td style='padding:5px 8px; text-align:center;'>57,2</td><td style='padding:5px 8px; text-align:center;'>42,5</td></tr><tr><td style='padding:5px 8px;'>Thuế sản phẩm trừ trợ cấp sản phẩm (%)</td><td style='padding:5px 8px; text-align:center;'>4,2</td><td style='padding:5px 8px; text-align:center;'>1,2</td><td style='padding:5px 8px; text-align:center;'>0,0</td><td style='padding:5px 8px; text-align:center;'>8,0</td></tr></table><i>(Nguồn: Ngân hàng Thế giới và ASEAN Statistical Highlights 2025)</i><br>Căn cứ vào bảng số liệu trên, nhận xét nào sau đây đúng về quy mô các khu vực kinh tế của một số quốc gia Đông Nam Á năm 2024?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quy mô giá trị khu vực công nghiệp và xây dựng của Việt Nam cao hơn Thái Lan."
+        },
+        {
+          "id": "b",
+          "text": "Quy mô giá trị khu vực dịch vụ của Thái Lan lớn hơn Ma-lai-xi-a trên 75 tỉ USD."
+        },
+        {
+          "id": "c",
+          "text": "Quy mô giá trị khu vực nông nghiệp, lâm nghiệp và thuỷ sản của Việt Nam gấp hơn 2 lần Ma-lai-xi-a."
+        },
+        {
+          "id": "d",
+          "text": "Tổng giá trị khu vực công nghiệp và xây dựng của Việt Nam, Thái Lan và Ma-lai-xi-a lớn hơn In-đô-nê-xi-a."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q48",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Tổng chiều dài đường bộ cao tốc của Ma-lai-xi-a và Phi-lip-pin, giai đoạn 2020 - 2024. Căn cứ vào biểu đồ, nhận xét nào sau đây đúng về chiều dài đường bộ cao tốc của Ma-lai-xi-a và Phi-líp-pin giai đoạn 2020 – 2024?",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><defs><marker id='c3a' markerWidth='10' markerHeight='10' refX='8' refY='4' orient='auto'><path d='M0 0L9 4L0 8Z' fill='#222'/></marker></defs><g font-family='Times New Roman, serif'><line x1='70' y1='320' x2='550' y2='320' stroke='#222' stroke-width='1.5' marker-end='url(#c3a)'/><line x1='70' y1='320' x2='70' y2='45' stroke='#222' stroke-width='1.5' marker-end='url(#c3a)'/><text x='30' y='28' text-anchor='start' font-size='18' fill='#111' font-weight='bold'>km</text><line x1='65' y1='320' x2='70' y2='320' stroke='#222' stroke-width='1.5'/><text x='60' y='326' text-anchor='end' font-size='18' fill='#111'>0</text><line x1='65' y1='270' x2='70' y2='270' stroke='#222' stroke-width='1.5'/><text x='60' y='276' text-anchor='end' font-size='18' fill='#111'>500</text><line x1='65' y1='220' x2='70' y2='220' stroke='#222' stroke-width='1.5'/><text x='60' y='226' text-anchor='end' font-size='18' fill='#111'>1000</text><line x1='65' y1='170' x2='70' y2='170' stroke='#222' stroke-width='1.5'/><text x='60' y='176' text-anchor='end' font-size='18' fill='#111'>1500</text><line x1='65' y1='120' x2='70' y2='120' stroke='#222' stroke-width='1.5'/><text x='60' y='126' text-anchor='end' font-size='18' fill='#111'>2000</text><line x1='65' y1='70' x2='70' y2='70' stroke='#222' stroke-width='1.5'/><text x='60' y='76' text-anchor='end' font-size='18' fill='#111'>2500</text><text x='590' y='342' text-anchor='end' font-size='17' fill='#111' font-weight='bold'>Năm</text><path d='M110 320V118.4H155V320Z' fill='#1a2ecb' stroke='#222'/><text x='132' y='111' text-anchor='middle' font-size='18' fill='#111'>2016</text><path d='M155 320V275.5H200V320Z' fill='#e11d48' stroke='#222'/><text x='177' y='268' text-anchor='middle' font-size='18' fill='#111'>445</text><text x='155' y='342' text-anchor='middle' font-size='18' fill='#111'>2020</text><path d='M250 320V118.4H295V320Z' fill='#1a2ecb' stroke='#222'/><text x='272' y='111' text-anchor='middle' font-size='18' fill='#111'>2016</text><path d='M295 320V274.7H340V320Z' fill='#e11d48' stroke='#222'/><text x='317' y='268' text-anchor='middle' font-size='18' fill='#111'>453</text><text x='295' y='342' text-anchor='middle' font-size='18' fill='#111'>2022</text><path d='M390 320V107.2H435V320Z' fill='#1a2ecb' stroke='#222'/><text x='412' y='100' text-anchor='middle' font-size='18' fill='#111'>2128</text><path d='M435 320V273.4H480V320Z' fill='#e11d48' stroke='#222'/><text x='457' y='266' text-anchor='middle' font-size='18' fill='#111'>466</text><text x='435' y='342' text-anchor='middle' font-size='18' fill='#111'>2024</text><path d='M150 366h14v14h-14Z' fill='#1a2ecb'/><text x='172' y='379' text-anchor='start' font-size='18' fill='#111'>Ma-lai-xi-a</text><path d='M360 366h14v14h-14Z' fill='#e11d48'/><text x='382' y='379' text-anchor='start' font-size='18' fill='#111'>Phi-lip-pin</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Giai đoạn 2020 – 2024, tốc độ tăng trưởng chiều dài đường bộ cao tốc của Phi-lip-pin cao hơn Ma-lai-xi-a khoảng 0,84%."
+        },
+        {
+          "id": "b",
+          "text": "Năm 2024 so với năm 2020, tỉ trọng chiều dài đường bộ cao tốc của Phi-lip-pin trong tổng hai quốc gia tăng thêm 2,0%."
+        },
+        {
+          "id": "c",
+          "text": "Giai đoạn 2020 – 2024, mức tăng thêm chiều dài đường bộ cao tốc của Ma-lai-xi-a gấp 5,33 lần mức tăng thêm của Phi-líp-pin."
+        },
+        {
+          "id": "d",
+          "text": "Chênh lệch chiều dài đường bộ cao tốc giữa Ma-lai-xi-a và Phi-lip-pin năm 2024 giảm đi 91 km so với năm 2020."
+        }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q49",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Khối lượng vận chuyển hành khách và hàng hóa nội địa bằng đường hàng không của In-đô-nê-xi-a, giai đoạn 2020 - 2024. Căn cứ vào biểu đồ, nhận xét nào sau đây đúng về khối lượng vận chuyển hành khách và hàng hoá nội địa bằng đường hàng không của In-đô-nê-xi-a giai đoạn 2020 – 2024?",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><defs><marker id='c4a' markerWidth='10' markerHeight='10' refX='8' refY='4' orient='auto'><path d='M0 0L9 4L0 8Z' fill='#222'/></marker></defs><g font-family='Times New Roman, serif'><line x1='70' y1='320' x2='535' y2='320' stroke='#222' stroke-width='1.5'/><line x1='70' y1='320' x2='70' y2='45' stroke='#222' stroke-width='1.5' marker-end='url(#c4a)'/><text x='30' y='28' text-anchor='start' font-size='18' fill='#111' font-weight='bold'>Triệu lượt người</text><line x1='65' y1='320' x2='70' y2='320' stroke='#222' stroke-width='1.5'/><text x='60' y='326' text-anchor='end' font-size='18' fill='#111'>0</text><line x1='65' y1='244' x2='70' y2='244' stroke='#222' stroke-width='1.5'/><text x='60' y='250' text-anchor='end' font-size='18' fill='#111'>20</text><line x1='65' y1='168' x2='70' y2='168' stroke='#222' stroke-width='1.5'/><text x='60' y='174' text-anchor='end' font-size='18' fill='#111'>40</text><line x1='65' y1='92' x2='70' y2='92' stroke='#222' stroke-width='1.5'/><text x='60' y='98' text-anchor='end' font-size='18' fill='#111'>60</text><line x1='530' y1='320' x2='530' y2='45' stroke='#222' stroke-width='1.5' marker-end='url(#c4a)'/><text x='570' y='28' text-anchor='end' font-size='18' fill='#111' font-weight='bold'>Nghìn tấn</text><line x1='530' y1='320' x2='535' y2='320' stroke='#222' stroke-width='1.5'/><text x='542' y='326' text-anchor='start' font-size='18' fill='#111'>0</text><line x1='530' y1='260' x2='535' y2='260' stroke='#222' stroke-width='1.5'/><text x='542' y='266' text-anchor='start' font-size='18' fill='#111'>200</text><line x1='530' y1='200' x2='535' y2='200' stroke='#222' stroke-width='1.5'/><text x='542' y='206' text-anchor='start' font-size='18' fill='#111'>400</text><line x1='530' y1='140' x2='535' y2='140' stroke='#222' stroke-width='1.5'/><text x='542' y='146' text-anchor='start' font-size='18' fill='#111'>600</text><line x1='530' y1='80' x2='535' y2='80' stroke='#222' stroke-width='1.5'/><text x='542' y='86' text-anchor='start' font-size='18' fill='#111'>800</text><text x='590' y='342' text-anchor='end' font-size='17' fill='#111' font-weight='bold'>Năm</text><path d='M91 320V185.5H139V320Z' fill='#1a2ecb' stroke='#222'/><text x='115' y='178' text-anchor='middle' font-size='18' fill='#111'>35.4</text><text x='115' y='342' text-anchor='middle' font-size='18' fill='#111'>2020</text><path d='M271 320V105.7H319V320Z' fill='#1a2ecb' stroke='#222'/><text x='295' y='99' text-anchor='middle' font-size='18' fill='#111'>56.4</text><text x='295' y='342' text-anchor='middle' font-size='18' fill='#111'>2022</text><path d='M361 320V69.2H409V320Z' fill='#1a2ecb' stroke='#222'/><text x='385' y='62' text-anchor='middle' font-size='18' fill='#111'>66</text><text x='385' y='342' text-anchor='middle' font-size='18' fill='#111'>2023</text><path d='M451 320V70.0H499V320Z' fill='#1a2ecb' stroke='#222'/><text x='475' y='63' text-anchor='middle' font-size='18' fill='#111'>65.8</text><text x='475' y='342' text-anchor='middle' font-size='18' fill='#111'>2024</text><polyline points='115,191.0 295,189.2 385,183.2 475,157.4' fill='none' stroke='#e11d48' stroke-width='3'/><circle cx='115' cy='191.0' r='5' fill='#e11d48'/><path d='M93 200h44v22h-44Z' fill='#ffffff'/><text x='115' y='217' text-anchor='middle' font-size='18' fill='#111'>430</text><circle cx='295' cy='189.2' r='5' fill='#e11d48'/><path d='M273 198h44v22h-44Z' fill='#ffffff'/><text x='295' y='215' text-anchor='middle' font-size='18' fill='#111'>436</text><circle cx='385' cy='183.2' r='5' fill='#e11d48'/><path d='M363 192h44v22h-44Z' fill='#ffffff'/><text x='385' y='209' text-anchor='middle' font-size='18' fill='#111'>456</text><circle cx='475' cy='157.4' r='5' fill='#e11d48'/><path d='M453 166h44v22h-44Z' fill='#ffffff'/><text x='475' y='183' text-anchor='middle' font-size='18' fill='#111'>542</text><path d='M150 366h14v14h-14Z' fill='#1a2ecb'/><text x='172' y='379' text-anchor='start' font-size='18' fill='#111'>Hành khách</text><line x1='340' y1='373' x2='380' y2='373' stroke='#e11d48' stroke-width='1.5'/><circle cx='360' cy='373' r='5' fill='#e11d48'/><text x='388' y='379' text-anchor='start' font-size='18' fill='#111'>Hàng hóa</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Giai đoạn 2020 – 2024, tốc độ tăng trưởng khối lượng hàng hoá cao hơn tốc độ tăng trưởng số lượt hành khách khoảng 59,8%."
+        },
+        {
+          "id": "b",
+          "text": "Năm 2024 so với năm 2023, khối lượng hàng hoá tăng gần 19%, còn số lượt hành khách giảm khoảng 0,3%."
+        },
+        {
+          "id": "c",
+          "text": "Trong giai đoạn 2020 – 2024, bình quân mỗi năm khối lượng hàng hoá vận chuyển tăng thêm 22,4 nghìn tấn."
+        },
+        {
+          "id": "d",
+          "text": "Giai đoạn 2022 – 2024, tốc độ tăng trưởng của khối lượng hàng hoá cao hơn số lượt hành khách khoảng 15,0%."
+        }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-mc-q50",
+      "section": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Giải pháp quan trọng nhất để nâng cao giá trị gia tăng cho nông sản xuất khẩu của Đông Nam Á hiện nay là",
+      "options": [
+        {
+          "id": "a",
+          "text": "đẩy mạnh công nghiệp chế biến sâu, ứng dụng công nghệ cao và xây dựng thương hiệu."
+        },
+        {
+          "id": "b",
+          "text": "mở rộng tối đa diện tích đất canh tác bằng cách khai phá rừng tự nhiên."
+        },
+        {
+          "id": "c",
+          "text": "tăng cường xuất khẩu nông sản thô sang các thị trường truyền thống."
+        },
+        {
+          "id": "d",
+          "text": "giảm tỉ trọng cây công nghiệp để chuyển sang độc canh cây lương thực."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-tf-q1",
+      "section": "Phần II: Trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Trong những thập kỉ gần đây, nền kinh tế khu vực Đông Nam Á có tốc độ tăng trưởng khá cao so với mức trung bình của thế giới, mặc dù có sự biến động qua các giai đoạn. Quy mô GDP của khu vực ngày càng mở rộng, đạt khoảng 4 050,0 tỉ USD vào năm 2025 (trong đó In-đô-nê-xi-a chiếm 35,8%, Xin-ga-po chiếm 14,9% GDP toàn khu vực), song có sự chênh lệch lớn giữa các quốc gia (số dân của Xin-ga-po năm 2025 khoảng 6,1 triệu người). Cơ cấu kinh tế chuyển dịch tích cực theo hướng công nghiệp hoá, hiện đại hoá: giảm tỉ trọng ngành nông nghiệp, lâm nghiệp và thuỷ sản; tăng tỉ trọng ngành công nghiệp và xây dựng, dịch vụ.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Khu vực Đông Nam Á có tốc độ tăng trưởng kinh tế khá cao so với mức trung bình của thế giới.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Cơ cấu kinh tế của các nước Đông Nam Á đang chuyển dịch theo hướng tăng tỉ trọng ngành nông nghiệp, lâm nghiệp và thuỷ sản.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Năm 2025, quy mô GDP của In-đô-nê-xi-a lớn hơn quy mô GDP của Xin-ga-po khoảng 846,5 tỉ USD.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Năm 2025, GDP bình quân đầu người của Xin-ga-po đạt khoảng 92 500 USD/người.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-tf-q2",
+      "section": "Phần II: Trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Nông nghiệp giữ vai trò quan trọng trong nền kinh tế của nhiều nước Đông Nam Á. Khu vực có nền nông nghiệp nhiệt đới phát triển đa dạng với lúa gạo là cây lương thực truyền thống và quan trọng nhất. Năm 2025, tổng sản lượng lúa của toàn khu vực đạt 218,5 triệu tấn (tăng 25,6 triệu tấn so với năm 2015), trong đó ba nước In-đô-nê-xi-a, Việt Nam và Thái Lan lần lượt đạt 54,0 triệu tấn, 43,5 triệu tấn và 33,2 triệu tấn. Ngoài ra, Đông Nam Á còn sản xuất và xuất khẩu nhiều loại cây công nghiệp nhiệt đới có giá trị cao như cao su, cà phê, hồ tiêu, cọ dầu.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Lúa gạo là cây lương thực truyền thống và quan trọng nhất của khu vực Đông Nam Á.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Các cây công nghiệp nhiệt đới có giá trị xuất khẩu cao ở Đông Nam Á gồm cao su, cà phê, hồ tiêu, cọ dầu.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Năm 2025, tổng sản lượng lúa của các quốc gia còn lại ở Đông Nam Á (ngoài In-đô-nê-xi-a, Việt Nam, Thái Lan) chiếm khoảng 38,2% sản lượng lúa toàn khu vực.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Giai đoạn 2015 – 2025, tốc độ tăng trưởng sản lượng lúa của khu vực Đông Nam Á đạt khoảng 117,5%.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-tf-q3",
+      "section": "Phần II: Trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Công nghiệp là động lực thúc đẩy tăng trưởng kinh tế của nhiều nước Đông Nam Á. Bên cạnh các ngành truyền thống như khai khoáng, dệt may, da giày, chế biến thực phẩm, nhiều quốc gia trong khu vực đang thu hút đầu tư nước ngoài để phát triển mạnh các ngành công nghiệp có hàm lượng công nghệ cao như điện tử – tin học, sản xuất ô tô, hoá dầu. Cùng với quá trình công nghiệp hoá, ngành điện lực phát triển nhanh, đưa tổng sản lượng điện của khu vực năm 2025 đạt 1 380,0 tỉ kWh (trong đó In-đô-nê-xi-a đạt 375,0 tỉ kWh với số dân 285,7 triệu người; Việt Nam đạt 315,0 tỉ kWh với số dân 101,6 triệu người).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Các ngành công nghiệp truyền thống của Đông Nam Á gồm khai khoáng, dệt may, da giày, chế biến thực phẩm.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Một số ngành công nghiệp có hàm lượng công nghệ cao đang phát triển mạnh ở Đông Nam Á là điện tử – tin học, sản xuất ô tô, hoá dầu.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Năm 2025, tỉ trọng sản lượng điện của In-đô-nê-xi-a trong tổng sản lượng điện của Đông Nam Á cao hơn Việt Nam khoảng 3,4%.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Năm 2025, sản lượng điện bình quân đầu người của Việt Nam cao hơn In-đô-nê-xi-a khoảng 1 250 kWh/người.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "dia-ly-cuoi-ky-1-tf-q4",
+      "section": "Phần II: Trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Cho bảng số liệu:<br><b>Trị giá xuất khẩu, nhập khẩu hàng hoá của một số nước Đông Nam Á năm 2025</b><br><i>(Đơn vị: tỉ USD)</i><br><table style='border-collapse:collapse; margin:10px auto; font-size:15px;' border='1' cellpadding='6' cellspacing='0'><tr><th style='padding:6px 10px; background:#f0f0f0;'>Quốc gia</th><th style='padding:6px 10px; background:#f0f0f0;'>Trị giá xuất khẩu</th><th style='padding:6px 10px; background:#f0f0f0;'>Trị giá nhập khẩu</th></tr><tr><td style='padding:6px 10px;'>In-đô-nê-xi-a</td><td style='padding:6px 10px; text-align:center;'>282,9</td><td style='padding:6px 10px; text-align:center;'>241,9</td></tr><tr><td style='padding:6px 10px;'>Ma-lai-xi-a</td><td style='padding:6px 10px; text-align:center;'>365,2</td><td style='padding:6px 10px; text-align:center;'>330,7</td></tr><tr><td style='padding:6px 10px;'>Thái Lan</td><td style='padding:6px 10px; text-align:center;'>339,6</td><td style='padding:6px 10px; text-align:center;'>344,9</td></tr><tr><td style='padding:6px 10px;'>Việt Nam</td><td style='padding:6px 10px; text-align:center;'>475,0</td><td style='padding:6px 10px; text-align:center;'>455,0</td></tr></table>",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Năm 2025, Việt Nam có trị giá xuất khẩu hàng hoá lớn nhất trong bốn quốc gia trên.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Năm 2025, Thái Lan có trị giá xuất khẩu lớn hơn trị giá nhập khẩu.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Năm 2025, tỉ trọng trị giá xuất khẩu trong tổng trị giá xuất nhập khẩu của In-đô-nê-xi-a cao hơn Thái Lan là 4,3%.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Trong tổng trị giá xuất nhập khẩu của Việt Nam năm 2025, tỉ trọng trị giá xuất khẩu chiếm khoảng 54,2%.",
+          "correct": false
+        }
+      ],
+      "score": 1
+    }
+  ]
+}

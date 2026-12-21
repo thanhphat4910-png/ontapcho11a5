@@ -1,3 +1,4 @@
+// Đường dẫn: src/components/modal.js
 import { getSettings, saveSettings, clearHistory } from "../core/storage.js";
 import { injectIcons } from "../utils/icons.js";
 

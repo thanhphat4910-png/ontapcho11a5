@@ -11,7 +11,7 @@ export default {
       title: "Đề cương ôn tập giữa kì I môn Hóa học lớp 11",
       path: "./src/subjects/hoa-hoc/data/hoa-hoc-giua-ky-1.json",
       duration: 45,
-      description: "Cre: Nguyễn Thành Phát",
+      description: "Cre: Thanh Hải cái tôi cao nhât 11a5",
     },
     {
       id: "hoa-hoc-on-tap-chuong-1",

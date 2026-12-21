@@ -1,0 +1,367 @@
+{
+  "id": "toan-on-quan-he-song-song-2",
+  "title": "Đề test – Chuyên đề IV – Toán 11 – Quan hệ song song trong không gian",
+  "duration": 45,
+  "questions": [
+    {
+      "id": "toan-on-quan-he-song-song-mc-q1",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho tam giác $ABC$. Lấy điểm $M$ trên cạnh $AC$ kéo dài (Hình 1). Mệnh đề nào sau đây là mệnh đề <b>sai</b>?",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><g stroke='#1a2ecb' stroke-width='1.8' fill='none' stroke-linecap='round'><line x1='141.3' y1='66.1' x2='52' y2='333.9'/><line x1='52' y1='333.9' x2='421.8' y2='180.9'/><line x1='141.3' y1='66.1' x2='548' y2='232.5'/></g><g fill='#b00000'><circle cx='141.3' cy='66.1' r='3'/><circle cx='52' cy='333.9' r='3'/><circle cx='421.8' cy='180.9' r='3'/><circle cx='548' cy='232.5' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='133.3' y='57.1'>A</text><text x='46' y='358.9'>B</text><text x='423.8' y='169.9'>C</text><text x='565' y='245.5'>M</text></g></svg>",
+      "options": [
+        { "id": "a", "text": "$M\\in(ABC)$." },
+        { "id": "b", "text": "$C\\in(ABM)$." },
+        { "id": "c", "text": "$A\\in(MBC)$" },
+        { "id": "d", "text": "$B\\in(ACM)$." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25,
+      "explanation": "Xét các phương án:<br>Phương án A: $M\\in AC\\subset(ABC)\\Rightarrow M\\in(ABC)$. Đúng<br>Phương án B: $C\\in AM\\subset(ABM)\\Rightarrow C\\in(ABM)$. Đúng<br>Phương án C: $A\\in AM\\subset(MBC)\\Rightarrow A\\in(MBC)$. Đúng.<br>Phương án D: $(ACM)\\equiv AC,\\ B\\notin AC\\Rightarrow B\\notin(ACM)$. Vậy mệnh đề ở phương án D <b>sai</b>."
+    },
+    {
+      "id": "toan-on-quan-he-song-song-mc-q2",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho tứ diện $ABCD$ với $I$ và $J$ lần lượt là trung điểm của các cạnh $AB$ và $CD$. Mệnh đề nào sau đây đúng?",
+      "options": [
+        { "id": "a", "text": "Bốn điểm $I,J,B,C$ đồng phẳng." },
+        { "id": "b", "text": "Bốn điểm $I,J,A,C$ đồng phẳng." },
+        { "id": "c", "text": "Bốn điểm $I,J,B,D$ đồng phẳng." },
+        { "id": "d", "text": "Bốn điểm $I,J,C,D$ đồng phẳng." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25,
+      "explanationSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><g stroke='#1a2ecb' stroke-width='1.4' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='189.6' y1='225.8' x2='410.4' y2='225.8'/></g><g stroke='#1a2ecb' stroke-width='1.8' fill='none' stroke-linecap='round'><line x1='264.8' y1='52' x2='189.6' y2='225.8'/><line x1='264.8' y1='52' x2='335.2' y2='348'/><line x1='264.8' y1='52' x2='410.4' y2='225.8'/><line x1='189.6' y1='225.8' x2='335.2' y2='348'/><line x1='335.2' y1='348' x2='410.4' y2='225.8'/></g><g fill='#b00000'><circle cx='264.8' cy='52' r='3'/><circle cx='189.6' cy='225.8' r='3'/><circle cx='410.4' cy='225.8' r='3'/><circle cx='335.2' cy='348' r='3'/><circle cx='227.2' cy='138.9' r='3'/><circle cx='372.8' cy='286.9' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='264.8' y='42'>A</text><text x='172.6' y='232.8'>B</text><text x='427.4' y='232.8'>D</text><text x='335.2' y='374'>C</text><text x='211.2' y='142.9'>I</text><text x='389.8' y='299.9'>J</text></g></svg>",
+      "explanation": "Xét phương án A: Nếu bốn điểm $I,J,B,C$ đồng phẳng thì bốn điểm $A,B,C,D$ đồng phẳng nên trái giả thiết.<br>Xét phương án B: Nếu bốn điểm $I,J,A,C$ đồng phẳng thì bốn điểm $A,B,C,D$ đồng phẳng nên trái giả thiết.<br>Xét phương án C: Nếu bốn điểm $I,J,B,D$ đồng phẳng thì bốn điểm $A,B,C,D$ đồng phẳng nên trái giả thiết.<br>Xét phương án D: Ta có bốn điểm $I,J,C,D$ đồng phẳng do $J\\in CD\\subset(ICD)$."
+    },
+    {
+      "id": "toan-on-quan-he-song-song-mc-q3",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho hình chóp $S.ABCD$ có $AC$ cắt $BD$ tại $M$, $AB$ cắt $CD$ tại $N$. Trong các đường thẳng sau đây, đường nào là giao tuyến của $(SAC)$ và $(SBD)$?",
+      "options": [
+        { "id": "a", "text": "$SM$." },
+        { "id": "b", "text": "$SN$." },
+        { "id": "c", "text": "$SB$" },
+        { "id": "d", "text": "$SC$." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanationSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><g stroke='#1a2ecb' stroke-width='1.4' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='151.8' y1='215.1' x2='308.9' y2='348'/><line x1='448.2' y1='215.1' x2='308.9' y2='348'/><line x1='216' y1='269.4' x2='384' y2='276.3'/><line x1='151.8' y1='215.1' x2='448.2' y2='215.1'/><line x1='151.8' y1='215.1' x2='384' y2='276.3'/><line x1='216' y1='269.4' x2='448.2' y2='215.1'/><line x1='300' y1='52' x2='291.1' y2='251.8'/></g><g stroke='#1a2ecb' stroke-width='1.8' fill='none' stroke-linecap='round'><line x1='300' y1='52' x2='151.8' y2='215.1'/><line x1='300' y1='52' x2='216' y2='269.4'/><line x1='300' y1='52' x2='384' y2='276.3'/><line x1='300' y1='52' x2='448.2' y2='215.1'/></g><g fill='#b00000'><circle cx='300' cy='52' r='3'/><circle cx='151.8' cy='215.1' r='3'/><circle cx='448.2' cy='215.1' r='3'/><circle cx='216' cy='269.4' r='3'/><circle cx='384' cy='276.3' r='3'/><circle cx='291.1' cy='251.8' r='3'/><circle cx='308.9' cy='348' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='300' y='42'>S</text><text x='135.8' y='218.1'>A</text><text x='464.2' y='218.1'>D</text><text x='201' y='284.4'>B</text><text x='400' y='293.3'>C</text><text x='306.1' y='246.8'>M</text><text x='308.9' y='374'>N</text></g></svg>",
+      "explanation": "Ta có $AC\\cap BD=M\\Rightarrow(SAC)\\cap(SBD)=SM$."
+    },
+    {
+      "id": "toan-on-quan-he-song-song-mc-q4",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $I,J,E,F$ lần lượt là trung điểm của $SA,SB,SC,SD$. Trong các đường thẳng sau đường nào <b>không song song</b> với $IJ$?",
+      "options": [
+        { "id": "a", "text": "$EF$." },
+        { "id": "b", "text": "$DC$." },
+        { "id": "c", "text": "$AD$" },
+        { "id": "d", "text": "$AB$." }
+      ],
+      "correctOptionId": "c",
+      "score": 0.25,
+      "explanationSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><g stroke='#1a2ecb' stroke-width='1.4' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='246.3' y1='52' x2='213.8' y2='260.6'/><line x1='213.8' y1='260.6' x2='131.4' y2='348'/><line x1='213.8' y1='260.6' x2='468.6' y2='260.6'/><line x1='230.1' y1='156.3' x2='188.8' y2='200'/><line x1='357.5' y1='156.3' x2='230.1' y2='156.3'/></g><g stroke='#1a2ecb' stroke-width='1.8' fill='none' stroke-linecap='round'><line x1='246.3' y1='52' x2='131.4' y2='348'/><line x1='246.3' y1='52' x2='386.2' y2='348'/><line x1='246.3' y1='52' x2='468.6' y2='260.6'/><line x1='131.4' y1='348' x2='386.2' y2='348'/><line x1='386.2' y1='348' x2='468.6' y2='260.6'/><line x1='188.8' y1='200' x2='316.2' y2='200'/><line x1='316.2' y1='200' x2='357.5' y2='156.3'/></g><g fill='#b00000'><circle cx='246.3' cy='52' r='3'/><circle cx='213.8' cy='260.6' r='3'/><circle cx='468.6' cy='260.6' r='3'/><circle cx='131.4' cy='348' r='3'/><circle cx='386.2' cy='348' r='3'/><circle cx='230.1' cy='156.3' r='3'/><circle cx='188.8' cy='200' r='3'/><circle cx='316.2' cy='200' r='3'/><circle cx='357.5' cy='156.3' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='246.3' y='42'>S</text><text x='197.8' y='261.6'>A</text><text x='485.6' y='265.6'>D</text><text x='115.4' y='363'>B</text><text x='400.2' y='369'>C</text><text x='214.1' y='159.3'>I</text><text x='171.8' y='211'>J</text><text x='332.2' y='219'>E</text><text x='374.5' y='157.3'>F</text></g></svg>",
+      "explanation": "Ta có $EF$ song song với $CD$, $AB$ song song với $IJ$ (tính chất đường trung bình), $AB$ song song với $CD$ suy ra $EF\\parallel IJ;\\ DC\\parallel IJ;\\ AB\\parallel IJ$.<br>$AD$ và $IJ$ là hai đường thẳng chéo nhau nên $AD$ không song song với $IJ$."
+    },
+    {
+      "id": "toan-on-quan-he-song-song-mc-q5",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho hình bình hành $ABCD$ và một điểm $S$ không nằm trong mặt phẳng $(ABCD)$. Giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ là một đường thẳng song song với đường thẳng nào sau đây?",
+      "options": [
+        { "id": "a", "text": "$AB$." },
+        { "id": "b", "text": "$AC$." },
+        { "id": "c", "text": "$BC$" },
+        { "id": "d", "text": "$SA$." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanationSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><g stroke='#222222' stroke-width='1.5' fill='none' stroke-linecap='round'><line x1='83.4' y1='52' x2='516.6' y2='52'/></g><g stroke='#1a2ecb' stroke-width='1.4' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='249.5' y1='52' x2='213.4' y2='258.5'/><line x1='213.4' y1='258.5' x2='492' y2='258.5'/><line x1='213.4' y1='258.5' x2='119.5' y2='348'/></g><g stroke='#1a2ecb' stroke-width='1.8' fill='none' stroke-linecap='round'><line x1='249.5' y1='52' x2='492' y2='258.5'/><line x1='249.5' y1='52' x2='398.2' y2='348'/><line x1='249.5' y1='52' x2='119.5' y2='348'/><line x1='119.5' y1='348' x2='398.2' y2='348'/><line x1='398.2' y1='348' x2='492' y2='258.5'/></g><g fill='#b00000'><circle cx='249.5' cy='52' r='3'/><circle cx='213.4' cy='258.5' r='3'/><circle cx='492' cy='258.5' r='3'/><circle cx='119.5' cy='348' r='3'/><circle cx='398.2' cy='348' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='249.5' y='40'>S</text><text x='199.4' y='253.5'>A</text><text x='508' y='255.5'>B</text><text x='104.5' y='367'>D</text><text x='413.2' y='369'>C</text><text x='516.6' y='43'>x</text></g></svg>",
+      "explanation": "Ta có $AB\\subset(SAB);\\ CD\\subset(SCD)$, $AB\\parallel CD$, có $S$ là điểm chung của hai mặt phẳng $(SAB)$ và $(SCD)$ do đó giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ là đường thẳng đi qua $S$ và song song với $AB,CD$. Vậy giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ song song với đường thẳng $AB$."
+    },
+    {
+      "id": "toan-on-quan-he-song-song-mc-q6",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Quan hệ song song trong không gian có tính chất nào trong các tính chất sau?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nếu hai mặt phẳng $(P)$ và $(Q)$ song song với nhau thì mọi đường thẳng nằm trong $(P)$ đều song song với $(Q)$"
+        },
+        {
+          "id": "b",
+          "text": "Nếu hai mặt phẳng $(P)$ và $(Q)$ song song với nhau thì mọi đường thẳng nằm trong $(P)$ đều song song với $(Q)$."
+        },
+        {
+          "id": "c",
+          "text": "Nếu hai đường thẳng song song với nhau lần lượt nằm trong hai mặt phẳng phân biệt $(P)$ và $(Q)$ thì $(P)$ và $(Q)$ song song với nhau."
+        },
+        {
+          "id": "d",
+          "text": "Qua một điểm nằm ngoài mặt phẳng cho trước ta vẽ được một và chỉ một đường thẳng song song với mặt phẳng cho trước đó."
+        }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanation": "Gọi $a$ là đường thẳng bất kì nằm trong $(P)$. Giả sử $a$ và $(Q)$ có điểm chung thì trái giả thiết $(P)$ và $(Q)$ song song với nhau nên $a$ và $(Q)$ không có điểm chung. Vậy $a$ luôn song song với $(Q)$.<br>Như vậy nếu hai mặt phẳng $(P)$ và $(Q)$ song song với nhau thì mọi đường thẳng nằm trong $(P)$ đều song song với $(Q)$."
+    },
+    {
+      "id": "toan-on-quan-he-song-song-mc-q7",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho hình lăng trụ $ABC.A'B'C'$. Gọi $M,N,P,Q$ lần lượt là trung điểm của các cạnh $AC,AA',A'C',BC$. Ta có:",
+      "options": [
+        { "id": "a", "text": "$(MNP)\\parallel(BCA)$." },
+        { "id": "b", "text": "$(MNQ)\\parallel(A'B'C')$" },
+        { "id": "c", "text": "$(NQP)\\parallel(CAB)$" },
+        { "id": "d", "text": "$(MPQ)\\parallel(ABA')$." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25,
+      "explanationSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><polygon points='272.2,52 327.8,258.1 361.1,96.9' fill='#e11d48' fill-opacity='0.10'/><g stroke='#1a2ecb' stroke-width='1.4' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='210.6' y1='258.1' x2='445.1' y2='258.1'/><line x1='272.2' y1='52' x2='182.8' y2='155.1'/><line x1='182.8' y1='155.1' x2='327.8' y2='258.1'/><line x1='272.2' y1='52' x2='327.8' y2='258.1'/><line x1='327.8' y1='258.1' x2='361.1' y2='96.9'/><line x1='182.8' y1='155.1' x2='361.1' y2='96.9'/></g><g stroke='#1a2ecb' stroke-width='1.8' fill='none' stroke-linecap='round'><line x1='154.9' y1='52' x2='332.7' y2='141.9'/><line x1='154.9' y1='52' x2='389.4' y2='52'/><line x1='332.7' y1='141.9' x2='389.4' y2='52'/><line x1='154.9' y1='52' x2='210.6' y2='258.1'/><line x1='332.7' y1='141.9' x2='388.4' y2='348'/><line x1='389.4' y1='52' x2='445.1' y2='258.1'/><line x1='210.6' y1='258.1' x2='388.4' y2='348'/><line x1='388.4' y1='348' x2='445.1' y2='258.1'/></g><g stroke='#e11d48' stroke-width='2' fill='none' stroke-linecap='round'><line x1='272.2' y1='52' x2='361.1' y2='96.9'/></g><g fill='#b00000'><circle cx='154.9' cy='52' r='3'/><circle cx='332.7' cy='141.9' r='3'/><circle cx='389.4' cy='52' r='3'/><circle cx='210.6' cy='258.1' r='3'/><circle cx='388.4' cy='348' r='3'/><circle cx='445.1' cy='258.1' r='3'/><circle cx='272.2' cy='52' r='3'/><circle cx='182.8' cy='155.1' r='3'/><circle cx='327.8' cy='258.1' r='3'/><circle cx='361.1' cy='96.9' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='140.9' y='47'>A</text><text x='349.7' y='156.9'>B</text><text x='403.4' y='47'>C</text><text x='193.6' y='273.1'>A&#39;</text><text x='388.4' y='374'>B&#39;</text><text x='462.1' y='273.1'>C&#39;</text><text x='272.2' y='42'>M</text><text x='165.8' y='162.1'>N</text><text x='327.8' y='284.1'>P</text><text x='378.1' y='103.9'>Q</text></g></svg>",
+      "explanation": "Ta có: $MQ\\parallel AB$ (tính chất đường trung bình), $AB\\subset(ABA'),\\ MQ\\not\\subset(ABA')\\Rightarrow MQ\\parallel(ABA')$;<br>$MP\\parallel AA'\\subset(ABA');\\ MP\\not\\subset(ABA')\\Rightarrow MP\\parallel(ABA')$.<br>Hơn nữa $MP\\cap MQ=M$, suy ra $(MPQ)\\parallel(ABA')$."
+    },
+    {
+      "id": "toan-on-quan-he-song-song-mc-q8",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho các mệnh đề sau:<br>$(I)$: Một mặt phẳng được xác định nếu biết nó chứa ba điểm.<br>$(II)$: Một mặt phẳng được xác định nếu biết nó chứa một đường thẳng và một điểm.<br>$(III)$: Một mặt phẳng được xác định nếu biết nó chứa hai đường thẳng cắt nhau.<br>Có bao nhiêu mệnh đề đúng trong các mệnh đề trên?",
+      "options": [
+        { "id": "a", "text": "$0$." },
+        { "id": "b", "text": "$1$." },
+        { "id": "c", "text": "$2$." },
+        { "id": "d", "text": "$3$." }
+      ],
+      "correctOptionId": "b",
+      "score": 0.25,
+      "explanation": "Mệnh đề $(I)$ sai khi ba điểm đã cho thẳng hàng. \"Một mặt phẳng được xác định nếu biết nó chứa ba điểm không thẳng hàng\" mới là mệnh đề đúng.<br>Mệnh đề $(II)$ sai khi điểm đã cho nằm trên đường thẳng. \"Một mặt phẳng được xác định nếu biết nó chứa một đường thẳng và một điểm không thuộc đường thẳng đó\" mới là mệnh đề đúng.<br>Mệnh đề $(III)$ đúng.<br>Vậy trong các mệnh đề đã cho chỉ có một mệnh đề đúng."
+    },
+    {
+      "id": "toan-on-quan-he-song-song-mc-q9",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Một hình chóp có đáy là ngũ giác thì có bao nhiêu mặt và bao nhiêu cạnh?",
+      "options": [
+        { "id": "a", "text": "$5$ mặt, $10$ cạnh." },
+        { "id": "b", "text": "$5$ mặt, $5$ cạnh." },
+        { "id": "c", "text": "$6$ mặt, $5$ cạnh." },
+        { "id": "d", "text": "$6$ mặt, $10$ cạnh." }
+      ],
+      "correctOptionId": "d",
+      "score": 0.25,
+      "explanationSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><g stroke='#1a2ecb' stroke-width='1.4' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='245.4' y1='52' x2='286.5' y2='244.6'/><line x1='180.8' y1='291.6' x2='286.5' y2='244.6'/><line x1='286.5' y1='244.6' x2='419.2' y2='265.8'/></g><g stroke='#1a2ecb' stroke-width='1.8' fill='none' stroke-linecap='round'><line x1='245.4' y1='52' x2='180.8' y2='291.6'/><line x1='245.4' y1='52' x2='246.6' y2='348'/><line x1='245.4' y1='52' x2='357' y2='330.4'/><line x1='245.4' y1='52' x2='419.2' y2='265.8'/><line x1='180.8' y1='291.6' x2='246.6' y2='348'/><line x1='246.6' y1='348' x2='357' y2='330.4'/><line x1='357' y1='330.4' x2='419.2' y2='265.8'/></g><g fill='#b00000'><circle cx='245.4' cy='52' r='3'/><circle cx='180.8' cy='291.6' r='3'/><circle cx='286.5' cy='244.6' r='3'/><circle cx='419.2' cy='265.8' r='3'/><circle cx='357' cy='330.4' r='3'/><circle cx='246.6' cy='348' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='245.4' y='42'>S</text><text x='163.8' y='300.6'>A</text><text x='294.5' y='234.6'>B</text><text x='436.2' y='272.8'>C</text><text x='373' y='350.4'>D</text><text x='246.6' y='374'>E</text></g></svg>",
+      "explanation": "Nhìn hình ta thấy có $6$ mặt gồm: $(SAB),(SBC),(SCD),(SDE),(SEA),(ABCDE)$<br>$10$ cạnh gồm: $SA,SB,SC,SD,SE,AB,BC,CD,DE,EA$."
+    },
+    {
+      "id": "toan-on-quan-he-song-song-mc-q10",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho hình chóp $S.ABCD$ có đáy là hình thang có đáy lớn là $AD$. Gọi $M$ là trung điểm $CD$. Giao tuyến của hai mặt phẳng $(SBM)$ và $(SAC)$ là",
+      "options": [
+        { "id": "a", "text": "$SI$ với $I$ là giao điểm của $BM$ và $AC$." },
+        { "id": "b", "text": "$SJ$ với $J$ là giao điểm của $AM$ và $BC$." },
+        { "id": "c", "text": "$SO$ với $O$ là giao điểm của $AC$ và $BD$." },
+        { "id": "d", "text": "$SP$ với $P$ là giao điểm của $AB$ và $CD$." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanationSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><g stroke='#1a2ecb' stroke-width='1.4' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='192.5' y1='252.7' x2='407.5' y2='252.7'/><line x1='192.5' y1='252.7' x2='332.4' y2='348'/><line x1='212.8' y1='348' x2='369.9' y2='300.4'/><line x1='261.5' y1='52' x2='295.6' y2='322.9'/></g><g stroke='#1a2ecb' stroke-width='1.8' fill='none' stroke-linecap='round'><line x1='261.5' y1='52' x2='192.5' y2='252.7'/><line x1='261.5' y1='52' x2='212.8' y2='348'/><line x1='261.5' y1='52' x2='332.4' y2='348'/><line x1='261.5' y1='52' x2='407.5' y2='252.7'/><line x1='192.5' y1='252.7' x2='212.8' y2='348'/><line x1='212.8' y1='348' x2='332.4' y2='348'/><line x1='332.4' y1='348' x2='407.5' y2='252.7'/></g><g fill='#b00000'><circle cx='261.5' cy='52' r='3'/><circle cx='192.5' cy='252.7' r='3'/><circle cx='407.5' cy='252.7' r='3'/><circle cx='212.8' cy='348' r='3'/><circle cx='332.4' cy='348' r='3'/><circle cx='369.9' cy='300.4' r='3'/><circle cx='295.6' cy='322.9' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='261.5' y='42'>S</text><text x='175.5' y='256.7'>A</text><text x='424.5' y='256.7'>D</text><text x='198.8' y='371'>B</text><text x='334.4' y='374'>C</text><text x='386.9' y='309.4'>M</text><text x='297.6' y='312.9'>I</text></g></svg>",
+      "explanation": "Ta có: $\\begin{cases}S\\in(SBM)\\\\S\\in(SAC)\\end{cases}\\Rightarrow S\\in(SBM)\\cap(SAC)\\ (1)$.<br>Trong mặt phẳng $(ABCD)$, gọi $I=BM\\cap AC$<br>$\\Rightarrow\\begin{cases}I\\in BM,\\ BM\\subset(SBM)\\\\I\\in AC,\\ AC\\subset(SAC)\\end{cases}\\Rightarrow I\\in(SBM)\\cap(SAC)\\ (2)$.<br>Từ $(1)$ và $(2)\\Rightarrow(SBM)\\cap(SAC)=SI$."
+    },
+    {
+      "id": "toan-on-quan-he-song-song-mc-q11",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho tứ diện $ABCD$. Gọi $M,N$ lần lượt là trung điểm của $AB$ và $CD$. Mặt phẳng $(\\alpha)$ qua $MN$ cắt $AD,BC$ lần lượt tại $P$ và $Q$. Biết $MP$ cắt $NQ$ tại $I$. Ba điểm nào sau đây thẳng hàng?",
+      "options": [
+        { "id": "a", "text": "$I,B,D$" },
+        { "id": "b", "text": "$I,A,C$" },
+        { "id": "c", "text": "$I,C,D$" },
+        { "id": "d", "text": "$I,A,B$" }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanationSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><g stroke='#1a2ecb' stroke-width='1.4' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='99.2' y1='237.8' x2='500.8' y2='257.6'/><line x1='143.6' y1='144.9' x2='500.8' y2='257.6'/><line x1='223.2' y1='315.5' x2='500.8' y2='257.6'/><line x1='290' y1='191.1' x2='303.9' y2='298.7'/><line x1='143.6' y1='144.9' x2='223.2' y2='315.5'/></g><g stroke='#1a2ecb' stroke-width='1.8' fill='none' stroke-linecap='round'><line x1='188' y1='52' x2='99.2' y2='237.8'/><line x1='188' y1='52' x2='275.1' y2='348'/><line x1='188' y1='52' x2='332.7' y2='249.3'/><line x1='99.2' y1='237.8' x2='275.1' y2='348'/><line x1='275.1' y1='348' x2='332.7' y2='249.3'/></g><g fill='#b00000'><circle cx='188' cy='52' r='3'/><circle cx='99.2' cy='237.8' r='3'/><circle cx='275.1' cy='348' r='3'/><circle cx='332.7' cy='249.3' r='3'/><circle cx='143.6' cy='144.9' r='3'/><circle cx='303.9' cy='298.7' r='3'/><circle cx='290' cy='191.1' r='3'/><circle cx='223.2' cy='315.5' r='3'/><circle cx='500.8' cy='257.6' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='188' y='42'>A</text><text x='82.2' y='246.8'>B</text><text x='283.1' y='373'>C</text><text x='334.7' y='239.3'>D</text><text x='127.6' y='145.9'>M</text><text x='320.9' y='313.7'>N</text><text x='292' y='181.1'>P</text><text x='209.2' y='337.5'>Q</text><text x='517.8' y='260.6'>I</text></g></svg>",
+      "explanation": "Ta có:<br>$\\begin{cases}B=AB\\cap BC\\Rightarrow B\\in(ABD)\\cap(BCD)\\\\D=AD\\cap DC\\Rightarrow D\\in(ABD)\\cap(BCD)\\\\I=MP\\cap QN\\Rightarrow I\\in(ABD)\\cap(BCD)\\end{cases}$<br>Suy ra $I,B,D$ thẳng hàng."
+    },
+    {
+      "id": "toan-on-quan-he-song-song-mc-q12",
+      "section": "Phần I: Câu trắc nghiệm nhiều phương án lựa chọn",
+      "type": "multiple-choice",
+      "content": "Cho hình hộp $ABCD.A_1B_1C_1D_1$ có $M,N$ là các điểm lần lượt thuộc các cạnh $AD$ và $CC_1$ sao cho $\\dfrac{AM}{DM}=\\dfrac{CN}{C_1N}=\\dfrac12$. Mặt phẳng $(\\alpha)$ qua $M,N$ và song song với $AB_1$. Hình tạo bởi các giao tuyến của $(\\alpha)$ và hình hộp là",
+      "options": [
+        { "id": "a", "text": "Lục giác." },
+        { "id": "b", "text": "Tứ giác." },
+        { "id": "c", "text": "Ngũ giác." },
+        { "id": "d", "text": "Tam giác." }
+      ],
+      "correctOptionId": "a",
+      "score": 0.25,
+      "explanationSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><polygon points='369.8,277.3 405.2,320.1 315.8,264.2 235.8,193.5 165,107.8 209.7,135.8' fill='#facc15' fill-opacity='0.35'/><g stroke='#1a2ecb' stroke-width='1.4' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='241.4' y1='264.2' x2='152' y2='348'/><line x1='241.4' y1='264.2' x2='464.8' y2='264.2'/><line x1='241.4' y1='264.2' x2='224.6' y2='52'/></g><g stroke='#e11d48' stroke-width='1.6' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='405.2' y1='320.1' x2='315.8' y2='264.2'/><line x1='315.8' y1='264.2' x2='235.8' y2='193.5'/><line x1='235.8' y1='193.5' x2='165' y2='107.8'/><line x1='315.8' y1='264.2' x2='271.1' y2='236.3'/><line x1='271.1' y1='236.3' x2='165' y2='107.8'/></g><g stroke='#1a2ecb' stroke-width='1.8' fill='none' stroke-linecap='round'><line x1='152' y1='348' x2='375.4' y2='348'/><line x1='152' y1='348' x2='135.2' y2='135.8'/><line x1='375.4' y1='348' x2='464.8' y2='264.2'/><line x1='375.4' y1='348' x2='358.6' y2='135.8'/><line x1='464.8' y1='264.2' x2='448' y2='52'/><line x1='224.6' y1='52' x2='135.2' y2='135.8'/><line x1='224.6' y1='52' x2='448' y2='52'/><line x1='135.2' y1='135.8' x2='358.6' y2='135.8'/><line x1='358.6' y1='135.8' x2='448' y2='52'/></g><g stroke='#e11d48' stroke-width='2' fill='none' stroke-linecap='round'><line x1='369.8' y1='277.3' x2='405.2' y2='320.1'/><line x1='165' y1='107.8' x2='209.7' y2='135.8'/><line x1='209.7' y1='135.8' x2='369.8' y2='277.3'/></g><g fill='#b00000'><circle cx='241.4' cy='264.2' r='3'/><circle cx='152' cy='348' r='3'/><circle cx='375.4' cy='348' r='3'/><circle cx='464.8' cy='264.2' r='3'/><circle cx='224.6' cy='52' r='3'/><circle cx='135.2' cy='135.8' r='3'/><circle cx='358.6' cy='135.8' r='3'/><circle cx='448' cy='52' r='3'/><circle cx='315.8' cy='264.2' r='3'/><circle cx='369.8' cy='277.3' r='3'/><circle cx='405.2' cy='320.1' r='3'/><circle cx='209.7' cy='135.8' r='3'/><circle cx='165' cy='107.8' r='3'/><circle cx='271.1' cy='236.3' r='3'/><circle cx='235.8' cy='193.5' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='227.4' y='261.2'>A</text><text x='138' y='369'>B</text><text x='383.4' y='373'>C</text><text x='480.8' y='271.2'>D</text><text x='218.6' y='42'>A<tspan font-size='14' dy='5'>1</tspan></text><text x='119.2' y='134.8'>B<tspan font-size='14' dy='5'>1</tspan></text><text x='372.6' y='128.8'>C<tspan font-size='14' dy='5'>1</tspan></text><text x='462' y='47'>D<tspan font-size='14' dy='5'>1</tspan></text><text x='315.8' y='290.2'>M</text><text x='387.8' y='284.3'>N</text><text x='419.2' y='343.1'>P</text><text x='209.7' y='125.8'>K</text><text x='148' y='106.8'>Q</text><text x='254.1' y='231.3'>R</text><text x='218.8' y='206.5'>T</text></g></svg>",
+      "explanation": "Ta có:<br>$\\dfrac{AM}{DM}=\\dfrac{CN}{C_1N}=\\dfrac12\\Rightarrow\\dfrac{AM}{AD}=\\dfrac{CN}{CC_1}=\\dfrac13$.<br>Ta có: $C_1D\\parallel AB_1$, gọi $P$ là điểm thuộc $CD$ sao cho $\\dfrac{CP}{CD}=\\dfrac13\\Rightarrow NP\\parallel C_1D$.<br>Xét hình bình hành $ADC_1B_1$, gọi $K$ là điểm thuộc $B_1C_1$ sao cho $\\dfrac{B_1K}{B_1C_1}=\\dfrac13\\Rightarrow MK\\parallel AB_1$.<br>Gọi $Q$ là điểm thuộc $A_1B_1$ sao cho $\\dfrac{B_1Q}{B_1A_1}=\\dfrac13\\Rightarrow QK\\parallel A_1C_1\\parallel AC\\parallel MP$.<br>Gọi $\\{R\\}=MP\\cap AB,\\ \\{T\\}=QR\\cap AA_1$.<br>Vậy thiết diện tạo bởi mặt phẳng $(\\alpha)$ với hình hộp là lục giác $NPMTQK$."
+    },
+    {
+      "id": "toan-on-quan-he-song-song-tf-q1",
+      "section": "Phần II: Câu trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Cho hình hộp $ABCD.A'B'C'D'$. Gọi $G_1, G_2$ là trọng tâm của các tam giác $A'BD$, $B'D'C$.",
+      "statements": [
+        { "id": "a", "text": "$A'D'CB$ là hình bình hành.", "correct": true },
+        { "id": "b", "text": "$(A'BD) \\parallel (B'D'C)$.", "correct": true },
+        { "id": "c", "text": "$G_1, G_2$ cùng thuộc $AC'$.", "correct": true },
+        { "id": "d", "text": "$G_1G_2 = \\dfrac{2}{3}AC'$.", "correct": false }
+      ],
+      "score": 1,
+      "explanationSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><g fill='none' stroke='#1a2ecb' stroke-width='1.4' stroke-linecap='round' stroke-dasharray='5 4'><line x1='185.8' y1='25' x2='185.8' y2='216.4'/><line x1='185.8' y1='216.4' x2='515.8' y2='216.4'/><line x1='185.8' y1='216.4' x2='100' y2='361.6'/><line x1='185.8' y1='216.4' x2='515.8' y2='25'/><line x1='185.8' y1='216.4' x2='430' y2='170.2'/><line x1='185.8' y1='216.4' x2='430' y2='361.6'/><line x1='185.8' y1='25' x2='430' y2='361.6'/><line x1='430' y1='170.2' x2='307.9' y2='289'/><line x1='185.8' y1='216.4' x2='307.9' y2='97.6'/><line x1='100' y1='361.6' x2='515.8' y2='216.4'/></g><g fill='none' stroke='#1a2ecb' stroke-width='1.8' stroke-linecap='round'><line x1='185.8' y1='25' x2='515.8' y2='25'/><line x1='515.8' y1='25' x2='430' y2='170.2'/><line x1='430' y1='170.2' x2='100' y2='170.2'/><line x1='100' y1='170.2' x2='185.8' y2='25'/><line x1='100' y1='170.2' x2='100' y2='361.6'/><line x1='430' y1='170.2' x2='430' y2='361.6'/><line x1='515.8' y1='25' x2='515.8' y2='216.4'/><line x1='100' y1='361.6' x2='430' y2='361.6'/><line x1='430' y1='361.6' x2='515.8' y2='216.4'/><line x1='100' y1='170.2' x2='515.8' y2='25'/><line x1='185.8' y1='25' x2='430' y2='170.2'/><line x1='100' y1='361.6' x2='430' y2='170.2'/></g><g fill='#b00000'><circle cx='185.8' cy='25' r='3'/><circle cx='515.8' cy='25' r='3'/><circle cx='430' cy='170.2' r='3'/><circle cx='100' cy='170.2' r='3'/><circle cx='185.8' cy='216.4' r='3'/><circle cx='515.8' cy='216.4' r='3'/><circle cx='430' cy='361.6' r='3'/><circle cx='100' cy='361.6' r='3'/><circle cx='307.9' cy='97.6' r='3'/><circle cx='307.9' cy='289' r='3'/><circle cx='307.9' cy='193.3' r='3'/><circle cx='267.2' cy='137.2' r='3'/><circle cx='348.6' cy='249.4' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='181' y='16'>A</text><text x='522' y='18'>B</text><text x='442' y='170'>C</text><text x='84' y='172'>D</text><text x='172' y='236'>A&#39;</text><text x='532' y='230'>B&#39;</text><text x='446' y='378'>C&#39;</text><text x='84' y='378'>D&#39;</text><text x='304' y='86'>O</text><text x='296' y='308'>O&#39;</text><text x='296' y='212'>I</text><text x='254' y='132'>G&#8321;</text><text x='366' y='262'>G&#8322;</text></g></svg>",
+      "explanation": "Vì $ABCD.A'B'C'D'$ là hình hộp nên $\\begin{cases} A'D' \\parallel BC \\\\ A'D' = BC \\end{cases} \\Rightarrow A'D'CB$ là hình bình hành. Suy ra a) Đúng.<br>$A'D'CB$ là hình bình hành suy ra $A'B \\parallel CD' \\Rightarrow A'B \\parallel (B'D'C)$. (1)<br>Tương tự, ta có $\\begin{cases} A'B' \\parallel CD \\\\ A'B' = CD \\end{cases} \\Rightarrow A'B'CD$ là hình bình hành. Suy ra $A'D \\parallel B'C \\Rightarrow A'D \\parallel (B'D'C)$. (2)<br>Từ (1) và (2) suy ra $(A'BD) \\parallel (B'D'C)$. Suy ra b) Đúng.<br>Vì $G_1$ là trọng tâm tam giác $A'BD$ nên $\\dfrac{A'G_1}{A'O} = \\dfrac{2}{3} \\Rightarrow G_1$ là trọng tâm tam giác $A'AC$, suy ra $G_1 = AI \\cap A'O$. (3)<br>Tương tự, $G_2$ là trọng tâm tam giác $B'D'C$ nên $\\dfrac{CG_2}{CO'} = \\dfrac{2}{3} \\Rightarrow G_2$ là trọng tâm tam giác $A'C'C$, suy ra $G_2 = C'I \\cap CO'$. (4)<br>Từ (3) và (4) suy ra $G_1, G_2$ cùng thuộc $AC'$. Suy ra c) Đúng.<br>Ta có: $\\dfrac{AG_1}{AI} = \\dfrac{2}{3} \\Rightarrow \\dfrac{AG_1}{AC'} = \\dfrac{1}{3}$; $\\dfrac{C'G_2}{C'I} = \\dfrac{2}{3} \\Rightarrow \\dfrac{C'G_2}{AC'} = \\dfrac{1}{3}$.<br>Do vậy $AG_1 = G_1G_2 = G_2C' = \\dfrac{1}{3}AC'$.<br>Vậy $G_1, G_2$ cùng thuộc $AC'$, đồng thời chia $AC'$ thành ba phần bằng nhau. Suy ra d) Sai."
+    },
+    {
+      "id": "toan-on-quan-he-song-song-tf-q2",
+      "section": "Phần II: Câu trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Cho hai hình vuông $ABCD$ và $ABEF$ ở trong hai mặt phẳng phân biệt. Trên các đường chéo $AC$ và $BF$ lần lượt lấy các điểm $M,N$ sao cho $AM=BN$. Các đường thẳng song song với $AB$ vẽ từ $M,N$ lần lượt cắt $AD$ và $AF$ tại $M'$ và $N'$.",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><g stroke='#1a2ecb' stroke-width='1.4' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='210' y1='236.9' x2='483.6' y2='236.9'/><line x1='210' y1='236.9' x2='116.4' y2='339.5'/><line x1='210' y1='236.9' x2='195.6' y2='60.5'/><line x1='210' y1='236.9' x2='390' y2='339.5'/><line x1='483.6' y1='236.9' x2='195.6' y2='60.5'/><line x1='282' y1='277.9' x2='172.6' y2='277.9'/><line x1='368.4' y1='166.3' x2='204.2' y2='166.3'/><line x1='282' y1='277.9' x2='368.4' y2='166.3'/><line x1='172.6' y1='277.9' x2='204.2' y2='166.3'/></g><g stroke='#1a2ecb' stroke-width='1.8' fill='none' stroke-linecap='round'><line x1='195.6' y1='60.5' x2='469.2' y2='60.5'/><line x1='469.2' y1='60.5' x2='483.6' y2='236.9'/><line x1='483.6' y1='236.9' x2='390' y2='339.5'/><line x1='390' y1='339.5' x2='116.4' y2='339.5'/><line x1='116.4' y1='339.5' x2='195.6' y2='60.5'/></g><g fill='#b00000'><circle cx='195.6' cy='60.5' r='3'/><circle cx='469.2' cy='60.5' r='3'/><circle cx='483.6' cy='236.9' r='3'/><circle cx='390' cy='339.5' r='3'/><circle cx='116.4' cy='339.5' r='3'/><circle cx='210' cy='236.9' r='3'/><circle cx='282' cy='277.9' r='3'/><circle cx='172.6' cy='277.9' r='3'/><circle cx='368.4' cy='166.3' r='3'/><circle cx='204.2' cy='166.3' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='187.6' y='50.5'>F</text><text x='483.2' y='55.5'>E</text><text x='500.6' y='247.9'>B</text><text x='402' y='361.5'>C</text><text x='102.4' y='359.5'>D</text><text x='224' y='229.9'>A</text><text x='288' y='301.9'>M</text><text x='155.6' y='289.9'>M&#39;</text><text x='370.4' y='156.3'>N</text><text x='187.2' y='169.3'>N&#39;</text></g></svg>",
+      "statements": [
+        { "id": "a", "text": "$MM'\\parallel NN'$.", "correct": true },
+        {
+          "id": "b",
+          "text": "$(ABEF)$ và $(MM'N'N)$ cắt nhau theo giao tuyến $M'N'$.",
+          "correct": false
+        },
+        { "id": "c", "text": "$(ADF)\\parallel(BCE)$.", "correct": true },
+        {
+          "id": "d",
+          "text": "$(DEF)$ và $(MM'N'N)$ cắt nhau theo giao tuyến song song với $EF$.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "Ta có: $\\begin{cases}MM'\\parallel AB\\\\NN'\\parallel AB\\end{cases}\\Rightarrow MM'\\parallel NN'$. Suy ra a) <b>đúng</b><br>Ta có: $N$ thuộc mặt phẳng $(ABEF)$ và $(MM'N'N)$; $N'$ thuộc mặt phẳng $(ABEF)$ và $(MM'N'N)$<br>$\\Rightarrow(ABEF)$ và $(MM'N'N)$ cắt nhau theo giao tuyến $NN'$. Suy ra b) <b>Sai</b><br>Ta có $\\begin{cases}AD\\parallel BC\\\\BC\\subset(BCE)\\end{cases}\\Rightarrow AD\\parallel(BCE)$<br>Tương tự $\\begin{cases}AF\\parallel BE\\\\BE\\subset(BCE)\\end{cases}\\Rightarrow AF\\parallel(BCE)$<br>Mà $\\begin{cases}AD\\subset(ADF)\\\\AF\\subset(ADF)\\end{cases}\\Rightarrow(ADF)\\parallel(BCE)$. Suy ra c) <b>đúng</b><br>Vì $ABCD$ và $(ABEF)$ là các hình vuông nên $AC=BF$ $(1)$<br>Ta có $MM'\\parallel CD\\Rightarrow\\dfrac{AM'}{AD}=\\dfrac{AM}{AC}$ $(2)$<br>$NN'\\parallel AB\\Rightarrow\\dfrac{AN'}{AF}=\\dfrac{BN}{BF}$ $(3)$<br>Từ $(1)$, $(2)$ và $(3)$ ta được $\\dfrac{AM'}{AD}=\\dfrac{AN'}{AF}\\Rightarrow M'N'\\parallel DF\\Rightarrow DF\\parallel(MM'N'N)$.<br>Lại có $NN'\\parallel AB\\Rightarrow NN'\\parallel EF\\Rightarrow EF\\parallel(MM'N'N)$.<br>Vậy $\\begin{cases}DF\\parallel(MM'N'N)\\\\EF\\parallel(MM'N'N)\\end{cases}\\Rightarrow(DEF)\\parallel(MM'N'N)$. Suy ra d) <b>sai</b>"
+    },
+    {
+      "id": "toan-on-quan-he-song-song-tf-q3",
+      "section": "Phần II: Câu trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$. Gọi $M,N$ lần lượt là trung điểm của $SA$ và $SD$.",
+      "statements": [
+        { "id": "a", "text": "$MN\\parallel(SBC)$", "correct": true },
+        { "id": "b", "text": "$(OMN)\\parallel(SBC)$.", "correct": true },
+        {
+          "id": "c",
+          "text": "Gọi $E$ là trung điểm đoạn $AB$ và $F$ là một điểm thuộc đoạn $ON$. Khi đó $EF$ cắt mặt phẳng $(SBC)$.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Gọi $G$ là một điểm trên mặt phẳng $(ABCD)$ cách đều $AB$ và $CD$. Khi đó $GN$ cắt $(SAB)$",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanationSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><g stroke='#1a2ecb' stroke-width='1.4' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='262.6' y1='52' x2='208.4' y2='227.8'/><line x1='208.4' y1='227.8' x2='497.1' y2='227.8'/><line x1='208.4' y1='227.8' x2='102.9' y2='348'/><line x1='208.4' y1='227.8' x2='391.6' y2='348'/><line x1='102.9' y1='348' x2='497.1' y2='227.8'/><line x1='235.5' y1='139.9' x2='379.9' y2='139.9'/><line x1='235.5' y1='139.9' x2='300' y2='287.9'/><line x1='379.9' y1='139.9' x2='300' y2='287.9'/><line x1='235.5' y1='139.9' x2='155.7' y2='287.9'/><line x1='155.7' y1='287.9' x2='335.9' y2='221.3'/><line x1='247.2' y1='348' x2='321.1' y2='263.9'/><line x1='321.1' y1='263.9' x2='379.9' y2='139.9'/><line x1='155.7' y1='287.9' x2='300' y2='287.9'/></g><g stroke='#1a2ecb' stroke-width='1.8' fill='none' stroke-linecap='round'><line x1='262.6' y1='52' x2='102.9' y2='348'/><line x1='262.6' y1='52' x2='391.6' y2='348'/><line x1='262.6' y1='52' x2='497.1' y2='227.8'/><line x1='102.9' y1='348' x2='391.6' y2='348'/><line x1='391.6' y1='348' x2='497.1' y2='227.8'/></g><g fill='#b00000'><circle cx='262.6' cy='52' r='3'/><circle cx='235.5' cy='139.9' r='3'/><circle cx='379.9' cy='139.9' r='3'/><circle cx='208.4' cy='227.8' r='3'/><circle cx='497.1' cy='227.8' r='3'/><circle cx='335.9' cy='221.3' r='3'/><circle cx='321.1' cy='263.9' r='3'/><circle cx='155.7' cy='287.9' r='3'/><circle cx='300' cy='287.9' r='3'/><circle cx='102.9' cy='348' r='3'/><circle cx='247.2' cy='348' r='3'/><circle cx='391.6' cy='348' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='262.6' y='42'>S</text><text x='218.5' y='142.9'>M</text><text x='396.9' y='138.9'>N</text><text x='193.4' y='226.8'>A</text><text x='514.1' y='234.8'>D</text><text x='352.9' y='232.3'>F</text><text x='335.1' y='256.9'>G</text><text x='138.7' y='292.9'>E</text><text x='302' y='313.9'>O</text><text x='87.9' y='367'>B</text><text x='247.2' y='374'>I</text><text x='406.6' y='367'>C</text></g></svg>",
+      "explanation": "Vì $MN$ là đường trung bình của tam giác $SAD$<br>nên $MN\\parallel AD\\Rightarrow MN\\parallel BC\\Rightarrow MN\\parallel(SBC)$. $(1)$ Suy ra a) <b>Đúng</b><br>Tương tự, ta có $O,N$ theo thứ tự là trung điểm của $BD,SD$ nên $ON$ là đường trung bình của tam giác $SBD\\Rightarrow ON\\parallel SB\\Rightarrow ON\\parallel(SBC)$. $(2)$<br>Từ $(1)$ và $(2)$ suy ra $(OMN)\\parallel(SBC)$. Suy ra b) <b>Đúng</b><br>Ta có $OE$ là đường trung bình của tam giác $ABD$ nên $OE\\parallel AD\\Rightarrow OE\\parallel MN$.<br>Do đó $E\\in(OMN)$. Mặt khác $F\\in ON,\\ ON\\subset(OMN)\\Rightarrow F\\in(OMN)$.<br>Ta có: $\\begin{cases}EF\\subset(OMN)\\\\(OMN)\\parallel(SBC)\\end{cases}\\Rightarrow EF\\parallel(SBC)$. Suy ra c) <b>Sai</b><br>Vì $G$ thuộc mặt phẳng $(ABCD)$ và cách đều $AB,CD$ nên $G$ thuộc đường trung bình của hình bình hành $ABCD$ (ứng với hai cạnh $AB,CD$).<br>Gọi $I$ là trung điểm $BC$ thì $I,O,G$ thẳng hàng.<br>Ta có $OI$ là đường trung bình của $\\triangle ABC$ nên $OI\\parallel AB\\Rightarrow OI\\parallel(SAB)$.$(3)$<br>Tương tự, ta có $ON\\parallel SB\\Rightarrow ON\\parallel(SAB)$.$(4)$<br>Từ $(3)$, $(4)$ suy ra $(OIN)\\parallel(SAB)$ mà $NG\\subset(OIN)$ nên $NG\\parallel(SAB)$. Suy ra d) <b>Sai</b>"
+    },
+    {
+      "id": "toan-on-quan-he-song-song-tf-q4",
+      "section": "Phần II: Câu trắc nghiệm đúng sai",
+      "type": "true-false",
+      "content": "Cho hình lăng trụ $ABC.A'B'C'$. Gọi các điểm $M,N,P$ lần lượt là trung điểm của các cạnh bên $AA',BB'$ và $CC'$ (tham khảo hình vẽ).",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><g stroke='#1a2ecb' stroke-width='1.4' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='335.2' y1='52' x2='280.8' y2='252'/><line x1='280.8' y1='252' x2='164' y2='348'/><line x1='280.8' y1='252' x2='381.6' y2='324'/></g><g stroke='#1a2ecb' stroke-width='1.8' fill='none' stroke-linecap='round'><line x1='335.2' y1='52' x2='218.4' y2='148'/><line x1='335.2' y1='52' x2='436' y2='124'/><line x1='218.4' y1='148' x2='436' y2='124'/><line x1='218.4' y1='148' x2='164' y2='348'/><line x1='436' y1='124' x2='381.6' y2='324'/><line x1='164' y1='348' x2='381.6' y2='324'/></g><g fill='#b00000'><circle cx='335.2' cy='52' r='3'/><circle cx='218.4' cy='148' r='3'/><circle cx='436' cy='124' r='3'/><circle cx='280.8' cy='252' r='3'/><circle cx='164' cy='348' r='3'/><circle cx='381.6' cy='324' r='3'/><circle cx='308' cy='152' r='3'/><circle cx='191.2' cy='248' r='3'/><circle cx='408.8' cy='224' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='335.2' y='42'>A</text><text x='201.4' y='153'>B</text><text x='453' y='127'>C</text><text x='294.8' y='274'>A&#39;</text><text x='156' y='373'>B&#39;</text><text x='397.6' y='344'>C&#39;</text><text x='292' y='161'>M</text><text x='175.2' y='257'>N</text><text x='424.8' y='233'>P</text></g></svg>",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Đường thẳng $MN$ song song với đường thẳng $AC$.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Đường thẳng $AP$ song song với mặt phẳng $(MB'C')$.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Mặt phẳng $(ANP)$ song song với mặt phẳng $(MB'C')$.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Giả sử tam giác $ABC$ là tam giác vuông cân tại $A$ với $AB=\\sqrt2$. Gọi $E,E'$ lần lượt thuộc các cạnh $AB$ và $A'B'$ sao cho $\\dfrac{AE}{AB}=\\dfrac12,\\ \\dfrac{A'E'}{A'B'}=\\dfrac13$. Mặt phẳng qua $EE'$ và song song với $BC$ cắt $MN,MP$ lần lượt tại $I,J$. Khi đó: $IJ=\\dfrac53$.",
+          "correct": false
+        }
+      ],
+      "score": 1,
+      "explanation": "Ta có: $M$ là trung điểm của $AA'$, $N$ là trung điểm của $BB'$. Suy ra $MN$ là đường trung bình của hình bình hành $ABB'A'$.<br>$\\Rightarrow MN\\parallel AB\\parallel A'B'$. Suy ra a) <b>Sai</b><br>$\\begin{cases}AM\\parallel PC'\\\\AM=PC'\\end{cases}\\Rightarrow AMC'P$ là hình bình hành $\\Rightarrow AP\\parallel MC'\\Rightarrow AP\\parallel(MB'C')$. Suy ra b) <b>Đúng</b><br>$\\begin{cases}AP\\parallel(MB'C')\\\\AN\\parallel(MB'C')\\end{cases}\\Rightarrow(APN)\\parallel(MB'C')$. Suy ra c) <b>Đúng</b><br>Tam giác $ABC$ là tam giác vuông cân tại $A$ với $AB=\\sqrt2\\Rightarrow AC=\\sqrt2,\\ BC=2$.<br>$\\dfrac{AE}{AB}=\\dfrac12,\\ \\dfrac{A'E'}{A'B'}=\\dfrac13\\Rightarrow$ Ta có: $\\begin{cases}EF\\parallel BC,\\ EF=\\dfrac12BC=1\\\\E'F'\\parallel B'C'\\parallel BC,\\ E'F'=\\dfrac13B'C'=\\dfrac23\\end{cases}\\Rightarrow$ tứ giác $EFF'E'$ là hình thang.<br>$I$ là trung điểm của $EE'$, $J$ là trung điểm của $FF'$ nên $IJ$ là đường trung bình của hình thang.<br>$\\Rightarrow IJ=\\dfrac{EF+E'F'}{2}=\\dfrac{1+\\frac23}{2}=\\dfrac56$. Suy ra d) <b>Sai</b>."
+    },
+    {
+      "id": "toan-on-quan-he-song-song-sa-q1",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Cho hình hộp $ABCD.A'B'C'D'$. Trên các cạnh $AA'$, $BB'$, $CC'$ lần lượt lấy ba điểm $M$, $N$, $P$ sao cho $\\dfrac{A'M}{AA'}=\\dfrac13,\\ \\dfrac{B'N}{BB'}=\\dfrac23,\\ \\dfrac{C'P}{CC'}=\\dfrac12$. Biết mặt phẳng $(MNP)$ cắt cạnh $DD'$ tại $Q$. Tính tỉ số $\\dfrac{D'Q}{D'D}$. (kết quả làm tròn đến hàng phần trăm)",
+      "answer": "0,17",
+      "acceptedAnswers": ["0,17", "0.17", "1/6"],
+      "score": 0.5,
+      "explanationSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><polygon points='230.2,122.7 146.4,277.3 367,241.9 450.8,87.4' fill='#e11d48' fill-opacity='0.08'/><g stroke='#1a2ecb' stroke-width='1.4' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='241.4' y1='264.2' x2='152' y2='348'/><line x1='241.4' y1='264.2' x2='464.8' y2='264.2'/><line x1='241.4' y1='264.2' x2='224.6' y2='52'/><line x1='230.2' y1='122.7' x2='367' y2='241.9'/><line x1='146.4' y1='277.3' x2='450.8' y2='87.4'/><line x1='308.4' y1='306.1' x2='291.6' y2='93.9'/></g><g stroke='#e11d48' stroke-width='1.6' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='230.2' y1='122.7' x2='146.4' y2='277.3'/><line x1='230.2' y1='122.7' x2='450.8' y2='87.4'/></g><g stroke='#1a2ecb' stroke-width='1.8' fill='none' stroke-linecap='round'><line x1='152' y1='348' x2='375.4' y2='348'/><line x1='152' y1='348' x2='135.2' y2='135.8'/><line x1='375.4' y1='348' x2='464.8' y2='264.2'/><line x1='375.4' y1='348' x2='358.6' y2='135.8'/><line x1='464.8' y1='264.2' x2='448' y2='52'/><line x1='224.6' y1='52' x2='135.2' y2='135.8'/><line x1='224.6' y1='52' x2='448' y2='52'/><line x1='135.2' y1='135.8' x2='358.6' y2='135.8'/><line x1='358.6' y1='135.8' x2='448' y2='52'/></g><g stroke='#e11d48' stroke-width='2' fill='none' stroke-linecap='round'><line x1='146.4' y1='277.3' x2='367' y2='241.9'/><line x1='367' y1='241.9' x2='450.8' y2='87.4'/></g><g fill='#b00000'><circle cx='241.4' cy='264.2' r='3'/><circle cx='152' cy='348' r='3'/><circle cx='375.4' cy='348' r='3'/><circle cx='464.8' cy='264.2' r='3'/><circle cx='224.6' cy='52' r='3'/><circle cx='135.2' cy='135.8' r='3'/><circle cx='358.6' cy='135.8' r='3'/><circle cx='448' cy='52' r='3'/><circle cx='230.2' cy='122.7' r='3'/><circle cx='146.4' cy='277.3' r='3'/><circle cx='367' cy='241.9' r='3'/><circle cx='450.8' cy='87.4' r='3'/><circle cx='308.4' cy='306.1' r='3'/><circle cx='291.6' cy='93.9' r='3'/><circle cx='298.6' cy='182.3' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='227.4' y='261.2'>A</text><text x='138' y='369'>B</text><text x='383.4' y='373'>C</text><text x='480.8' y='271.2'>D</text><text x='218.6' y='42'>A&#39;</text><text x='119.2' y='134.8'>B&#39;</text><text x='372.6' y='128.8'>C&#39;</text><text x='462' y='47'>D&#39;</text><text x='214.2' y='127.7'>M</text><text x='129.4' y='290.3'>N</text><text x='384' y='254.9'>P</text><text x='466.8' y='90.4'>Q</text><text x='308.4' y='332.1'>O</text><text x='291.6' y='83.9'>O&#39;</text><text x='312.6' y='177.3'>K</text></g></svg>",
+      "explanation": "Ta có $\\begin{cases}(BB'C'C)\\parallel(AA'D'D)\\\\(MNP)\\cap(BB'C'C)=NP\\\\(MNP)\\cap(AA'D'D)=MQ\\end{cases}\\Rightarrow NP\\parallel MQ$.<br>Tương tự: $\\begin{cases}(AA'B'B)\\parallel(CC'D'D)\\\\(MNP)\\cap(AA'B'B)=MN\\\\(MNP)\\cap(CC'D'D)=PQ\\end{cases}\\Rightarrow MN\\parallel PQ$<br>Suy ra mặt phẳng $(MNP)$ cắt hình hộp theo thiết diện là hình bình hành $MNPQ$.<br>Gọi $O,O',K$ lần lượt là tâm các hình bình hành $ABCD$, $A'B'C'D'$, $MNPQ$ thì $O,O',K$ thẳng hàng.<br>Ta có $B'N+D'Q=2.O'K=A'M+C'P\\Rightarrow\\dfrac{B'N}{BB'}+\\dfrac{D'Q}{DD'}=\\dfrac{A'M}{AA'}+\\dfrac{C'P}{CC'}$<br>$\\Rightarrow\\dfrac23+\\dfrac{D'Q}{DD'}=\\dfrac13+\\dfrac12\\Rightarrow\\dfrac{D'Q}{DD'}=\\dfrac16$."
+    },
+    {
+      "id": "toan-on-quan-he-song-song-sa-q2",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Cho hình hộp $ABCD.A'B'C'D'$. Gọi $M,N,P$ lần lượt thuộc các cạnh $AB,CC',A'D'$ sao cho $MA=MB,\\ A'P=2PD',\\ NC=NC'$. Mặt phẳng $(MNP)$ cắt cạnh $BC$ tại $Q$. Tính tỉ số $\\dfrac{QC}{QB}$.",
+      "answer": "1,25",
+      "acceptedAnswers": ["1,25", "1.25", "5/4"],
+      "score": 0.5,
+      "explanationSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><g stroke='#222222' stroke-width='1.5' fill='none' stroke-linecap='round'><line x1='52' y1='78.4' x2='225.5' y2='78.4'/></g><g stroke='#1a2ecb' stroke-width='1.4' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='485.8' y1='168.9' x2='485.8' y2='259.4'/><line x1='225.5' y1='259.4' x2='485.8' y2='259.4'/><line x1='485.8' y1='259.4' x2='548' y2='321.6'/><line x1='52' y1='78.4' x2='461.2' y2='321.6'/><line x1='52' y1='78.4' x2='485.8' y2='214.1'/></g><g stroke='#1a2ecb' stroke-width='1.8' fill='none' stroke-linecap='round'><line x1='287.7' y1='231.1' x2='225.5' y2='168.9'/><line x1='287.7' y1='231.1' x2='548' y2='231.1'/><line x1='287.7' y1='231.1' x2='287.7' y2='321.6'/><line x1='225.5' y1='168.9' x2='485.8' y2='168.9'/><line x1='225.5' y1='168.9' x2='225.5' y2='259.4'/><line x1='485.8' y1='168.9' x2='548' y2='231.1'/><line x1='548' y1='231.1' x2='548' y2='321.6'/><line x1='287.7' y1='321.6' x2='225.5' y2='259.4'/><line x1='287.7' y1='321.6' x2='548' y2='321.6'/><line x1='287.7' y1='321.6' x2='225.5' y2='78.4'/><line x1='225.5' y1='168.9' x2='225.5' y2='78.4'/></g><g fill='#b00000'><circle cx='287.7' cy='231.1' r='3'/><circle cx='225.5' cy='168.9' r='3'/><circle cx='485.8' cy='168.9' r='3'/><circle cx='548' cy='231.1' r='3'/><circle cx='287.7' cy='321.6' r='3'/><circle cx='225.5' cy='259.4' r='3'/><circle cx='485.8' cy='259.4' r='3'/><circle cx='548' cy='321.6' r='3'/><circle cx='256.6' cy='200' r='3'/><circle cx='485.8' cy='214.1' r='3'/><circle cx='461.2' cy='321.6' r='3'/><circle cx='341.2' cy='168.9' r='3'/><circle cx='225.5' cy='78.4' r='3'/><circle cx='52' cy='78.4' r='3'/><circle cx='225.5' cy='132.7' r='3'/><circle cx='225.5' cy='214.1' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='301.7' y='250.1'>A</text><text x='209.5' y='169.9'>B</text><text x='501.8' y='167.9'>C</text><text x='565' y='234.1'>D</text><text x='272.7' y='338.6'>A&#39;</text><text x='209.5' y='272.4'>B&#39;</text><text x='501.8' y='258.4'>C&#39;</text><text x='563' y='342.6'>D&#39;</text><text x='253.6' y='224'>M</text><text x='502.8' y='227.1'>N</text><text x='463.2' y='347.6'>P</text><text x='355.2' y='161.9'>Q</text><text x='239.5' y='73.4'>S</text><text x='49' y='68.4'>R</text><text x='208.5' y='135.7'>T</text><text x='209.5' y='223.1'>U</text></g></svg>",
+      "explanation": "Trước hết ta dựng điểm $Q$:<br>Gọi $S$ là giao điểm của $BB',A'M$. Qua $S$ vẽ đường thẳng $d$ song song với $BC$. Gọi $R$ là giao điểm của $PM$ và $d$, dễ thấy $S$ và $R$ cùng thuộc mặt phẳng $(BCC'B')$. Giao điểm của $RN,BC$ chính là điểm $Q$ cần dựng.<br>Tính $\\dfrac{QC}{QB}$:<br>Gọi $U$ là trung điểm của $BB'$.<br>Vì $MA=MB$ nên $SB=AA'=BB'$, suy ra $SB=2BU$ hay $BU=\\dfrac13SU$ $(1)$<br>Mặt khác cũng do $MA=MB$ nên $MS=MA'$, suy ra $RS=A'P$ tức $RS=\\dfrac23A'D'$ hay $RS=\\dfrac23UN$, từ đây suy ra $ST=\\dfrac23TU$, do đó $TU=\\dfrac35SU$ $(2)$<br>Từ $(1)$ và $(2)$ suy ra $BU=\\dfrac59TU$, suy ra $BU=\\dfrac54TB$, hay $CN=\\dfrac54TB$, do đó $CQ=\\dfrac54BQ$.<br>Như vậy $\\dfrac{QC}{QB}=\\dfrac54$."
+    },
+    {
+      "id": "toan-on-quan-he-song-song-sa-q3",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Cho hình hộp $ABCD.A'B'C'D'$. Trên các cạnh $AA'$, $BB'$, $CC'$ lần lượt lấy ba điểm $M$, $N$, $P$ sao cho $\\dfrac{A'M}{AA'}=\\dfrac34,\\ \\dfrac{B'N}{BB'}=\\dfrac12,\\ \\dfrac{C'P}{CC'}=\\dfrac13$. Biết mặt phẳng $(MNP)$ cắt cạnh $DD'$ tại $Q$. Tính tỉ số $\\dfrac{D'Q}{DD'}$. (kết quả làm tròn đến hàng phần trăm)",
+      "answer": "0,58",
+      "acceptedAnswers": ["0,58", "0.58", "7/12"],
+      "score": 0.5,
+      "explanationSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><polygon points='237.2,211.2 143.6,241.9 364.2,206.5 457.8,175.8' fill='#e11d48' fill-opacity='0.08'/><g stroke='#1a2ecb' stroke-width='1.4' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='241.4' y1='264.2' x2='152' y2='348'/><line x1='241.4' y1='264.2' x2='464.8' y2='264.2'/><line x1='241.4' y1='264.2' x2='224.6' y2='52'/><line x1='237.2' y1='211.2' x2='364.2' y2='206.5'/><line x1='143.6' y1='241.9' x2='457.8' y2='175.8'/><line x1='308.4' y1='306.1' x2='300.7' y2='208.8'/></g><g stroke='#e11d48' stroke-width='1.6' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='237.2' y1='211.2' x2='143.6' y2='241.9'/><line x1='237.2' y1='211.2' x2='457.8' y2='175.8'/></g><g stroke='#1a2ecb' stroke-width='1.8' fill='none' stroke-linecap='round'><line x1='152' y1='348' x2='375.4' y2='348'/><line x1='152' y1='348' x2='135.2' y2='135.8'/><line x1='375.4' y1='348' x2='464.8' y2='264.2'/><line x1='375.4' y1='348' x2='358.6' y2='135.8'/><line x1='464.8' y1='264.2' x2='448' y2='52'/><line x1='224.6' y1='52' x2='135.2' y2='135.8'/><line x1='224.6' y1='52' x2='448' y2='52'/><line x1='135.2' y1='135.8' x2='358.6' y2='135.8'/><line x1='358.6' y1='135.8' x2='448' y2='52'/></g><g stroke='#e11d48' stroke-width='2' fill='none' stroke-linecap='round'><line x1='143.6' y1='241.9' x2='364.2' y2='206.5'/><line x1='364.2' y1='206.5' x2='457.8' y2='175.8'/></g><g fill='#b00000'><circle cx='241.4' cy='264.2' r='3'/><circle cx='152' cy='348' r='3'/><circle cx='375.4' cy='348' r='3'/><circle cx='464.8' cy='264.2' r='3'/><circle cx='224.6' cy='52' r='3'/><circle cx='135.2' cy='135.8' r='3'/><circle cx='358.6' cy='135.8' r='3'/><circle cx='448' cy='52' r='3'/><circle cx='237.2' cy='211.2' r='3'/><circle cx='143.6' cy='241.9' r='3'/><circle cx='364.2' cy='206.5' r='3'/><circle cx='457.8' cy='175.8' r='3'/><circle cx='308.4' cy='306.1' r='3'/><circle cx='300.7' cy='208.8' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='227.4' y='261.2'>A</text><text x='138' y='369'>B</text><text x='383.4' y='373'>C</text><text x='480.8' y='271.2'>D</text><text x='218.6' y='42'>A&#39;</text><text x='119.2' y='134.8'>B&#39;</text><text x='372.6' y='128.8'>C&#39;</text><text x='462' y='47'>D&#39;</text><text x='221.2' y='216.2'>M</text><text x='126.6' y='254.9'>N</text><text x='381.2' y='219.5'>P</text><text x='473.8' y='178.8'>Q</text><text x='308.4' y='332.1'>I</text><text x='314.7' y='203.8'>K</text></g></svg>",
+      "explanation": "Do $\\begin{cases}(BB'C'C)\\parallel(AA'D'D)\\\\(MNP)\\cap(BB'C'C)=NP\\\\(MNP)\\cap(AA'D'D)=MQ\\end{cases}\\Rightarrow NP\\parallel MQ\\ (1)$.<br>Tương tự $\\begin{cases}(AA'B'B)\\parallel(CC'D'D)\\\\(MNP)\\cap(AA'B'B)=MN\\\\(MNP)\\cap(CC'D'D)=PQ\\end{cases}\\Rightarrow MN\\parallel PQ\\ (2)$.<br>Từ $(1)$ và $(2)$ suy ra mặt phẳng $(MNP)$ cắt hình hộp $ABCD.A'B'C'D'$ theo thiết diện là hình bình hành $MNPQ$.<br>Gọi $I=AC\\cap BD$, $K=MP\\cap NQ$. Dễ dàng có $IK$ là đường trung bình của hai hình thang $ACPM$ và $BDQN$ nên $IK=\\dfrac{AM+CP}{2}=\\dfrac{BN+DQ}{2}$ $(3)$, mà từ đề bài suy ra $AM=\\dfrac14AA'$, $BN=\\dfrac12BB'=\\dfrac12AA'$, $CP=\\dfrac23CC'=\\dfrac23AA'$. Do đó $(3)\\Rightarrow DQ=\\dfrac5{12}DD'$.<br>Vậy $\\dfrac{D'Q}{DD'}=\\dfrac7{12}$."
+    },
+    {
+      "id": "toan-on-quan-he-song-song-sa-q4",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Cho hình lăng trụ hình hộp $ABCD.A'B'C'D'$. Gọi $I$ là giao điểm của $A'C'$ và $B'D'$; Mặt phẳng $(P)$ đi qua $I$ và song song với $BD'$, $B'C$. $d$ là giao tuyến của hai mặt phẳng $(P)$ và $(BCC'B')$. $K$ là giao điểm của đường thẳng $d$ và $BC$. Tính $\\dfrac{BK}{BC}$.",
+      "answer": "0,5",
+      "acceptedAnswers": ["0,5", "0.5", "1/2"],
+      "score": 0.5,
+      "explanationSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><g stroke='#1a2ecb' stroke-width='1.4' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='274.5' y1='241.7' x2='205.1' y2='306.8'/><line x1='274.5' y1='241.7' x2='448' y2='241.7'/><line x1='274.5' y1='241.7' x2='261.5' y2='76.9'/></g><g stroke='#1a2ecb' stroke-width='1.8' fill='none' stroke-linecap='round'><line x1='205.1' y1='306.8' x2='378.6' y2='306.8'/><line x1='205.1' y1='306.8' x2='192.1' y2='142'/><line x1='378.6' y1='306.8' x2='448' y2='241.7'/><line x1='378.6' y1='306.8' x2='365.6' y2='142'/><line x1='448' y1='241.7' x2='435' y2='76.9'/><line x1='261.5' y1='76.9' x2='192.1' y2='142'/><line x1='261.5' y1='76.9' x2='435' y2='76.9'/><line x1='192.1' y1='142' x2='365.6' y2='142'/><line x1='365.6' y1='142' x2='435' y2='76.9'/></g><g stroke='#e11d48' stroke-width='2' fill='none' stroke-linecap='round'><line x1='158.4' y1='264.6' x2='371' y2='52'/><line x1='152' y1='183.2' x2='338.5' y2='348'/></g><g fill='#b00000'><circle cx='274.5' cy='241.7' r='3'/><circle cx='205.1' cy='306.8' r='3'/><circle cx='378.6' cy='306.8' r='3'/><circle cx='448' cy='241.7' r='3'/><circle cx='261.5' cy='76.9' r='3'/><circle cx='192.1' cy='142' r='3'/><circle cx='365.6' cy='142' r='3'/><circle cx='435' cy='76.9' r='3'/><circle cx='313.6' cy='109.5' r='3'/><circle cx='198.6' cy='224.4' r='3'/><circle cx='291.9' cy='306.8' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='260.5' y='238.7'>A</text><text x='191.1' y='327.8'>B</text><text x='386.6' y='331.8'>C</text><text x='464' y='248.7'>D</text><text x='255.5' y='66.9'>A&#39;</text><text x='176.1' y='141'>B&#39;</text><text x='379.6' y='135'>C&#39;</text><text x='449' y='71.9'>D&#39;</text><text x='307.6' y='100.5'>I</text><text x='182.6' y='227.4'>J</text><text x='293.9' y='332.8'>K</text><text x='385' y='51'>d&#39;</text><text x='354.5' y='361'>d</text></g></svg>",
+      "explanation": "Vì $(P)$ đi qua $I$ và song song với $BD'$ và $BD'\\subset(BDD'B')$ nên giao tuyến $d'$ của hai mặt phẳng $(P)$ và $(BDD'B')$ đi qua $I$ và song song với $BD'$.<br>Gọi $J$ là giao điểm của đường thẳng $d'$ với $BB'$.<br>Suy ra $J$ là trung điểm của $BB'$.<br>Vì $(P)$ đi qua $J$ và song song với $B'C$ và $B'C\\subset(BCC'B')$ nên giao tuyến $d$ của hai mặt phẳng $(P)$ và $(BCC'B')$ đi qua $J$ và song song với $B'C$.<br>$K$ là giao điểm của đường thẳng $d$ và $BC$ suy ra $JK\\parallel B'C$ nên $K$ là trung điểm của $BC$.<br>Vậy $\\dfrac{BK}{BC}=\\dfrac12$"
+    },
+    {
+      "id": "toan-on-quan-he-song-song-sa-q5",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Trên các cạnh $SB,SD$ lần lượt lấy các điểm $M,N$ sao cho $\\dfrac{SM}{SB}=\\dfrac{SN}{SD}=\\dfrac23$. Mặt phẳng $(\\alpha)$ đi qua điểm $O$ và song song với mặt phẳng $(AMN)$ cắt $SC$ tại $J$. Tính tỉ số $\\dfrac{SJ}{SC}$",
+      "answer": "0,75",
+      "acceptedAnswers": ["0,75", "0.75", "3/4"],
+      "score": 0.5,
+      "explanationSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><g fill='none' stroke='#1a2ecb' stroke-width='1.4' stroke-linecap='round' stroke-dasharray='5 4'><line x1='201' y1='51' x2='189' y2='223'/><line x1='74' y1='338' x2='189' y2='223'/><line x1='189' y1='223' x2='460' y2='229'/><line x1='189' y1='223' x2='344' y2='344'/><line x1='74' y1='338' x2='460' y2='229'/><line x1='201' y1='51' x2='267' y2='284'/><line x1='194' y1='166' x2='330' y2='136'/><line x1='194' y1='166' x2='395' y2='184'/><line x1='194' y1='166' x2='296' y2='243'/><line x1='189' y1='223' x2='395' y2='184'/><line x1='74' y1='338' x2='194' y2='166'/><line x1='74' y1='338' x2='395' y2='184'/><line x1='267' y1='284' x2='296' y2='243'/></g><g fill='none' stroke='#1a2ecb' stroke-width='1.8' stroke-linecap='round'><line x1='201' y1='51' x2='74' y2='338'/><line x1='201' y1='51' x2='344' y2='344'/><line x1='201' y1='51' x2='460' y2='229'/><line x1='74' y1='338' x2='344' y2='344'/><line x1='344' y1='344' x2='460' y2='229'/><line x1='74' y1='338' x2='296' y2='243'/><line x1='330' y1='136' x2='296' y2='243'/><line x1='330' y1='136' x2='344' y2='344'/><line x1='395' y1='184' x2='344' y2='344'/></g><g fill='#b00000'><circle cx='201' cy='51' r='3'/><circle cx='74' cy='338' r='3'/><circle cx='344' cy='344' r='3'/><circle cx='460' cy='229' r='3'/><circle cx='189' cy='223' r='3'/><circle cx='296' cy='243' r='3'/><circle cx='194' cy='166' r='3'/><circle cx='248' cy='205' r='3'/><circle cx='267' cy='284' r='3'/><circle cx='330' cy='136' r='3'/><circle cx='395' cy='184' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='201' y='41'>S</text><text x='58' y='350'>A</text><text x='352' y='366'>B</text><text x='480' y='234'>C</text><text x='172' y='228'>D</text><text x='316' y='252'>M</text><text x='176' y='166'>N</text><text x='256' y='196'>I</text><text x='268' y='306'>O</text><text x='336' y='124'>P</text><text x='408' y='176'>J</text></g></svg>",
+      "explanation": "Ta có: $\\dfrac{SM}{SB}=\\dfrac{SN}{SD}=\\dfrac23\\Rightarrow MN\\parallel BD$<br>Trong mặt phẳng $(SBD)$ gọi $I=MN\\cap SO$. Ta có $MI\\parallel BD\\Rightarrow\\dfrac{SM}{SB}=\\dfrac{SI}{SO}=\\dfrac23$<br>Trong mặt phẳng $(SAC)$ gọi $P=AI\\cap SC\\Rightarrow P=SC\\cap(AMN)$ và $(SAC)\\cap(AMN)=AP$<br>($P$ là trung điểm $SC$)<br>Hai mặt phẳng song song $(AMN)$ và $(\\alpha)$ bị cắt bởi mặt phẳng $(SAC)$ theo hai giao tuyến $AP$ và $OJ$ nên $AP\\parallel OJ$<br>Ta có: $IP\\parallel OJ\\Rightarrow\\dfrac{SI}{SO}=\\dfrac{SP}{SJ}=\\dfrac23\\Rightarrow SJ=\\dfrac32SP=\\dfrac32\\cdot\\dfrac12SC=\\dfrac34SC\\Rightarrow\\dfrac{SJ}{SC}=\\dfrac34$."
+    },
+    {
+      "id": "toan-on-quan-he-song-song-sa-q6",
+      "section": "Phần III: Câu trắc nghiệm trả lời ngắn",
+      "type": "short-answer",
+      "content": "Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy bằng $10$. $M$ là điểm trên $SA$ sao cho $\\dfrac{SM}{SA}=\\dfrac23$. Một mặt phẳng $(\\alpha)$ đi qua $M$ song song với $AB$ và $BC$. Tính diện tích hình tạo bởi các giao tuyến của $(\\alpha)$ với các mặt của hình chóp (kết quả làm tròn đến hàng phần mười)",
+      "answer": "44,4",
+      "acceptedAnswers": ["44,4", "44.4", "400/9"],
+      "score": 0.5,
+      "explanationSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' style='max-width:100%; height:auto; display:block; margin:0 auto;'><rect x='0' y='0' width='600' height='400' rx='12' fill='#ffffff'/><polygon points='245.8,201.6 189.4,249.3 354.2,249.3 410.6,201.6' fill='#e11d48' fill-opacity='0.10'/><g stroke='#1a2ecb' stroke-width='1.4' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='300' y1='52' x2='218.7' y2='276.4'/><line x1='218.7' y1='276.4' x2='134.1' y2='348'/><line x1='218.7' y1='276.4' x2='465.9' y2='276.4'/></g><g stroke='#e11d48' stroke-width='1.6' stroke-dasharray='5 4' fill='none' stroke-linecap='round'><line x1='245.8' y1='201.6' x2='189.4' y2='249.3'/><line x1='245.8' y1='201.6' x2='410.6' y2='201.6'/></g><g stroke='#1a2ecb' stroke-width='1.8' fill='none' stroke-linecap='round'><line x1='300' y1='52' x2='134.1' y2='348'/><line x1='300' y1='52' x2='381.3' y2='348'/><line x1='300' y1='52' x2='465.9' y2='276.4'/><line x1='134.1' y1='348' x2='381.3' y2='348'/><line x1='381.3' y1='348' x2='465.9' y2='276.4'/></g><g stroke='#e11d48' stroke-width='2' fill='none' stroke-linecap='round'><line x1='189.4' y1='249.3' x2='354.2' y2='249.3'/><line x1='354.2' y1='249.3' x2='410.6' y2='201.6'/></g><g fill='#b00000'><circle cx='300' cy='52' r='3'/><circle cx='218.7' cy='276.4' r='3'/><circle cx='134.1' cy='348' r='3'/><circle cx='381.3' cy='348' r='3'/><circle cx='465.9' cy='276.4' r='3'/><circle cx='245.8' cy='201.6' r='3'/><circle cx='189.4' cy='249.3' r='3'/><circle cx='354.2' cy='249.3' r='3'/><circle cx='410.6' cy='201.6' r='3'/></g><g font-family='Times New Roman, serif' font-size='20' font-style='italic' font-weight='bold' fill='#111111' text-anchor='middle'><text x='300' y='42'>S</text><text x='228.7' y='267.4'>A</text><text x='118.1' y='365'>B</text><text x='389.3' y='374'>C</text><text x='482.9' y='285.4'>D</text><text x='242.8' y='191.6'>M</text><text x='172.4' y='260.3'>N</text><text x='369.2' y='271.3'>P</text><text x='427.6' y='204.6'>Q</text></g></svg>",
+      "explanation": "Mặt phẳng $(\\alpha)$ đi qua $M$ và song song với $AB$ nên từ $M$ kẻ đường thẳng song song với $AB$ cắt $SB$ tại $N$, từ $N$ kẻ đường thẳng song song với $BC$ cắt $SC$ tại $P$. Từ $P$ kẻ đường thẳng song song với $CD$ cắt $SD$ tại $Q$. Khi đó mặt phẳng $(\\alpha)$ cắt hình chóp theo tứ giác $MNPQ$.<br>Ta có tứ giác $MNPQ$ là hình vuông có cạnh $MN=\\dfrac23AB=\\dfrac{20}{3}$. Vậy diện tích tứ giác $MNPQ$ là $S=\\left(\\dfrac{20}{3}\\right)^2=\\dfrac{400}{9}$."
+    }
+  ]
+}
