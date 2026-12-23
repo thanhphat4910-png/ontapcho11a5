@@ -19,5 +19,12 @@ export default {
       duration: 45,
       description: "Cre: Đặng Cát Tường",
     },
+    {
+      id: "tin-hoc-cuoi-ky",
+      title: "Đề cương ôn tập cuối kì I",
+      path: "./src/subjects/tin-hoc/data/tin-hoc-cuoi-ky.json",
+      duration: 45,
+      description: "Cre: Nguyễn Thành Phát",
+    },
   ],
 };
