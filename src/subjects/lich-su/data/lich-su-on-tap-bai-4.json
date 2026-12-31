@@ -1,6 +1,6 @@
 {
   "id": "lich-su-on-tap-bai-4",
-  "title": "Chủ đề 2: Chủ nghĩa xã hội từ năm 1917 đến nay - Bài 4: Chủ nghĩa xã hội từ sau Chiến tranh thế giới thứ hai đến nay",
+  "title": "Bài 4: Chủ nghĩa xã hội từ sau Chiến tranh thế giới thứ hai đến nay",
   "duration": 45,
   "questions": [
     {
@@ -501,7 +501,7 @@
           "text": "Trung Quốc chú trọng công nghiệp nặng, Liên Xô tập trung nông nghiệp."
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "score": 0.25
     },
     {
@@ -591,7 +591,7 @@
         {
           "id": "a",
           "text": "Hồng quân Liên Xô đóng vai trò quyết định tạo điều kiện khách quan cho cách mạng Đông Âu thắng lợi.",
-          "correct": true
+          "correct": false
         },
         {
           "id": "b",
@@ -606,7 +606,7 @@
         {
           "id": "d",
           "text": "Sự ra đời của các nước Đông Âu là minh chứng cho sự thắng lợi của phong trào giải phóng dân tộc theo con đường XHCN.",
-          "correct": true
+          "correct": false
         }
       ],
       "score": 1

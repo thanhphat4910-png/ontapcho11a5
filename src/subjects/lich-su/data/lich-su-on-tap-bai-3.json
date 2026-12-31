@@ -750,7 +750,7 @@
         {
           "id": "a",
           "text": "Liên Xô đóng vai trò là một biểu tượng của phe xã hội chủ nghĩa sau khi thành lập.",
-          "correct": false
+          "correct": true
         },
         {
           "id": "b",
